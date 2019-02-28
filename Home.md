@@ -34,8 +34,8 @@ Falta omplir
 If you are interested in our project you can contact us at info@goldenrhinostudio.com.
 Furthermore, you can also follow us on Twitter and on Instagram.
 
-[@GoldenRhinoStu](https://twitter.com/GoldenRhinoStu)
-[@goldenrhinostudio](https://www.instagram.com/goldenrhinostudio/)
+* [@GoldenRhinoStu](https://twitter.com/GoldenRhinoStu)
+* [@goldenrhinostudio](https://www.instagram.com/goldenrhinostudio/)
 
 ***
 
