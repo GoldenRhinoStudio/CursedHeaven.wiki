@@ -8,7 +8,7 @@
 
 # Cursed Heaven
 
-Falta omplir
+Cursed Heaven is a dungeon crawler based in the Final Fantasy Tactics game.
 
 ***
 
@@ -31,7 +31,7 @@ Falta omplir
 * QA: [Òscar Faura](https://github.com/ofaura)
 
 ## Our online presence
-If you are interested in what we do or in our project you can contact us at info@goldenrhinostudio.com, where we will be glad to answer any question you have. Furthermore, you can also follow us on Twitter and on Instagram.
+If you are interested in what do we do or in our project you can contact us at info@goldenrhinostudio.com, where we will be glad to answer any question you have! Furthermore, you can also follow us on Twitter and on Instagram. There we will be posting weekly updates about our project and well be giving feedback in a more informal way. We will be thankful to every message of support or advise you send us!
 
 * [@GoldenRhinoStu](https://twitter.com/GoldenRhinoStu)
 * [@goldenrhinostudio](https://www.instagram.com/goldenrhinostudio/)
