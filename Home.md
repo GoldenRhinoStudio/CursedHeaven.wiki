@@ -8,7 +8,7 @@
 
 # Cursed Heaven
 
-Cursed Heaven is a dungeon crawler based in the Final Fantasy Tactics game.
+Cursed Heaven is a dungeon crawler game based in the Game Boy Advance version of Final Fantasy Tactics. It is placed in a scenery full of floating islands connected by bridges. The game follows a story. In it, you take the role of -------------- The player will be able of choosing between four fighting classes
 
 ***
 
@@ -31,7 +31,7 @@ Cursed Heaven is a dungeon crawler based in the Final Fantasy Tactics game.
 * QA: [Òscar Faura](https://github.com/ofaura)
 
 ## Our online presence
-If you are interested in what do we do or in our project you can contact us at info@goldenrhinostudio.com, where we will be glad to answer any question you have! Furthermore, you can also follow us on Twitter and on Instagram. There we will be posting weekly updates about our project and well be giving feedback in a more informal way. We will be thankful to every message of support or advise you send us!
+If you are interested in what do we do or in our project you can contact us at info@goldenrhinostudio.com, where we will be glad to answer any question you have! Furthermore, you can also follow us on Twitter and on Instagram. There we will be posting weekly updates about our project and well be giving feedback in a more informal way. We will be thankful for every message of support or advise you send us!
 
 * [@GoldenRhinoStu](https://twitter.com/GoldenRhinoStu)
 * [@goldenrhinostudio](https://www.instagram.com/goldenrhinostudio/)
