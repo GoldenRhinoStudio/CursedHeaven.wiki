@@ -16,7 +16,8 @@ Falta omplir
 
 ## The Team
 ![couldn't load image](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/banner.jpeg?raw=true)
-Golden Rhino Studio](https://goldenrhinostudio.com/) is a team of seven enthusiast developers willing to create amazing games!
+
+[Golden Rhino Studio](https://goldenrhinostudio.com/) is a team of seven enthusiast developers willing to create amazing games!
 
 * Team Lead: [Dani Lorenzo](https://github.com/DLorenzoLaguno17)
 * Management: [Xavi Marín](https://github.com/xavimarin35)
