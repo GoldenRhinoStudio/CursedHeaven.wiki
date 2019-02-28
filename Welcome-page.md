@@ -15,7 +15,7 @@ Falta omplir
 ***
 
 ## The Team
-We are Golden Rhino Studio, a team of seven enthusiast developers willing to create amazing games!
+[Golden Rhino Studio](https://goldenrhinostudio.com/) is a team of seven enthusiast developers willing to create amazing games!
 
 * Team Lead: [Dani Lorenzo](https://github.com/DLorenzoLaguno17)
 * Management: [Xavi Marín](https://github.com/xavimarin35)
