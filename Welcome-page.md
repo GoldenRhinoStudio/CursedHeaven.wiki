@@ -1,5 +1,3 @@
-## Cursed Heaven
-
 ### Content of the section:
 * [The Game](#the-game)
 * [The Team](#the-team)
@@ -8,7 +6,7 @@
 
 ***
 
-## The Game
+## Cursed Heaven
 
 Falta omplir
 
