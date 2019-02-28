@@ -16,6 +16,7 @@ Falta omplir
 
 ## The Team
 ![couldn't load image](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/banner.jpeg?raw=true)
+*Golden Rhino Studio, Genuine Gold Games*
 
 [Golden Rhino Studio](https://goldenrhinostudio.com/) is a team of seven enthusiast developers willing to create amazing games!
 
