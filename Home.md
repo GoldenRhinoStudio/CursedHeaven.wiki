@@ -32,7 +32,7 @@ If you are interested in our project you can follow us in Twitter or in Instagra
 
 ## Index
 * Welcome page
-* General analysis of Final Fantasy Tactics
+* [General analysis of Final Fantasy Tactics](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/General-analysis-of-Final-Fantasy-Tactics)
 * Game Design Document
 * UI Document
 * Audio Bible
