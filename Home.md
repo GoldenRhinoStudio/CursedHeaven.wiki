@@ -30,7 +30,12 @@ Falta omplir
 * Lead Code: [Èric Canela](https://github.com/knela96)
 * QA: [Òscar Faura](https://github.com/ofaura)
 
-If you are interested in our project you can follow us on Twitter or on Instagram, as well as contacting us at info@goldenrhinostudio.com.
+## Our online presence
+If you are interested in our project you can contact us at info@goldenrhinostudio.com.
+Furthermore, you can also follow us on Twitter and on Instagram.
+
+[@GoldenRhinoStu](https://twitter.com/GoldenRhinoStu)
+[@goldenrhinostudio](https://www.instagram.com/goldenrhinostudio/)
 
 ***
 
