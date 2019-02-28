@@ -1,4 +1,4 @@
-## Content of the section:
+## Content of the section
 * [The Game](#the-game)
 * [The Team](#the-team)
 * [Index](#index)
@@ -66,4 +66,4 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Go [back to top](#cursed-heaven).
+Go [back to top](#content-of-the-section).
