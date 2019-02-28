@@ -1,4 +1,4 @@
-## Content of the section
+# Content of the section
 * [The Game](#cursed-heaven)
 * [The Team](#the-team)
 * [Index](#index)
@@ -6,7 +6,7 @@
 
 ***
 
-## Cursed Heaven
+# Cursed Heaven
 
 Falta omplir
 
@@ -33,7 +33,7 @@ If you are interested in our project you can follow us on Twitter or on Instagra
 
 ***
 
-## Index
+# Index
 * [General analysis of Final Fantasy Tactics](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/General-analysis-of-Final-Fantasy-Tactics)
 * [Game Design Document](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Game-Design-Document)
 * [UI Document](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/UI-Document)
@@ -45,7 +45,7 @@ If you are interested in our project you can follow us on Twitter or on Instagra
 
 ***
 
-## License
+# License
     MIT License
 
     Copyright (c) 2019 Golden Rhino Studio
