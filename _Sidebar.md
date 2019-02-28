@@ -2,7 +2,7 @@
 * [Game Design Document](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Game-Design-Document)
 * [UI Document](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/UI-Document)
 * [Audio Bible](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Audio-Bible)
-* [Art Bible]()
+* [Art Bible](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Art-Bible)
 * [Tech Design Document]()
 * [QA Plan]()
 * [Production Plan]()
