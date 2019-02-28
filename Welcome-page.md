@@ -1,4 +1,4 @@
-### Content of the section:
+## Content of the section:
 * [The Game](#the-game)
 * [The Team](#the-team)
 * [Index](#index)
