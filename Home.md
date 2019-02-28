@@ -4,16 +4,12 @@
 * [Index](#index)
 * [License](#license)
 
-***
-
 # Cursed Heaven
 
 ![Golden Rhino Studio logo](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/fftactics.jpg)
 *Final Fantasy Tactics concept art*
 
 Cursed Heaven is a dungeon crawler game based in the Game Boy Advance version of Final Fantasy Tactics. It is placed in a scenery full of floating islands connected by bridges. The game follows a story. In it, you take the role of -------------- The player will be able of choosing between four fighting classes
-
-***
 
 # Golden Rhino Studios
 ![Golden Rhino Studio logo](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/banner.jpeg?raw=true)
@@ -39,8 +35,6 @@ If you are interested in what do we do or in our project you can contact us at i
 * [@GoldenRhinoStu](https://twitter.com/GoldenRhinoStu)
 * [@goldenrhinostudio](https://www.instagram.com/goldenrhinostudio/)
 
-***
-
 # Index
 * [General analysis of Final Fantasy Tactics](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/General-analysis-of-Final-Fantasy-Tactics)
 * [Game Design Document](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Game-Design-Document)
@@ -50,8 +44,6 @@ If you are interested in what do we do or in our project you can contact us at i
 * [Tech Design Document](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Tech-Design-Document)
 * [QA Plan](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/QA-Plan)
 * [Production Plan](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Production-Plan)
-
-***
 
 # License
     MIT License
