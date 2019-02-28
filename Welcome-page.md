@@ -1,0 +1,58 @@
+## Cursed Heaven
+
+### Content of the section:
+* [The Game](#the-game)
+* [The Team](#the-team)
+* [Index](#index)
+* [License](#license)
+
+***
+
+## The Game
+
+Falta omplir
+
+***
+
+## The Team
+We are Golden Rhino Studio, a team of seven enthusiast developers willing to create amazing games!
+
+* Team Lead: [Dani Lorenzo](https://github.com/DLorenzoLaguno17)
+* Management: [Xavi Marín](https://github.com/xavimarin35)
+* Game Design: [Pol Cortés](https://github.com/PolCorTs)
+* Art/Music: [Ferràn Barnés](https://github.com/FBarnes99)
+* UI: [Pol Casaú](https://github.com/Bullseye14)
+* Lead Code: [Èric Canela](https://github.com/knela96)
+* QA: [Òscar Faura](https://github.com/ofaura)
+
+***
+
+## Index
+* Welcome page
+
+***
+
+## License
+MIT License
+
+Copyright (c) 2019 Golden Rhino Studio
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Go [back to top](#cursed-heaven).
