@@ -43,7 +43,7 @@ If you are interested in our project you can follow us in Twitter or in Instagra
 ***
 
 ## License
-  MIT License
+MIT License
 
   Copyright (c) 2019 Golden Rhino Studio
 
