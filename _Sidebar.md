@@ -6,4 +6,4 @@
 * [Tech Design Document](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Tech-Design-Document)
 * [QA Plan](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/QA-Plan)
 * [Production Plan](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Production-Plan)
-* [References]()
+* [References](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/References)
