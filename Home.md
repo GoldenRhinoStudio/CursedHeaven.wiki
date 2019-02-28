@@ -16,7 +16,7 @@ Falta omplir
 ![Golden Rhino Studio logo](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/banner.jpeg?raw=true)
 *Golden Rhino Studio, Genuine Gold Games*
 
-[Golden Rhino Studio](https://goldenrhinostudio.com/) is a team of seven enthusiast developers willing to create amazing games!
+[Golden Rhino Studio](https://goldenrhinostudio.com/) is a team of seven enthusiast developers with the desire to create amazing games! We are second-year students of the Bachelor’s Degree in Video Games by UPC at CITM, and we will do our best in order of delivering the best game we can!
 
 ![Team photography](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/team_pic.jpeg?raw=true)
 *Team members from left to right: Pol Casaú, Pol Cortés, Èric Canela, Òscar Faura, Dani Lorenzo, Xavi Marín and Ferràn Barnés.*
