@@ -1,3 +1,9 @@
+# Content of the section
+* [List of all features](#list-of-all-features-captured-from-the-GDD)
+* [The Team](#golden-rhino-studios)
+* [Index](#index)
+* [License](#license)
+
 ## List of all features captured from the GDD
 ## Choice of the Game engine
 ## Schedule
