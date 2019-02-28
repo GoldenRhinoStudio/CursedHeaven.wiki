@@ -19,6 +19,7 @@ Falta omplir
 [Golden Rhino Studio](https://goldenrhinostudio.com/) is a team of seven enthusiast developers willing to create amazing games!
 
 ![Team photography](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/team_pic.jpeg?raw=true)
+*Team members from left to right: Pol Casaú, Pol Cortés, Èric Canela, Òscar Faura, Dani Lorenzo, Xavi Marín and Ferràn Barnés.*
 
 * Team Lead: [Dani Lorenzo](https://github.com/DLorenzoLaguno17)
 * Management: [Xavi Marín](https://github.com/xavimarin35)
@@ -28,7 +29,7 @@ Falta omplir
 * Lead Code: [Èric Canela](https://github.com/knela96)
 * QA: [Òscar Faura](https://github.com/ofaura)
 
-If you are interested in our project you can follow us in Twitter or in Instagram, as well as contacting with us at info@goldenrhinostudio.com.
+If you are interested in our project you can follow us on Twitter or on Instagram, as well as contacting us at info@goldenrhinostudio.com.
 
 ***
 
