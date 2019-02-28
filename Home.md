@@ -31,8 +31,7 @@ Falta omplir
 * QA: [Òscar Faura](https://github.com/ofaura)
 
 ## Our online presence
-If you are interested in our project you can contact us at info@goldenrhinostudio.com.
-Furthermore, you can also follow us on Twitter and on Instagram.
+If you are interested in what we do or in our project you can contact us at info@goldenrhinostudio.com, where we will be glad to answer any question you have. Furthermore, you can also follow us on Twitter and on Instagram.
 
 * [@GoldenRhinoStu](https://twitter.com/GoldenRhinoStu)
 * [@goldenrhinostudio](https://www.instagram.com/goldenrhinostudio/)
