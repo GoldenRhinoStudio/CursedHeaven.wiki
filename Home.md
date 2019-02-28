@@ -1,5 +1,5 @@
 ## Content of the section
-* [The Game](#the-game)
+* [The Game](#cursed-heaven)
 * [The Team](#the-team)
 * [Index](#index)
 * [License](#license)
