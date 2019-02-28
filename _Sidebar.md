@@ -4,6 +4,6 @@
 * [Audio Bible](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Audio-Bible)
 * [Art Bible](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Art-Bible)
 * [Tech Design Document](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Tech-Design-Document)
-* [QA Plan]()
+* [QA Plan](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/QA-Plan)
 * [Production Plan]()
 * [References]()
