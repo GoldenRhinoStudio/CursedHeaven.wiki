@@ -16,7 +16,7 @@
 ## Build delivery method
 
 # Tool usage
-To develop our game we will use Visual Studio Community 2017 v15.9.7.
+We will use Visual Studio Community 2017 v15.9.7 to develop our game.
 ## External libraries
 ## Choice of the game engine
 ## Details about the 3D objects, terrain and scene management
