@@ -1,4 +1,4 @@
-In this document we will explain the way in which the user interface will be displayed in our game. The interfaces in which this document is focused are:
+In this document is explained...
 * [General Team Calendar](#general-team-calendar)
 * [Risk & Contingency Risk](#risk-&-contingency-risk)
 * [Group Meetings](#group-meetings)
@@ -6,7 +6,9 @@ In this document we will explain the way in which the user interface will be dis
 
 
 # General Team Calendar 
-Is a document where all the team tasks will be shown in order to make mambers know what are thier responsabilities.
+Is a document where all the team tasks will be shown in order to make mambers know what are thier responsabilities...
+
+To organize and assign the tasks eficciently, a calendar of non-available hours has been done...
 
 
 ## Sprints
