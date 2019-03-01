@@ -9,6 +9,7 @@ To make it clearer, we will complement all the explanation with some images show
 
 ## Main Menu
 
+![Main Menu's Diagram](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/MAIN%20MENU.png)
 ## In-Game HUD
 
 ## Middle-Game Menu
