@@ -1,7 +1,7 @@
 # Production Plan
 In this section is explained...
 * [General Team Calendar](#general-team-calendar)
-* [Risk & Contingency List](#risk-and-contingency-list)
+* [Risk and Contingency List](#risk-and-contingency-list)
 * [Group Meetings](#group-meetings)
 
 
