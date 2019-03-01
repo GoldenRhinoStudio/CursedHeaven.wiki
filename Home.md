@@ -32,9 +32,9 @@ Cursed Heaven is a dungeon crawler game based in the Game Boy Advance version of
 ## Our online presence
 If you are interested in what do we do or in our project you can contact us at info@goldenrhinostudio.com, where we will be glad to answer any question you have! Furthermore, you can also follow us on Twitter and on Instagram. There we will be posting weekly updates about our project and well be giving feedback in a more informal way. We will be thankful for every message of support or advise you send us!
 
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/twitter_logo.png" alt="TWITTER" width="30" height="30">   [@GoldenRhinoStu](https://twitter.com/GoldenRhinoStu)
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/twitter_logo.png" alt="TWITTER" width="30" height="30">[@GoldenRhinoStu](https://twitter.com/GoldenRhinoStu)
 
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/insta_logo.png" alt="INSTAGRAM" width="25" height="25">   [@goldenrhinostudio](https://www.instagram.com/goldenrhinostudio/)
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/insta_logo.png" alt="INSTAGRAM" width="25" height="25">[@goldenrhinostudio](https://www.instagram.com/goldenrhinostudio/)
 
 # Index
 * [General analysis of Final Fantasy Tactics](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/General-analysis-of-Final-Fantasy-Tactics)
