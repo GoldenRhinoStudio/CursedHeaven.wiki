@@ -61,8 +61,6 @@ _Delivery date: 19th May_
 _Delivery date: 2th June_
 
 
-## Risk & Contingency List
-rgqg
+## Risk and Contingency List
 
 ## Group Meetings
-jhbdjhbd
