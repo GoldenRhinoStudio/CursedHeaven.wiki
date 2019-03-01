@@ -1,8 +1,9 @@
 # Content of the section
-* [List of all features](#list-of-all-GDD-features)
-* [Game engine](#choice-of-the-game-engine)
-* [Game logic & AI](#game-logic-and-artificial-intelligence)
-* [Delivery platform](#delivery-platform)
+* [Working guidelines](#working-guidelines)
+    * [List of all features](#list-of-all-GDD-features)
+    * [Game engine](#choice-of-the-game-engine)
+    * [Game logic & AI](#game-logic-and-artificial-intelligence)
+    * [Delivery platform](#delivery-platform)
 
 # Working guidelines
 ## List of all GDD features
@@ -27,7 +28,7 @@ The platforms for which the game will be delivered will be the computers of the 
 |  Platform  harware |  Recommended requirements   |  Minimum requirements   |
 |--------------------|:---------------------------:|:-----------------------:|
 | CPU |  Intel Core i7-3770QM @ 3.40GHz  |    |
-| GPU |  1  |    |
+| GPU |    |    |
 | RAM |  8GB  |  1GB  |
 | Disk space |  200  |  200  |
 | OS | Windows 10 | Windows 10 |
