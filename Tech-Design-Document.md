@@ -2,9 +2,9 @@
 * [List of all features](#list-of-all-GDD-features)
 * [Game engine](#choice-of-the-game-engine)
 * [Game logic & AI](#game-logic-and-artificial-intelligence)
-* [Delivery platform](#delivery-platform-and-requirements)
+* [Delivery platform](#delivery-platform)
 
-# Working policies
+# Working guidelines
 ## List of all GDD features
 ## UML
 ## Code style
@@ -14,14 +14,19 @@
 ## Build delivery method
 
 # Tool usage
-## External libreries
+## External libraries
 ## Choice of the game engine
 ## Details about the 3D objects, terrain and scene management
 ## Collision detection, physics, and interaction
 ## Game logic and artificial intelligence
 
-# Target delivery platform
+# Delivery platform
 ## Target hardware
-## Delivery platform and requirements
+|  Platform   |  Hardware  |
+|----------|:-----:|:--------------:|:-------:|:-------:|:---------:|
+|  ![1](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__2.PNG)    |  1   |  1   |  100 |  1,2,3,4,5,6,7  |  drops power up  |
+|  ![2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__1.PNG)    |  1   |  4-5 |  100 |  1,2,4,5,6  |  no ranged attack  |
+|
+## Target software
 
 Go [back to top](#content-of-the-section).
