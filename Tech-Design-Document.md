@@ -36,7 +36,7 @@ The platforms for which the game will be delivered will be the computers of the 
 | GPU |    |
 | RAM |  8192MB  |
 | Free disk space |  200MB  |
-| Peripherals | Mouse & keyboard |
+| Peripherals | Mouse, keyboard & headphones/speakers |
 
 ## Target software
 |  Software |  Requirements |
