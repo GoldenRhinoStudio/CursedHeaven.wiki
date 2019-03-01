@@ -1,4 +1,4 @@
-# USER INTERFACE DOCUMENT
+# User Interface Document
 
 In this document we will explain the way in which the user interface will be displayed in our game. The interfaces in which this document is focused are:
 * [Main Menu](#main-menu)
@@ -7,8 +7,8 @@ In this document we will explain the way in which the user interface will be dis
 
 To make it clearer, we will complement all the explanation with some images showing a concept display of each of the different exposed menus and hud. You will also find the diagrams which will reveal all the possible ways which the player can follow through each of them.
 
-## MAIN MENU
+## Main Menu
 
-## IN-GAME HUD
+## In-Game HUD
 
-## MIDDLE-GAME MENU
+## Middle-Game Menu
