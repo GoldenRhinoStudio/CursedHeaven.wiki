@@ -26,8 +26,8 @@ The platforms for which the game will be delivered will be the computers of the 
 ## Target hardware
 |  Platform  piece |  Hardware requirements   |
 |------------------|:------------------------:|
-|  ![1](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__2.PNG)    |  1  |
-|  ![2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__1.PNG)    |  1  |
+|  |  1  |
+|  |  1  |
 
 ## Target software
 
