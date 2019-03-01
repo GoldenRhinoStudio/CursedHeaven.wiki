@@ -9,7 +9,7 @@
 ![Golden Rhino Studio logo](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/fftactics.jpg)
 *Final Fantasy Tactics concept art*
 
-Cursed Heaven is a dungeon crawler game based in the Game Boy Advance version of Final Fantasy Tactics. It is placed in a scenery full of floating islands connected by bridges. The game follows a story. In it, you take the role of -------------- The player will be able of choosing between four fighting classes
+Cursed Heaven is a dungeon crawler game based in the Game Boy Advance version of Final Fantasy Tactics. It is placed in a scenery full of floating islands connected by bridges. The game follows a story. In it, you take the role of -------------- The player will be able to choose between four fighting classes
 
 # Golden Rhino Studios
 ![Golden Rhino Studio logo](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/banner.jpeg?raw=true)
