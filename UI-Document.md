@@ -1,6 +1,6 @@
 # User Interface Document
 
-In this document we will explain the way in which the user interface will be displayed in our game. The interfaces in which this document is focused are:
+In this document is explained the way in which the user interface will be displayed in our game. The interfaces in which this document is focused are:
 * [Main Menu](#main-menu)
 * [In-Game HUD](#in-game-hud)
 * [Middle-Game Menu](#middle-game-menu)
