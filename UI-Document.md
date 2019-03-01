@@ -13,3 +13,4 @@ To make it clearer, we will complement all the explanation with some images show
 ## In-Game HUD
 
 ## Middle-Game Menu
+![In-Game Menu's Diagram](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/IN-GAME%20MENU.png)
