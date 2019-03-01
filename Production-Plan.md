@@ -1,3 +1,4 @@
+# Production Plan
 In this section is explained...
 * [General Team Calendar](#general-team-calendar)
 * [Risk & Contingency Risk](#risk-&-contingency-risk)
@@ -5,16 +6,16 @@ In this section is explained...
 
 
 
-# General Team Calendar 
+## General Team Calendar 
 Is a document where all the team tasks will be shown in order to make mambers know what are thier responsabilities...
 
 To organize and assign the tasks eficciently, a calendar of non-available hours has been done...
 
 
-## Sprints
+### Sprints
 
-## Milestones
-### Concept Discovery
+### Milestones
+#### Concept Discovery
 Exlpain what it is
 
 * Welcome Page
@@ -49,9 +50,9 @@ Exlpain what it is
 
 _Delivery date: 10th March_
 
-### Vertical Slice
+#### Vertical Slice
 
-### Alpha
+#### Alpha
 
-### Gold
+#### Gold
 
