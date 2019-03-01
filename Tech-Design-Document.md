@@ -26,8 +26,11 @@ The platforms for which the game will be delivered will be the computers of the 
 ## Target hardware
 |  Platform  harware |  Recommended requirements   |  Minimum requirements   |
 |--------------------|:---------------------------:|:-----------------------:|
-| CPU  |  1  |    |
-| CPU  |  1  |    |
+| CPU |  1  |    |
+| GPU |  1  |    |
+| RAM |  1  |    |
+| Disk space |  1  |    |
+| OS | Windows 10 | Windows 10 |
 
 ## Target software
 
