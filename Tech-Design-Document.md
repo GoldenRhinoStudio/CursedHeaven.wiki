@@ -26,10 +26,10 @@ The platforms for which the game will be delivered will be the computers of the 
 ## Target hardware
 |  Platform  harware |  Recommended requirements   |  Minimum requirements   |
 |--------------------|:---------------------------:|:-----------------------:|
-| CPU |  1  |    |
+| CPU |  Intel Core i7-3770QM @ 3.40GHz  |    |
 | GPU |  1  |    |
-| RAM |  1  |    |
-| Disk space |  1  |    |
+| RAM |  8GB  |  1GB  |
+| Disk space |  200  |  200  |
 | OS | Windows 10 | Windows 10 |
 
 ## Target software
