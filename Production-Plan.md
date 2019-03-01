@@ -52,7 +52,10 @@ _Delivery date: 10th March_
 
 #### Vertical Slice
 
+_Delivery date: 22th April_
 #### Alpha
 
+_Delivery date: 19th May_
 #### Gold
 
+_Delivery date: 2th June_
