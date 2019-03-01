@@ -26,8 +26,9 @@ The platforms for which the game will be delivered will be the computers of the 
 ## Target hardware
 |  Platform  piece |  Hardware requirements   |
 |------------------|:------------------------:|
-|  ![1](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__2.PNG)    |  1   |  1   |  100 |  1,2,3,4,5,6,7  |  drops power up  |
-|  ![2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__1.PNG)    |  1   |  4-5 |  100 |  1,2,4,5,6  |  no ranged attack  |
+|  ![1](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__2.PNG)    |  1  |
+|  ![2](https://github.com/ofaura/Andro_Dunos/blob/master/images/enemiees%20sprites/stage%201/__1.PNG)    |  1  |
+
 ## Target software
 
 Go [back to top](#content-of-the-section).
