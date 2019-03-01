@@ -5,6 +5,8 @@
     * [Game logic & AI](#game-logic-and-artificial-intelligence)
 * [Tool usage](#tool-usage)
 * [Delivery platform](#delivery-platform)
+    * [Target hardware](#target-hardware)
+    * [Target software](#target-softare)
 
 # Working guidelines
 ## List of all GDD features
