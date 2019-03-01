@@ -37,7 +37,7 @@ If you are interested in what do we do or in our project you can contact us at o
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/insta_logo.png" alt="INSTAGRAM" width="25" height="25">    [@goldenrhinostudio](https://www.instagram.com/goldenrhinostudio/)
 
 # Index
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/SIDEBAR/welcome_page.png" alt="WELCOME" width="20" height="20"> [Welcome page](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki)
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/SIDEBAR/welcome_page.png" alt="WELCOME" width="20" height="20"> [Welcome page](#home)
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/SIDEBAR/general_analysis.png" alt="ANALYISIS" width="20" height="20"> [General analysis of Final Fantasy Tactics](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/General-analysis-of-Final-Fantasy-Tactics)
 
