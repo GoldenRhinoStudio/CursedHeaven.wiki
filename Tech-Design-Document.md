@@ -24,10 +24,10 @@
 The platforms for which the game will be delivered will be the computers of the UPC's CITM Campus.
 
 ## Target hardware
-|  Platform  piece |  Hardware requirements   |
-|------------------|:------------------------:|
-|  |  1  |
-|  |  1  |
+|  Platform  harware |  Recommended requirements   |  Minimum requirements   |
+|--------------------|:---------------------------:|:-----------------------:|
+| CPU  |  1  |    |
+| CPU  |  1  |    |
 
 ## Target software
 
