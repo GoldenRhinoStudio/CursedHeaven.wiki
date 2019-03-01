@@ -16,7 +16,8 @@
 ## Build delivery method
 
 # Tool usage
-We will use Visual Studio Community 2017 v15.9.7 to develop our game.
+We will use Visual Studio Community 2017 v15.9.7 to develop our game and Tiled to create all the maps of the levels.
+
 ## External libraries
 ## Choice of the game engine
 ## Details about the 3D objects, terrain and scene management
