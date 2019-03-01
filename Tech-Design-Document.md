@@ -6,7 +6,7 @@
 * [Tool usage](#tool-usage)
 * [Delivery platform](#delivery-platform)
     * [Target hardware](#target-hardware)
-    * [Target software](#target-softare)
+    * [Target software](#target-software)
 
 # Working guidelines
 ## List of all GDD features
