@@ -26,13 +26,13 @@
 The platforms for which the game will be delivered will be the computers of the UPC's CITM Campus.
 
 ## Target hardware
-|  Platform  harware |  Recommended requirements   |  Minimum requirements   |
-|--------------------|:---------------------------:|:-----------------------:|
-| CPU |  Intel Core i7-3770QM @ 3.40GHz  |    |
-| GPU |    |    |
-| RAM |  8GB  |  1GB  |
-| Disk space |  200  |  200  |
-| OS | Windows 10 | Windows 10 |
+|  Platform  harware |  Requirements|
+|--------------------|:------------:|
+| CPU |  Intel Core i7-3770QM @ 3.40GHz  |
+| GPU |    |
+| RAM |  8GB  |
+| Free disk space |  200  |
+| OS | Windows 10 |
 
 ## Target software
 
