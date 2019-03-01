@@ -30,9 +30,9 @@ We will use Visual Studio Community 2017 v15.9.7 to develop our game and Tiled t
 The platforms for which the game will be delivered will be the computers of the UPC's CITM Campus.
 
 ## Target hardware
-|  Platform  harware |  Requirements           |
-|--------------------|:-----------------------:|
-| CPU |  Intel Core i7-3770QM @ 3.40GHz (8 CPUs)  |
+|  Platform  harware |  Requirements  |
+|--------------------|:--------------:|
+| CPU |  Intel Core i7-3770QM @ 3.40GHz  |
 | GPU |    |
 | RAM |  8192MB  |
 | Free disk space |  200MB  |
