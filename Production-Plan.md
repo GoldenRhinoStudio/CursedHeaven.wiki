@@ -35,8 +35,9 @@ Exlpain what it is
 
 * Production Plan
   - Calendar of work
-  - Risk and Contingency list.
-  - Ga
+  - Risk and Contingency list
+  - Gantt Chart
+  - Record of team meetings and postmortems
 
 _Delivery date: 10th March_
 
