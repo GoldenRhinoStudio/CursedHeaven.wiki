@@ -31,7 +31,7 @@ The platforms for which the game will be delivered will be the computers of the 
 
 ## Target hardware
 |  Platform  harware |  Requirements |
-|--------------------|:-------------:|
+|--------------------|:---------------------:|
 | CPU |  Intel Core i7-3770QM @ 3.40GHz (8 CPUs)  |
 | GPU |    |
 | RAM |  8192MB  |
