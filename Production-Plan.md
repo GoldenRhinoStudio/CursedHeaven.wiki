@@ -6,4 +6,43 @@ Take a look to our [HacknPlan board](https://app.hacknplan.com/p/87548/kanban?ca
 ## Sprints
 
 ## Milestones
+### Concept Discovery
+Exlpain what it is
+
+* Welcome Page
+  - Game title and description
+  - Team and our responsabilities
+  - Index
+  - License
+
+* General Analysis of the original game
+  - Genre, comparison, market position
+  - Technical profile
+  - History of the game
+  - Plot and narrative
+
+* GDD (Game Design Document)
+
+* UI Document
+
+* Audio Bible
+
+* Art Bible
+
+* TDD (Tech Design Document)
+
+* QA Plan
+
+* Production Plan
+  - Calendar of work
+  - Risk and Contingency list.
+  - Ga
+
+_Delivery date: 10th March_
+
+### Vertical Slice
+
+### Alpha
+
+### Gold
 
