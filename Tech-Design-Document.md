@@ -3,7 +3,8 @@
     * [List of all features](#list-of-all-GDD-features)
     * [Game engine](#choice-of-the-game-engine)
     * [Game logic & AI](#game-logic-and-artificial-intelligence)
-    * [Delivery platform](#delivery-platform)
+* [Tool usage](#tool-usage)
+* [Delivery platform](#delivery-platform)
 
 # Working guidelines
 ## List of all GDD features
