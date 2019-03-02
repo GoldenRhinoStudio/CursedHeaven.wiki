@@ -6,6 +6,14 @@ Also it puts emphasis on battle strategy, having the player to upgrade the equip
 In Final Fantasy Tactics the battles normally have some specific winning conditions, such as defeating all the enemies of a clan, defeat an specific enemy, free an specific zone from the enemy and other special conditions depending on the mission. After each mission the player will receive some "Guiles" to upgrade his character, use his ability points, buy new equipment and choose the next missions in the tabern.
 
 # Similar Games
+Some of the first RPGs used a tactical form of combat such as "Tunnels of Doom"(1982), The Dragon and  Princess (1982) and Ultima III: Exodus(1983). Those games used the principle idea of tabletop role-playing games, such as Dungeons & Dragons evolving to the TRPG that is know today.
+
+## Front Mission
+<img src="http://3.bp.blogspot.com/-4OWDzsHsXzY/UAjIiI47v3I/AAAAAAAAAhQ/_c-a6BM9X-A/s1600/front+mission+game+play.png" height="200"/>
+
+_Front Mission in-game_
+
+Developed by G-Craft and distributed by Square Enix.
 
 
 
