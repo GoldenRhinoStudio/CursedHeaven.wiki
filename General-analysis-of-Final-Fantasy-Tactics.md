@@ -66,6 +66,71 @@ Final Fantasy Tactics sold more than 230.000 units on the first week in Japan, w
 The game was well received in the market, with its graphics, music and game system that made the game win an award as the best game for a portable video game console in the "7th Annual Interactive Achievement Awards". Some critics where centered on how the GameBoy Advance title lose dramatism on the story compared to the PlayStation version, and the simplification of the gameplay for the market of Nintendo portable players.
 On 2007, Final Fantasy appears 14th as one of the best games launched for the GameBoy Advance of all time and 67th as the best game of Nintendo.
 
-<table class="infobox wikitable" cellpadding="0" cellspacing="0" style="width:100%;border-bottom:none;margin:0em"><tbody><tr><th colspan="2" style="background:#d1dbdf">Aggregate scores</th></tr><tr><th style="background:#e8f4f8;text-align:center;vertical-align:middle">Aggregator</th><th style="background:#e8f4f8;vertical-align:middle">Score</th></tr><tr><td style="text-align:center;vertical-align:middle"><a href="/wiki/GameRankings" title="GameRankings">GameRankings</a></td><td style="text-align:center">88%<sup id="cite_ref-23" class="reference"><a href="#cite_note-23">[23]</a></sup></td></tr><tr><td style="text-align:center;vertical-align:middle"><a href="/wiki/Metacritic" title="Metacritic">Metacritic</a></td><td style="text-align:center">87/100<sup id="cite_ref-24" class="reference"><a href="#cite_note-24">[24]</a></sup></td></tr><tr><th colspan="2" style="background:#d1dbdf">Review scores</th></tr><tr><th style="background:#e8f4f8;text-align:center;vertical-align:middle">Publication</th><th style="background:#e8f4f8;vertical-align:middle">Score</th></tr><tr><td style="text-align:center;vertical-align:middle"><a href="/wiki/Edge_(magazine)" title="Edge (magazine)"><i>Edge</i></a></td><td style="text-align:center">7/10<sup id="cite_ref-25" class="reference"><a href="#cite_note-25">[25]</a></sup></td></tr><tr><td style="text-align:center;vertical-align:middle"><a href="/wiki/Electronic_Gaming_Monthly" title="Electronic Gaming Monthly"><i>EGM</i></a></td><td style="text-align:center">9/10<sup id="cite_ref-26" class="reference"><a href="#cite_note-26">[26]</a></sup></td></tr><tr><td style="text-align:center;vertical-align:middle"><a href="/wiki/Famitsu" title="Famitsu"><i>Famitsu</i></a></td><td style="text-align:center">34/40<sup id="cite_ref-27" class="reference"><a href="#cite_note-27">[27]</a></sup></td></tr><tr><td style="text-align:center;vertical-align:middle"><a href="/wiki/Game_Informer" title="Game Informer"><i>Game Informer</i></a></td><td style="text-align:center">9.5/10<sup id="cite_ref-gameinformer_28-0" class="reference"><a href="#cite_note-gameinformer-28">[28]</a></sup></td></tr><tr><td style="text-align:center;vertical-align:middle"><a href="/wiki/GameSpot" title="GameSpot"><i>GameSpot</i></a></td><td style="text-align:center">8.2/10<sup id="cite_ref-29" class="reference"><a href="#cite_note-29">[29]</a></sup></td></tr><tr><td style="text-align:center;vertical-align:middle"><a href="/wiki/IGN" title="IGN"><i>IGN</i></a></td><td style="text-align:center">9/10<sup id="cite_ref-30" class="reference"><a href="#cite_note-30">[30]</a></sup></td></tr><tr><td style="text-align:center;vertical-align:middle"><i>Nintendo World Report</i></td><td style="text-align:center">7.5/10<sup id="cite_ref-31" class="reference"><a href="#cite_note-31">[31]</a></sup></td></tr><tr><td style="text-align:center;vertical-align:middle"><a href="/wiki/X-Play" title="X-Play"><i>X-Play</i></a></td><td style="text-align:center"><span role="img" style="white-space:nowrap" title="4/5 stars"><img alt="4/5 stars" src="//upload.wikimedia.org/wikipedia/commons/thumb/5/51/Star_full.svg/11px-Star_full.svg.png" decoding="async" title="4/5 stars" width="11" height="11" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/5/51/Star_full.svg/17px-Star_full.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/5/51/Star_full.svg/22px-Star_full.svg.png 2x" data-file-width="108" data-file-height="110"><img alt="" src="//upload.wikimedia.org/wikipedia/commons/thumb/5/51/Star_full.svg/11px-Star_full.svg.png" decoding="async" width="11" height="11" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/5/51/Star_full.svg/17px-Star_full.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/5/51/Star_full.svg/22px-Star_full.svg.png 2x" data-file-width="108" data-file-height="110"><img alt="" src="//upload.wikimedia.org/wikipedia/commons/thumb/5/51/Star_full.svg/11px-Star_full.svg.png" decoding="async" width="11" height="11" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/5/51/Star_full.svg/17px-Star_full.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/5/51/Star_full.svg/22px-Star_full.svg.png 2x" data-file-width="108" data-file-height="110"><img alt="" src="//upload.wikimedia.org/wikipedia/commons/thumb/5/51/Star_full.svg/11px-Star_full.svg.png" decoding="async" width="11" height="11" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/5/51/Star_full.svg/17px-Star_full.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/5/51/Star_full.svg/22px-Star_full.svg.png 2x" data-file-width="108" data-file-height="110"><img alt="" src="//upload.wikimedia.org/wikipedia/commons/thumb/4/49/Star_empty.svg/11px-Star_empty.svg.png" decoding="async" width="11" height="11" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/4/49/Star_empty.svg/17px-Star_empty.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/4/49/Star_empty.svg/22px-Star_empty.svg.png 2x" data-file-width="108" data-file-height="110"></span><sup id="cite_ref-32" class="reference"><a href="#cite_note-32">[32]</a></sup></td></tr><tr><td style="text-align:center;vertical-align:middle"><i>RPGFan</i></td><td style="text-align:center">8.1/10<sup id="cite_ref-33" class="reference"><a href="#cite_note-33">[33]</a></sup></td></tr><tr><td style="text-align:center;vertical-align:middle"><i><a href="/wiki/GameNOW" title="GameNOW">GameNOW</a></i></td><td style="text-align:center">10/10<sup id="cite_ref-gamenow_34-0" class="reference"><a href="#cite_note-gamenow-34">[34]</a></sup></td></tr></tbody></table>
+<table class="infobox wikitable" style="width: 100%; border-bottom: none; margin: 0em;" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<th style="background: #d1dbdf;" colspan="2">Aggregate scores</th>
+</tr>
+<tr>
+<th style="background: #e8f4f8; text-align: center; vertical-align: middle;">Aggregator</th>
+<th style="background: #e8f4f8; vertical-align: middle;">Score</th>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="GameRankings" href="/wiki/GameRankings">GameRankings</a></td>
+<td style="text-align: center;">88%<sup id="cite_ref-23" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="Metacritic" href="/wiki/Metacritic">Metacritic</a></td>
+<td style="text-align: center;">87/100<sup id="cite_ref-24" class="reference"></sup></td>
+</tr>
+<tr>
+<th style="background: #d1dbdf;" colspan="2">Review scores</th>
+</tr>
+<tr>
+<th style="background: #e8f4f8; text-align: center; vertical-align: middle;">Publication</th>
+<th style="background: #e8f4f8; vertical-align: middle;">Score</th>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="Edge (magazine)" href="/wiki/Edge_(magazine)"><em>Edge</em></a></td>
+<td style="text-align: center;">7/10<sup id="cite_ref-25" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="Electronic Gaming Monthly" href="/wiki/Electronic_Gaming_Monthly"><em>EGM</em></a></td>
+<td style="text-align: center;">9/10<sup id="cite_ref-26" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="Famitsu" href="/wiki/Famitsu"><em>Famitsu</em></a></td>
+<td style="text-align: center;">34/40<sup id="cite_ref-27" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="Game Informer" href="/wiki/Game_Informer"><em>Game Informer</em></a></td>
+<td style="text-align: center;">9.5/10<sup id="cite_ref-gameinformer_28-0" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="GameSpot" href="/wiki/GameSpot"><em>GameSpot</em></a></td>
+<td style="text-align: center;">8.2/10<sup id="cite_ref-29" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="IGN" href="/wiki/IGN"><em>IGN</em></a></td>
+<td style="text-align: center;">9/10<sup id="cite_ref-30" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><em>Nintendo World Report</em></td>
+<td style="text-align: center;">7.5/10<sup id="cite_ref-31" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="X-Play" href="/wiki/X-Play"><em>X-Play</em></a></td>
+<td style="text-align: center;">8/10<sup id="cite_ref-32" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><em>RPGFan</em></td>
+<td style="text-align: center;">8.1/10<sup id="cite_ref-33" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><em><a title="GameNOW" href="/wiki/GameNOW">GameNOW</a></em></td>
+<td style="text-align: center;">10/10<sup id="cite_ref-gamenow_34-0" class="reference"></sup></td>
+</tr>
+</tbody>
+</table>
 
 _Review Scores of Final Fantasy Tactics from the critics the year of release_
