@@ -133,4 +133,4 @@ On 2007, Final Fantasy appears 14th as one of the best games launched for the Ga
 </tbody>
 </table>
 
-_Review Scores of Final Fantasy Tactics from the critics the year of release_
+_Review Scores of Final Fantasy Tactics Advance_
