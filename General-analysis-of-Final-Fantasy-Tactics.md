@@ -9,12 +9,42 @@ In Final Fantasy Tactics the battles normally have some specific winning conditi
 Some of the first RPGs used a tactical form of combat such as "Tunnels of Doom"(1982), The Dragon and  Princess (1982) and Ultima III: Exodus(1983). Those games used the principle idea of tabletop role-playing games, such as Dungeons & Dragons evolving to the TRPG that is know today.
 
 ## Front Mission
-<img src="http://3.bp.blogspot.com/-4OWDzsHsXzY/UAjIiI47v3I/AAAAAAAAAhQ/_c-a6BM9X-A/s1600/front+mission+game+play.png" height="200"/>
+<img src="https://i.redd.it/evxlr9ikuqa01.jpg" 
+height="200"/>
+<img src="http://3.bp.blogspot.com/-4OWDzsHsXzY/UAjIiI47v3I/AAAAAAAAAhQ/_c-a6BM9X-A/s1600/front+mission+game+play.png" 
+height="200"/>
 
-_Front Mission in-game_
+_Front Mission cover and in-game footage_
 
-Developed by G-Craft and distributed by Square Enix.
+Developed by G-Craft and distributed by Square Enix on 1995.
+This was one game in a series of Front Mission games, having the genre of Tactic RPG, most important thing of this game was his story telling. The player's main goal is to destroy other enemies units, having to control a mecha and use the different weapons without being destroyed.
 
+## Vandal Hearts
+<img src="http://retroporuntubo.com/wp-content/uploads/2015/12/portada-vandal-hearts.jpg" height="200"/>
+<img src="https://i.ytimg.com/vi/nrLLx9nCoC4/maxresdefault.jpg" height="200"/>
+
+_Vandal Hearts cover and in-game footage_ 
+
+Developed and distributed by Konami on 1996.
+This game is a turn-based Tactical RPG using a 3D dimensional enviroment allowing the player to rotate it. The player will control a party and have to defeat all enemies on the field without letting the enemies kill the leader of the party. Depending on the mission the player will have to complete some goals to pass the mission. 
+
+## Fire Emblem
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Fe1box.jpg/220px-Fe1box.jpg" height="200"/>
+<img src="https://i.ytimg.com/vi/RDfO-YStuKU/maxresdefault.jpg" height="200"/>
+
+_Fire Emblem cover and in-game footage_ 
+
+Developed by Intelligent Systems and distributed by Nintendo on 1990.
+This game is considered among the firsts, if not the first Tactic RPG game. This game is the first of a series of 15 games, all of them let the player control a group of characters traveling through the world to complete their main mission. Also this game contains some basic aspects of traditional RPGs to customize all characters equipment, abilities and more.
+
+## Disgaea: Hour of Darkness
+<img src="https://images-na.ssl-images-amazon.com/images/I/510ybWi0T5L._SY445_.jpg" height="200"/>
+<img src="https://i.ytimg.com/vi/m_GfpyEKYGQ/hqdefault.jpg" height="200"/>
+
+_Disgaea: Hour of Darkness cover and in-game footage_ 
+
+Developed and distributed by  Nippon Ichi Software on 2003.
+Disgaea is a Tactical RPG. Battle gameplay takes place on a map divided into a square grid. The player controls a squad of humanoid units and monsters, and have to defeat all enemies in the map, the player will be able to damage one single unit or an area of the map. One interesting gameplay mechanic is that the player can capture some enemies and convert them as allies.
 
 
 # Market Positioning
