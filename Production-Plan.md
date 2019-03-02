@@ -1,4 +1,4 @@
-# Contents of the section
+# Content of the section
 * [General Team Calendar](#general-team-calendar)
 * [Risk and Contingency List](#risk-and-contingency-list)
 * [Group Meetings](#group-meetings)
@@ -6,9 +6,9 @@
 
 
 # General Team Calendar 
-Is a document where all the team tasks will be shown in order to make mambers know what are thier responsabilities...
+Is a document where all the team tasks will be shown in order to make members know what are their responsibilities...
 
-To organize and assign the tasks eficciently, a calendar of non-available hours has been done...
+To organize and assign the tasks efficiently, a calendar of non-available hours has been done...
 
 
 ## Sprints
