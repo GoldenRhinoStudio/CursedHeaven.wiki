@@ -34,4 +34,4 @@ While playing the game, the player will have the option of opening this menu by 
 5. The "**Exit**" button will close the game.
 
 ![In-Game Menu's Diagram](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/IN-GAME%20MENU.png)
-**Diagram showing where each in-game menu's button brings you to*
+*Diagram showing where each in-game menu's button brings you to*
