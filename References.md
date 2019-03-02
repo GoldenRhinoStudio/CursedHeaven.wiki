@@ -2,7 +2,7 @@ In this section we have put all the reference links to the pages we have checked
 * [DevCrumbs' Concept Discovery](https://github.com/DevCrumbs/Warcraft-II/wiki)
 * [Computer Games MMU's TDD](https://computergamesmmu.files.wordpress.com/2012/10/technical-design-document-final.pdf)
 * [Gantt Chart Information](https://www.teamgantt.com/blog/gantt-chart-example)
-* [Tactial RPG](https://en.wikipedia.org/wiki/Tactical_role-playing_game)
+* [Tactical RPG](https://en.wikipedia.org/wiki/Tactical_role-playing_game)
 * [Front Mission](https://en.wikipedia.org/wiki/Front_Mission_(video_game))
 * [Ogre Battle: The March of the Black Queen](https://en.wikipedia.org/wiki/Ogre_Battle:_The_March_of_the_Black_Queen#Development)
 * [Disgaea: Hour of Darkness](https://en.wikipedia.org/wiki/Disgaea:_Hour_of_Darkness)
