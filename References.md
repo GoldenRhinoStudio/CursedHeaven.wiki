@@ -5,7 +5,7 @@ In this section we have put all the reference links to the pages we have checked
 
 ### General Analysis
 * [Tactical RPG](https://en.wikipedia.org/wiki/Tactical_role-playing_game)
-* [Final Fantasy Tactics Advance](https://es.wikipedia.org/wiki/Final_Fantasy_Tactics_Advance)
+* [Final Fantasy Tactics Advance](https://en.wikipedia.org/wiki/Final_Fantasy_Tactics_Advance)
 * [Front Mission](https://en.wikipedia.org/wiki/Front_Mission_(video_game))
 * [Ogre Battle: The March of the Black Queen](https://en.wikipedia.org/wiki/Ogre_Battle:_The_March_of_the_Black_Queen#Development)
 * [Disgaea: Hour of Darkness](https://en.wikipedia.org/wiki/Disgaea:_Hour_of_Darkness)
