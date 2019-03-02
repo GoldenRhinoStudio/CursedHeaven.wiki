@@ -1,21 +1,20 @@
-# Production Plan
-In this section is explained...
+# Contents of the section
 * [General Team Calendar](#general-team-calendar)
 * [Risk and Contingency List](#risk-and-contingency-list)
 * [Group Meetings](#group-meetings)
 
 
 
-## General Team Calendar 
+# General Team Calendar 
 Is a document where all the team tasks will be shown in order to make mambers know what are thier responsabilities...
 
 To organize and assign the tasks eficciently, a calendar of non-available hours has been done...
 
 
-### Sprints
+## Sprints
 
-### Milestones
-#### Concept Discovery
+## Milestones
+### Concept Discovery
 Exlpain what it is
 
 * Welcome Page
@@ -50,17 +49,19 @@ Exlpain what it is
 
 _Delivery date: 10th March_
 
-#### Vertical Slice
+### Vertical Slice
 
 _Delivery date: 22th April_
-#### Alpha
+### Alpha
 
 _Delivery date: 19th May_
-#### Gold
+### Gold
 
 _Delivery date: 2th June_
 
 
-## Risk and Contingency List
+# Risk and Contingency List
 
-## Group Meetings
+# Group Meetings
+
+Go [back to top](#contents-of-the-section)
