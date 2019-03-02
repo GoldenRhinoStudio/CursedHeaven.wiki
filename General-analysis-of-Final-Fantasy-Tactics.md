@@ -61,3 +61,8 @@ Developed by Quest and released on 2003.
 Ogre Battle mixes movement elements of a Real-Time Tactics Game with the character development and combat of a RPG. The game consists of a series of battles in which the player deploys units to fight against enemies and liberate occupied towns and temples. A variety of character types can be recruited, ranging from common to rare, many of whom can change class with experience points. As a result, the character will either evolve or become an entirely new soldier with different abilities.
 
 # Market Positioning
+Final Fantasy Tactics sold more than 230000 units on the first week in Japan, with a total of 450000 on 2003. Months later Square Enix announced that the game had reached the milions units sold between Europe and United States.
+
+The game was well received in the market, with its graphics, music and game system that made the game win an award as the best game for a portable video game console in the "7th Annual Interactive Achievement Awards". Some critics where centered on how the GameBoy Advance title lose dramatism on the story compared to the PlayStation version, and the simplification of the gameplay for the market of Nintendo portable players.
+
+On 2007, Final Fantasy appears 14th as one of the best games launched for the GameBoy Advance of all time and 67th as the best game of Nintendo.
