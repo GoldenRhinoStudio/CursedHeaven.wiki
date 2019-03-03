@@ -1,5 +1,4 @@
-# User Interface Document
-
+# Content of the section
 In this section is explained the way in which the user interface will be displayed in our game. The interfaces in which this document is focused are:
 * [Main Menu](#main-menu)
 * [Choose Character](#choose-character)
