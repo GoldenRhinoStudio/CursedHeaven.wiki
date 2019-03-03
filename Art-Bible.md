@@ -55,4 +55,5 @@ src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20
 ### Aseprite
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/Aseprite.jpg" alt="Aseprite" width="100" height="100">
+
 ## File Format
