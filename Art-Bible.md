@@ -10,15 +10,25 @@
 # Game Style Concept
 ## Characters & Color Palettes
 ### Black Mage
-![Black Mage](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/BlackMageC.jpg)
+
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/BlackMageC.jpg" alt="BlackMage" width="285" height="547">
+
 ### Rogue
-![Rogue](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/RogueC.jpg)
+
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/RogueC.jpg" alt="Rogue" width="360" height="430">
+
 ### Dragon Knight
-![Dragon Knight](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/DragonKnightC.png)
+
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/DragonKnightC.png" alt="DragonKnight" width="380" height="415.5">
+
 ### Tank
-![Tank](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/TitanC.png)
+
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/TitanC.png" alt="Tank" width="680" height="405">
+
 ### Old Man
-![Old Man](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/Doga.jpg)
+
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/Doga.jpg" alt="OldMan" width="346.5" height="500">
+
 ### Visual Hierarchy
 ## Scenarios
 ### Camera
