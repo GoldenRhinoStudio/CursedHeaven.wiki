@@ -40,9 +40,9 @@
 src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/ClipStudio.jpg" alt="PAINT" width="100" height="100">
 
 ### Tiled
-![Tiled](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/Tiled.png)
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/Tiled.png" alt="TILED" width="100" height="100">
 
 ### Aseprite
-![Aseprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/Aseprite.jpg)
 
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/Aseprite.jpg" alt="Aseprite" width="100" height="100">
 ## File Format
