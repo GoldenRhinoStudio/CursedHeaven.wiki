@@ -24,6 +24,9 @@ The main menu will be the first screen containing some user interface elements i
 
 ## Game HUD
 
+![Game's HUD](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/GAME%20HUD.png)
+*Display of the UI during the gameplay*
+
 ## Middle-Game Menu
 
 While playing the game, the player will have the option of opening this menu by clicking on the Escape button or by pressing the Gear button shown before. When this menu is opened, the game will automatically stop and the player will have several buttons indicating some options he has at the moment:
