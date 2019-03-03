@@ -33,10 +33,11 @@
 # Art Technology
 ## Art Tools
 ### Photoshop
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/Photoshop.jpg" alt="PHOTOSHOP" width="120" height="120">
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/Photoshop.jpg" alt="PHOTOSHOP" width="100" height="100">
 
 ### Clip Studio Paint
-![Clip Studio Paint](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/ClipStudio.jpg)
+![Clip Studio Paint]
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/ClipStudio.jpg"alt="PAINT" width="100" height="100">
 
 ### Tiled
 ![Tiled](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/Tiled.png)
