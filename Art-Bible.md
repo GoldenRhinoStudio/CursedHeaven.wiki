@@ -10,7 +10,7 @@
 ### Tank
 ### Old Man
 ## Color Palettes
-## Visual Hierarchy
+### Visual Hierarchy
 ## Scenarios
 ### Camera
 ### Scale
