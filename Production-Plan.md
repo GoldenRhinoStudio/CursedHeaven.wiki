@@ -10,6 +10,8 @@ Is a document where all the team tasks will be shown in order to make members kn
 
 To organize and assign the tasks efficiently, a [calendar of non-available hours](https://drive.google.com/open?id=1w-qSl9tkimW7y411hh2QvfrtK26T4MoH) has been done... 
 
+Our plan... [here](https://calendar.google.com/calendar?cid=NGtzMGRhMHN0ODVpNjJmcGdhcDM2cWdnNGdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
+
 
 ## Sprints
 
