@@ -11,3 +11,4 @@ In this section we have put all the reference links to the pages we have checked
 * [Disgaea: Hour of Darkness](https://en.wikipedia.org/wiki/Disgaea:_Hour_of_Darkness)
 * [Fire Emblem](https://fireemblem.fandom.com/wiki/Fire_Emblem:_Shadow_Dragon_and_the_Blade_of_Light)
 * [Vandal Hearts](https://en.wikipedia.org/wiki/Vandal_Hearts)
+* [Vandal Hearts](https://en.wikipedia.org/wiki/Game_Boy_Advance#Game_Boy_Advance)
