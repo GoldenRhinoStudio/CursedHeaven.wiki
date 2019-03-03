@@ -5,7 +5,7 @@
 * [Art Technology](#Art-Technology)
 
 # References
-![What](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/ArtBible/Concepts/MoodBoard.png)
+![Mood Board](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/MoodBoard.png)
 
 # Game Style Concept
 ## Characters
