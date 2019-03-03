@@ -2,7 +2,7 @@
 * [References](#References)
 * [Game Style Concept](#Game-Style-Concept)
 * [UI](#UI)
-* [Art Technology](#Art Technology)
+* [Art Technology](#Art-Technology)
 
 # References
 
