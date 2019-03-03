@@ -24,8 +24,22 @@ The main menu will be the first screen containing some user interface elements i
 
 ## Game HUD
 
+This section will talk about the game's HUD, explaining all the tools that the player has in order to understand the gameplay while playing. 
+
+The image below is just showing the display of the user interface elements in the game, the art is not the definitive one we will have, but this is just to show how the HUD will be seen in the final version of our game:
+
 ![Game's HUD](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/GAME%20HUD.png)
 *Display of the UI during the gameplay*
+
+All the elements shown above are the tools used by the player while playing, explained from left to right:
+* On the top left of the screen, we see a blue circle and two bars:
+  * The **blue circle** will show you the character you are, which you chose in the Chosing Character menu.
+  * The **green and red bar** is the lifebar, it will show the health points that the player has.
+  * The **green thin bar** will show the stamina of the player, meaning he will be able to use special attacks.
+* Below this, we find the **five boxes**. Each of them can contain an special ability of the player or an object which you can find through the map in order to use it. The **numbers** next to each of them are the button you'll have to press in order to activate its functionality.
+* In the middle of the screen, we can see a **yellow arrow**, this will be pointing to your character, in order for the player to be able to see easily where is he at every moment.
+* In the top-right of the screen, we see the **gear button**, this will open the [middle-game menu](#middle-game-menu) which will be explained in the next section.
+* The last element, in the bottom-right of the screen, we have the **minimap**, which will show a remote view of the map.
 
 ## Middle-Game Menu
 
