@@ -191,6 +191,77 @@ This game was originally released for Game Boy Advance, years later with the rel
 
 _Cover of Final Fantasy Tactics Advance_
 
-Final Fantasy Tactics Advance is a Tactical RPG game developed by Quest Corporation a company of SquareSoft on 2003 for Nintendo Game Boy Advance. This game forms part of the series of games Final Fantasy, where the player creates a clan with some charactes, being able to control their actions over a grid-like battlefield. The player are free to choose the classes, abilities and all the stadistics of their characters.
+Final Fantasy Tactics Advance is a Tactical RPG game developed and distributed by SquareSoft on 2003 for Nintendo Game Boy Advance. This game forms part of the series of games Final Fantasy, although there is a game named Final Fantasy Tactics and is very similar to this game, this game is not considered a direct sequel of that game. On this game the player creates a clan with some charactes, being able to control their actions over a grid-like battlefield. The player are free to choose the classes, abilities and all the stadistics of their characters. Years later of the release the game had a sequel for the Ninendo DS console named Final Fantasy Tactics A2: Grimoire of the Rift on 2007 and a re-release for the Nintendo Wii U Console on 2016.
 
-Years later of the release the game had a sequel for the Ninendo DS console named Final Fantasy Tactics A2: Grimoire of the Rift on 2007 and a re-release for the Nintendo Wii U Console on 2016.
+<table>
+<tbody>
+<tr>
+<th colspan="2">Final Fantasy Tactics Advance</th>
+</tr>
+<tr>
+<th scope="row">Developer(s)</th>
+<td>SquareSoft</td>
+</tr>
+<tr>
+<th scope="row">Publisher(s)</th>
+<td>
+<div>
+<ul>
+<li>SquareSoft</li>
+<li>Nintendo</li>
+</ul>
+</div>
+</td>
+</tr>
+<tr>
+<th scope="row">Director(s)</th>
+<td>Yuichi Murasawa</td>
+</tr>
+<tr>
+<th scope="row">Producer(s)</th>
+<td>Yasumi Matsuno</td>
+</tr>
+<tr>
+<th scope="row">Artist(s)</th>
+<td>Ryoma Itō<br />Hideo Minaba<br />Hiroshi Minagawa<br />Akihiko Yoshida</td>
+</tr>
+<tr>
+<th scope="row">Writer(s)</th>
+<td>Kyoko Kitahara<br />Jun Akiyama</td>
+</tr>
+<tr>
+<th scope="row">Composer(s)</th>
+<td>Hitoshi Sakimoto<br />Kaori Ohkoshi<br />Ayako Saso<br />Nobuo Uematsu</td>
+</tr>
+<tr>
+<th scope="row">Series</th>
+<td>Final Fantasy</td>
+</tr>
+<tr>
+<th scope="row">Platform(s)</th>
+<td>Game Boy Advance</td>
+</tr>
+<tr>
+<th scope="row">Release</th>
+<td>
+<div>
+<ul>
+<li>JP: February 14, 2003</li>
+<li>NA: September 8, 2003</li>
+<li>PAL: October 24, 2003</li>
+</ul>
+</div>
+</td>
+</tr>
+<tr>
+<th scope="row">Genre(s)</th>
+<td>Tactical role-playing</td>
+</tr>
+<tr>
+<th scope="row">Mode(s)</th>
+<td>Single-player, multiplayer</td>
+</tr>
+</tbody>
+</table>
+
+_Information about Final Fantasy Tactics Advance_
