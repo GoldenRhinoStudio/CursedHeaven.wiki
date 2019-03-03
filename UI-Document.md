@@ -11,6 +11,8 @@ To make it clearer, we will complement all the explanation with some images show
 
 The main menu will be the first screen containing some user interface elements in the game. 
 
+Here we are showing a concept display of the main menu's interface, the background, fonts and images are not the definitive ones, this is just a sketch of the disposition of the elements.
+
 ![Main Menu](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/MAIN%20MENU_img.png)
 *Display of the main menu*
 
