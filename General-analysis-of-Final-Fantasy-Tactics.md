@@ -191,4 +191,6 @@ This game was originally released for Game Boy Advance, years later with the rel
 
 _Cover of Final Fantasy Tactics Advance_
 
-Final Fantasy Tactics Advance is a Tactical RPG game developed by Quest Corporation a company of SquareSoft on 2003 for Nintendo Game Boy Advance. 
+Final Fantasy Tactics Advance is a Tactical RPG game developed by Quest Corporation a company of SquareSoft on 2003 for Nintendo Game Boy Advance. This game forms part of the series of games Final Fantasy, where the player creates a clan with some charactes, being able to control their actions over a grid-like battlefield. The player are free to choose the classes, abilities and all the stadistics of their characters.
+
+Years later of the release the game had a sequel for the Ninendo DS console named Final Fantasy Tactics A2: Grimoire of the Rift on 2007 and a re-release for the Nintendo Wii U Console on 2016.
