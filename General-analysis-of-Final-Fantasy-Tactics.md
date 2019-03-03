@@ -265,3 +265,5 @@ Final Fantasy Tactics Advance is a Tactical RPG game developed and distributed b
 </table>
 
 _Information about Final Fantasy Tactics Advance_
+
+# Plot and Narrative
