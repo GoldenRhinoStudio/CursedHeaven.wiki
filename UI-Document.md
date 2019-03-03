@@ -43,6 +43,12 @@ All the elements shown above are the tools used by the player while playing, exp
 ## Middle-Game Menu
 
 While playing the game, the player will have the option of opening this menu by clicking on the Escape button or by pressing the Gear button shown before. When this menu is opened, the game will automatically stop and the player will have several buttons indicating some options he has at the moment:
+
+![In-Game Menu's Display](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/IN-GAME%20MENU_img.png)
+*Display of the in-game menu*
+
+The buttons options will follow this rules: 
+
 1. The "**Continue**" button will close this menu and resume the game.
 2. The "**Save**" option will save the actual state of the game.
 3. The "**Settings**" button will open a little menu which will give him the same three options given in the main menu's settings: volume, frame rate cap and fullscreen.
