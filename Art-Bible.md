@@ -8,7 +8,7 @@
 ![Mood Board](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/MoodBoard.png)
 
 # Game Style Concept
-## Characters
+## Characters & Color Palettes
 ### Black Mage
 ![Black Mage](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/BlackMageC.jpg)
 ### Rogue
@@ -19,7 +19,6 @@
 ![Tank](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/TitanC.png)
 ### Old Man
 ![Old Man](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/Doga.jpg)
-## Color Palettes
 ### Visual Hierarchy
 ## Scenarios
 ### Camera
