@@ -184,3 +184,11 @@ This game was originally released for Game Boy Advance, years later with the rel
 </tr>
 </tbody>
 </table>
+
+# History of Final Fantasy Tactics Advance
+
+<img src="https://vignette.wikia.nocookie.net/es.finalfantasy/images/0/0c/Logo_Final_Fantasy_Tactics_Advance.jpg/revision/latest?cb=20080816135051" height="200" align="middle"/>
+
+_Cover of Final Fantasy Tactics Advance_
+
+Final Fantasy Tactics Advance is a Tactical RPG game developed by Quest Corporation a company of SquareSoft on 2003 for Nintendo Game Boy Advance. 
