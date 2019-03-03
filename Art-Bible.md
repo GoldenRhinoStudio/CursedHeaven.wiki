@@ -1,8 +1,12 @@
 # Art Bible Index
+* [References](#References)
+* [Game Style Concept](#Game-Style-Concept)
+* [UI](#UI)
+* [Art Technology](#Art Technology)
 
 # References
 
-# Game Style Soncept
+# Game Style Concept
 ## Characters
 ### Black Mage
 ### Rogue
