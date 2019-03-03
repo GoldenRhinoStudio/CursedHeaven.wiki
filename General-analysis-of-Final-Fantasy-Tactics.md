@@ -18,6 +18,16 @@ Developed by Intelligent Systems and distributed by Nintendo and released on 199
 
 This game is considered among the firsts, if not the first Tactic RPG game. This game is the first of a series of 15 games, all of them let the player control a group of characters traveling through the world to complete their main mission. Also this game contains some basic aspects of traditional RPGs to customize all characters equipment, abilities and more.
 
+## Ogre Battle: The March of the Black Queen (1993)
+<img src="https://m.media-amazon.com/images/M/MV5BMDJmMTVhZWItM2FhNS00ZDk0LWJhZDQtMmY3ODFlMjQzOWEwXkEyXkFqcGdeQXVyMTgwOTE5NDk@._V1_.jpg" height="200"/>
+<img src="https://fotos.trucoteca.com/fotos/15524/ogre-battle-the-march-of-the-black-queen-2.jpg" height="200"/>
+
+_Ogre Battle: The March of the Black Queen cover and in-game footage_ 
+
+Developed by Quest and released on 1993.
+
+Ogre Battle mixes movement elements of a Real-Time Tactics Game with the character development and combat of a RPG. The game consists of a series of battles in which the player deploys units to fight against enemies and liberate occupied towns and temples. A variety of character types can be recruited, ranging from common to rare, many of whom can change class with experience points. As a result, the character will either evolve or become an entirely new soldier with different abilities.
+
 ## Front Mission (1995)
 <img src="https://i.redd.it/evxlr9ikuqa01.jpg" 
 height="200"/>
@@ -49,16 +59,6 @@ _Disgaea: Hour of Darkness cover and in-game footage_
 Developed and distributed by Nippon Ichi Software and released on 2003.
 
 Disgaea is a Tactical RPG. Battle gameplay takes place on a map divided into a square grid. The player controls a squad of humanoid units and monsters, and have to defeat all enemies in the map, the player will be able to damage one single unit or an area of the map. One interesting gameplay mechanic is that the player can capture some enemies and convert them as allies.
-
-## Ogre Battle: The March of the Black Queen (2003)
-<img src="https://m.media-amazon.com/images/M/MV5BMDJmMTVhZWItM2FhNS00ZDk0LWJhZDQtMmY3ODFlMjQzOWEwXkEyXkFqcGdeQXVyMTgwOTE5NDk@._V1_.jpg" height="200"/>
-<img src="https://fotos.trucoteca.com/fotos/15524/ogre-battle-the-march-of-the-black-queen-2.jpg" height="200"/>
-
-_Ogre Battle: The March of the Black Queen cover and in-game footage_ 
-
-Developed by Quest and released on 2003.
-
-Ogre Battle mixes movement elements of a Real-Time Tactics Game with the character development and combat of a RPG. The game consists of a series of battles in which the player deploys units to fight against enemies and liberate occupied towns and temples. A variety of character types can be recruited, ranging from common to rare, many of whom can change class with experience points. As a result, the character will either evolve or become an entirely new soldier with different abilities.
 
 # Market Positioning
 Final Fantasy Tactics sold more than 230.000 units on the first week in Japan, with a total of 450.000 on 2003. Months later Square Enix announced that the game had reached the milion units sold between Europe and United States.
