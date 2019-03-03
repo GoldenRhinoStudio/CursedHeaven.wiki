@@ -33,7 +33,7 @@
 # Art Technology
 ## Art Tools
 ### Photoshop
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/Photoshop.jpg" alt="PHOTOSHOP" width="60" height="60">
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/Photoshop.jpg" alt="PHOTOSHOP" width="120" height="120">
 
 ### Clip Studio Paint
 ![Clip Studio Paint](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/ClipStudio.jpg)
