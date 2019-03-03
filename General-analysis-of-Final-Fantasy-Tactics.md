@@ -134,3 +134,53 @@ On 2007, Final Fantasy appears 14th as one of the best games launched for the Ga
 </table>
 
 _Review Scores of Final Fantasy Tactics Advance_
+
+# Technical Profile
+
+This game was originally released for Game Boy Advance, years later with the release of new Game Boy Advance SP all the games from the original version would be compatible with the original. In this case we will use the Original Game Boy Advance Technical Specifications:
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Nintendo-Game-Boy-Advance-Purple-FL.jpg/250px-Nintendo-Game-Boy-Advance-Purple-FL.jpg" height="200" align="middle"/>
+<table class="wikitable">
+
+<table>
+<tbody>
+<tr>
+<th>Size:</th>
+<td>approximately 14.45&nbsp;cm (5.69&nbsp;in) x 2.45&nbsp;cm (0.96&nbsp;in) x 8.2&nbsp;cm (3.2&nbsp;in) (LxWxH), 140&nbsp;g (4.9&nbsp;oz).</td>
+</tr>
+<tr>
+<th>Screen:</th>
+<td>2.9&nbsp;inches reflective thin-film transistor (TFT) color LCD.</td>
+</tr>
+<tr>
+<th>Power:</th>
+<td>2&times; AA batteries</td>
+</tr>
+<tr>
+<th valign="top">Battery life:</th>
+<td>approximately 15 hours on average while playing Game Boy Advance games (also dependent on the Game Pak being played, volume setting and any external peripherals being used - e.g. a screen light<sup id="cite_ref-faq_20-0" class="reference"></sup>)</td>
+</tr>
+<tr>
+<th>CPU:</th>
+<td>16.8&nbsp;MHz 32-bit ARM7TDMI with embedded memory. 8.4 or 4.2&nbsp;MHz Sharp LR35902 (8080-derived)
+<p>coprocessor for Game Boy backward compatibility.</p>
+</td>
+</tr>
+<tr>
+<th>Memory:</th>
+<td>32 kilobyte + 96 kilobyte VRAM (internal to the CPU), 256 kilobyte DRAM (outside the CPU).</td>
+</tr>
+<tr>
+<th>Resolution:</th>
+<td>240 &times; 160 pixels (3:2 aspect ratio).</td>
+</tr>
+<tr>
+<th valign="top">Color&nbsp;support:</th>
+<td>15-bit BGR (5 bits depth per channel), capable of displaying 512 simultaneous colors in "character mode" and 32,768 (2<sup>15</sup>) simultaneous colors in "bitmap mode".</td>
+</tr>
+<tr>
+<th>Sound:</th>
+<td>Dual 8-bit DAC for stereo sound (called Direct Sound), plus all legacy channels from Game Boy. The new DACs can be used to play back streams of wave data, or can be used to output multiple wave samples processed/mixed in software by the CPU.</td>
+</tr>
+</tbody>
+</table>
