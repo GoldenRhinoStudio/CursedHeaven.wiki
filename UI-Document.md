@@ -9,7 +9,12 @@ To make it clearer, we will complement all the explanation with some images show
 
 ## Main Menu
 
-The main menu will be the first screen containing some user interface elements in the game. In this menu, the player will have five different buttons:
+The main menu will be the first screen containing some user interface elements in the game. 
+
+![Main Menu](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/MAIN%20MENU_img.png)
+*Display of the main menu*
+
+In this menu, the player will have five different buttons:
 1. The "**Play**" button will start a new game.
 2. The "**Continue**" button will load the last saved state of the game.
 3. The "**Settings**" button will open a little menu with three different options: The first of them, the volume, to adjust it as the player wants; the second, the frame rate cap, the player can activate it or deactivate it; and the last, the fullscreen, on or off.
