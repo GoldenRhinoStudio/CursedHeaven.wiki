@@ -82,6 +82,10 @@ _Tank color palette_
 *Old Man color palette*
 
 ### Visual Hierarchy
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/ColorH.png" alt="ColorH" width="326" height="326">
+
+*Visual Heriarchy graphical explanation*
+
 ## Scenarios
 ### Camera
 ### Scale
