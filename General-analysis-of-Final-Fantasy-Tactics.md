@@ -199,11 +199,11 @@ Final Fantasy Tactics Advance is a Tactical RPG game developed and distributed b
 <th colspan="2">Final Fantasy Tactics Advance</th>
 </tr>
 <tr>
-<th scope="row">Developer(s)</th>
+<th scope="row">Developer</th>
 <td>SquareSoft</td>
 </tr>
 <tr>
-<th scope="row">Publisher(s)</th>
+<th scope="row">Publishers</th>
 <td>
 <div>
 <ul>
@@ -214,23 +214,23 @@ Final Fantasy Tactics Advance is a Tactical RPG game developed and distributed b
 </td>
 </tr>
 <tr>
-<th scope="row">Director(s)</th>
+<th scope="row">Director</th>
 <td>Yuichi Murasawa</td>
 </tr>
 <tr>
-<th scope="row">Producer(s)</th>
+<th scope="row">Producer</th>
 <td>Yasumi Matsuno</td>
 </tr>
 <tr>
-<th scope="row">Artist(s)</th>
+<th scope="row">Artists</th>
 <td>Ryoma Itō<br />Hideo Minaba<br />Hiroshi Minagawa<br />Akihiko Yoshida</td>
 </tr>
 <tr>
-<th scope="row">Writer(s)</th>
+<th scope="row">Writers</th>
 <td>Kyoko Kitahara<br />Jun Akiyama</td>
 </tr>
 <tr>
-<th scope="row">Composer(s)</th>
+<th scope="row">Composers</th>
 <td>Hitoshi Sakimoto<br />Kaori Ohkoshi<br />Ayako Saso<br />Nobuo Uematsu</td>
 </tr>
 <tr>
@@ -238,7 +238,7 @@ Final Fantasy Tactics Advance is a Tactical RPG game developed and distributed b
 <td>Final Fantasy</td>
 </tr>
 <tr>
-<th scope="row">Platform(s)</th>
+<th scope="row">Platform</th>
 <td>Game Boy Advance</td>
 </tr>
 <tr>
@@ -246,7 +246,7 @@ Final Fantasy Tactics Advance is a Tactical RPG game developed and distributed b
 <td>
 <div>
 <ul>
-<li>JP: February 14, 2003</li>
+<li>Japan: February 14, 2003</li>
 <li>NA: September 8, 2003</li>
 <li>PAL: October 24, 2003</li>
 </ul>
@@ -254,7 +254,7 @@ Final Fantasy Tactics Advance is a Tactical RPG game developed and distributed b
 </td>
 </tr>
 <tr>
-<th scope="row">Genre(s)</th>
+<th scope="row">Genre</th>
 <td>Tactical role-playing</td>
 </tr>
 <tr>
