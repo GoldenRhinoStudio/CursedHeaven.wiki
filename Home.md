@@ -1,5 +1,5 @@
 # Content of the section
-[The Game](#cursed-heaven)
+* [The Game](#cursed-heaven)
 * [The Team](#golden-rhino-studios)
 * [Index](#index)
 * [License](#license)
