@@ -258,7 +258,7 @@ Final Fantasy Tactics Advance is a Tactical RPG game developed and distributed b
 <td>Tactical role-playing</td>
 </tr>
 <tr>
-<th scope="row">Mode(s)</th>
+<th scope="row">Modes</th>
 <td>Single-player, multiplayer</td>
 </tr>
 </tbody>
