@@ -347,7 +347,7 @@ _Information about Final Fantasy Tactics Advance_
 </tbody>
 </table>
 
-## Antagonists
+### Antagonists
 <table>
 <tbody>
 <tr>
@@ -373,7 +373,7 @@ _Information about Final Fantasy Tactics Advance_
 </tbody>
 </table>
 
-## Other characters
+### Other characters
 <table>
 <tbody>
 <tr>
