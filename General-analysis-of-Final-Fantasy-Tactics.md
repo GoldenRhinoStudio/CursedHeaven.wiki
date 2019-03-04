@@ -267,3 +267,5 @@ Final Fantasy Tactics Advance is a Tactical RPG game developed and distributed b
 _Information about Final Fantasy Tactics Advance_
 
 # Plot and Narrative
+
+<div align="right"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Welcome-page" alt="< Previous")> < Previous</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Game-Design-Document" alt="Next >")> Next ></a> </div>
