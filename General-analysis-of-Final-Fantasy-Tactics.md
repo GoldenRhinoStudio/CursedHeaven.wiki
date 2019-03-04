@@ -402,10 +402,22 @@ There are four types of missions: regular, encounter, dispatch, and area:
 * In dispatch missions, which do not involve battle, Marche temporarily sends away one member from his party to complete a mission alone, and returns in time.
 * Area missions are usually a dispatch mission where Marche's clan can liberate certain regions to obtain bonuses and discounts at shops.
 
+Ivalice also introduces areas called jagds, lawless slums that Judges avoid. Jagds are the only places in the game in which a character can die; everywhere else, they are protected from death by the Judges and are simply knocked out.
+
 ### _Mission Limitations_
 
 1. Some missions, typically dispatch missions, require a special item to be in possession in order to accept the mission, meaning that has to been completed a specific mission to get that item.
 
 2. Others require a dispatch character to have a specific job class.
+
+### Tokens
+The world map is initially empty except for the starting location; it is customized as the player wins location "tokens" after certain missions. These tokens represent different terrains and settlements, such as plains, mountains, deserts, forests, and towns, that can be placed in slots on the world map.
+Items are rewarded to the player depending on the placement of the tokens. 
+
+
+### Multiplayer Functionality
+Tactics Advance also offers multiplayer capability for two players. Players may cooperate or 
+compete using a link-cable peripheral, and also trade items and party members. Additional 
+missions and items are also offered when players link.
 
 <div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki" alt="< Previous")> < Previous</a> | <a href="#tactical-rpg-genre" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Game-Design-Document" alt="Next >")> Next ></a> </div>
