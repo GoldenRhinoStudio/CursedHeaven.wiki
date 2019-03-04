@@ -12,7 +12,8 @@
 ### Black Mage
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/BlackMageC.jpg" alt="BlackMage" width="285" height="547">
-
+*Black Mage concept art*
+![Black Mage Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/BlackMageB.png?raw=true)
 ### Rogue
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/RogueC.jpg" alt="Rogue" width="360" height="430">
