@@ -57,3 +57,5 @@ src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/Aseprite.jpg" alt="Aseprite" width="100" height="100">
 
 ## File Format
+
+<div align="right"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Audio-Bible" alt="< Previous")> < Previous</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Tech-Design-Document" alt="Next >")> Next ></a> </div>
