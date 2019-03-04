@@ -404,11 +404,17 @@ There are four types of missions: regular, encounter, dispatch, and area:
 
 Ivalice also introduces areas called jagds, lawless slums that Judges avoid. Jagds are the only places in the game in which a character can die; everywhere else, they are protected from death by the Judges and are simply knocked out.
 
-### _Mission Limitations_
+<table>
+<tbody>
+<tr>
+<th>Mission Limitations</th>
+<td>
+1. Some missions, typically dispatch missions, require a special item to be in possession in order to accept the mission, meaning that has to been completed a specific mission to get that item.<br/><br/>
+2. Other missions require a dispatch character to have a specific job class.</td>
+</tr>
+</tbody>
+</table>
 
-1. Some missions, typically dispatch missions, require a special item to be in possession in order to accept the mission, meaning that has to been completed a specific mission to get that item.
-
-2. Others require a dispatch character to have a specific job class.
 
 ### Tokens
 The world map is initially empty except for the starting location; it is customized as the player wins location "tokens" after certain missions. These tokens represent different terrains and settlements, such as plains, mountains, deserts, forests, and towns, that can be placed in slots on the world map.
