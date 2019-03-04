@@ -67,3 +67,5 @@ _Delivery date: 2th June_
 # Record
 
 Go [back to top](#contents-of-the-section)
+
+<div align="right"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/QA-Plan" alt="< Previous")> < Previous</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/References" alt="Next >")> Next ></a> </div>
