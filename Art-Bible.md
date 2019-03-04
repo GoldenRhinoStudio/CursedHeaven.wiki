@@ -16,21 +16,41 @@
 *Black Mage concept art*
 
 ![Black Mage Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/BlackMageB.png)
+*Black Mage in game sprite*
+
 ### Rogue
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/RogueC.jpg" alt="Rogue" width="360" height="430">
+
+*Rogue concept art*
+
+![Rogue Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/RogueB.png)
+*Rogue in game sprite*
 
 ### Dragon Knight
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/DragonKnightC.png" alt="DragonKnight" width="380" height="415.5">
 
+*Dragon Knight concept art*
+
+![Dragon Knight Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DragonKnB.png)
+*Dragon Knight in game sprite*
+
 ### Tank
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/TitanC.png" alt="Tank" width="680" height="405">
+*Tank concept art*
+
+![Tank Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/TitanB.png)
+*Tank in game sprite*
 
 ### Old Man
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/Doga.jpg" alt="OldMan" width="346.5" height="500">
+*Old man concept art*
+
+![Old man Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DogaB.png)
+*Old Man in game sprite*
 
 ### Visual Hierarchy
 ## Scenarios
