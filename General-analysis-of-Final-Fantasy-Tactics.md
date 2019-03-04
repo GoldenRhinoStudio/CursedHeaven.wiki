@@ -393,5 +393,19 @@ _Information about Final Fantasy Tactics Advance_
 
 ## Gameplay
 
+In Final Fantasy Tactics Advance, turn-based tactical battles take place on a three-dimensional isometric field. The player takes the role of Marche, a clan leader; he must organize the clan's members and advance their status through missions that are offered in pubs.
+
+There are four types of missions: regular, encounter, dispatch, and area:
+
+* In regular missions, Marche's entire party ventures to a particular location to battle to advance into the story. 
+* In encounter missions, Marche's group battles a rival mercenary clan by purchasing a mission or meeting them on the map.
+* In dispatch missions, which do not involve battle, Marche temporarily sends away one member from his party to complete a mission alone, and returns in time.
+* Area missions are usually a dispatch mission where Marche's clan can liberate certain regions to obtain bonuses and discounts at shops.
+
+### _Mission Limitations_
+
+1. Some missions, typically dispatch missions, require a special item to be in possession in order to accept the mission, meaning that has to been completed a specific mission to get that item.
+
+2. Others require a dispatch character to have a specific job class.
 
 <div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki" alt="< Previous")> < Previous</a> | <a href="#tactical-rpg-genre" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Game-Design-Document" alt="Next >")> Next ></a> </div>
