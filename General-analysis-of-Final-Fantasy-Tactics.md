@@ -316,7 +316,7 @@ _Information about Final Fantasy Tactics Advance_
 </tbody>
 </table>
 
-### Special Characters
+### Special Playable Characters
 
 <table>
 <tbody>
@@ -338,7 +338,7 @@ _Information about Final Fantasy Tactics Advance_
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Secret%20Characters/mou-sage.jpg" width="100%" /></td>
-<td><strong>Quin</strong> is the member of the search party looking for Professor Auggie who originally posted the mission at the pub and, according to the mission board, is a student of Auggie's.<br /><br /> <strong>Gender:&nbsp;</strong>Female<br /><strong>Race:</strong>&nbsp;Nu mou<br /> <strong>Job:&nbsp;</strong>Sage</td>
+<td><strong>Quin</strong> is one of the six special recruits and the member of the search party looking for Professor Auggie who originally posted the mission at the pub and, according to the mission board, is a student of Auggie's.<br /><br /> <strong>Gender:&nbsp;</strong>Female<br /><strong>Race:</strong>&nbsp;Nu mou<br /> <strong>Job:&nbsp;</strong>Sage</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Secret%20Characters/sniper.jpg" width="100%" /></td>
