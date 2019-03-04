@@ -1,1 +1,3 @@
 In this section is explained...
+
+<div align="right"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/UI-Document" alt="< Previous")> < Previous</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Art-Bible" alt="Next >")> Next ></a> </div>
