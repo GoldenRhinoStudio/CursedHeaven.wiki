@@ -311,7 +311,7 @@ _Information about Final Fantasy Tactics Advance_
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Playable/cid.jpg" width="100%" /></td>
-<td><strong>Judgemaster Cid</strong> is Mewt Randell's father, he is the Judgemaster, leader of the Judges that enforce Ivalice's laws. While he can perform all of the duties of a normal judge, he also has the power to issue Advanced Laws, which can result in a Red Card for a character that takes any action forbidden by the Advanced Law.<br /><br /> <strong>Gender:&nbsp;</strong>Male<br /><strong>Race:</strong> Nu mou<br /> <strong>Job:&nbsp;</strong>Runeseeker</td>
+<td><strong>Judgemaster Cid</strong> is Mewt Randell's father, he is the Judgemaster, leader of the Judges that enforce Ivalice's laws. While he can perform all of the duties of a normal judge, he also has the power to issue Advanced Laws, which can result in a Red Card for a character that takes any action forbidden by the Advanced Law.<br /><br /> <strong>Gender:&nbsp;</strong>Male<br /><strong>Race:</strong> Human<br /> <strong>Job:&nbsp;</strong>Runeseeker</td>
 </tr>
 </tbody>
 </table>
