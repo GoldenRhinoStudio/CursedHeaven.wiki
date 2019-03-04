@@ -267,20 +267,19 @@ Final Fantasy Tactics Advance is a Tactical RPG game developed and distributed b
 _Information about Final Fantasy Tactics Advance_
 
 # Plot and Narrative
+
+### Main Story
 <table>
-<tbody>
-<tr>
-<td>
-Ivalice is a world created by four normal guys: Marche Radiuju, new student and resident of San Ivalice; Mewt Randell, a shy boy tied to the memory of his mother; Ritz Malheur, a classmate of Marche and Mewt with a strong temperament; and Doned Radiuju, Marche's younger brother, incapacitated by illness. Mewt discovers in an old book store an old tome containing a strange inscription. After reading it, Marche wakes up the next day in the magical world of Ivalice, an incarnation of the memories of the Final Fantasy video game that Mewt possessed.
-
-Marche is separated from his friends and lost in a strange world, but he does not hesitate to start a search that will take them all back home. His other friends and Mewt's father, Cid, discover little by little, after Marche's efforts, that this idyllic world is nothing more than a fantasy created to fulfill his wishes: Mewt is no longer humiliated, he has met again with his mother and is the prince of Ivalice; Ritz has lost the albino color of his hair; Doned can walk and is no longer sick; Marche is strong and athletic; Cid is the highest ranking officer in the nation and they all live in the videogame world they adore.
-
-In the end, Marche manages to return Ivalice to its original form. Thanks to the destruction of the crystals and the defeat of Li-Grim, it teaches the rest of the children that they can not live forever in a fantasy, but overcome their problems in the real world. Thanks to the experience, the group becomes stronger and they learn to live happily with their own real situation.
-</td>
-</tr>
-</tbody>
+  <tr>
+    <td>Ivalice is a world created by four normal guys: Marche Radiuju, new student and resident of San Ivalice; Mewt Randell, a shy boy tied to the memory of his mother; Ritz Malheur, a classmate of Marche and Mewt with a strong temperament; and Doned Radiuju, Marche's younger brother, incapacitated by illness. Mewt discovers in an old book store an old tome containing a strange inscription. After reading it, Marche wakes up the next day in the magical world of Ivalice, an incarnation of the memories of the Final Fantasy video game that Mewt possessed.<br><br>Marche is separated from his friends and lost in a strange world, but he does not hesitate to start a search that will take them all back home. His other friends and Mewt's father, Cid, discover little by little, after Marche's efforts, that this idyllic world is nothing more than a fantasy created to fulfill his wishes: Mewt is no longer humiliated, he has met again with his mother and is the prince of Ivalice; Ritz has lost the albino color of his hair; Doned can walk and is no longer sick; Marche is strong and athletic; Cid is the highest ranking officer in the nation and they all live in the videogame world they adore.<br><br>In the end, Marche manages to return Ivalice to its original form. Thanks to the destruction of the crystals and the defeat of Li-Grim, it teaches the rest of the children that they can not live forever in a fantasy, but overcome their problems in the real world. Thanks to the experience, the group becomes stronger and they learn to live happily with their own real situation.</td>
+  </tr>
 </table>
 
-In addition to the main story, there is the parallel story of the judges. This addition to the story, which can only be accessed after completing the 300 main missions of the game, shows the corruption of a group of judges that jeopardizes the integrity of the entire Ivalice system. After completing this chain of missions, we can observe an alternative ending in which Marche remains in Ivalice and becomes the next heir of the sword of the Great Judge of Cid.
+### Optional Story
+<table>
+  <tr>
+    <td>In addition to the main story, there is the parallel story of the judges. This addition to the story, which can only be accessed after completing the 300 main missions of the game, shows the corruption of a group of judges that jeopardizes the integrity of the entire Ivalice system. After completing this chain of missions, we can observe an alternative ending in which Marche remains in Ivalice and becomes the next heir of the sword of the Great Judge of Cid.</td>
+  </tr>
+</table>
 
 <div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki" alt="< Previous")> < Previous</a> -| <a href="#tactical-rpg-genre" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Game-Design-Document" alt="Next >")> Next ></a> </div>
