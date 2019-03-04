@@ -9,8 +9,10 @@
 ![Golden Rhino Studio logo](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/fftactics.jpg)
 *Final Fantasy Tactics concept art*
 
-Cursed Heaven is a dungeon crawler game based in the Game Boy Advance version of Final Fantasy Tactics. It is placed in a scenery full of floating islands connected by bridges. The game follows a story. In it, you take the role of -------------- The player will be able to choose between four fighting classes
+Cursed Heaven is a dungeon crawler game based in the Game Boy Advance version of Final Fantasy Tactics. 
+The game is set in an alternative timeline inside the FF universe, in which our brave hero must climb to the top of the floating islands. There, he will be able to place the Legendary Stone of the Sky in order to release Heaven from its' deadly curse.
 
+The player will be able to choose between two different character classes to face this challenging adventure around the realm of the floating islands. Exploring, fighting, collecting items, building your character... There's a lot to do in Cursed Heaven!
 # Golden Rhino Studios
 ![Golden Rhino Studio logo](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/banner.jpeg?raw=true)
 *Golden Rhino Studio, Genuine Gold Games*
