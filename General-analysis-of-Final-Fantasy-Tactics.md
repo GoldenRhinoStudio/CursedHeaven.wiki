@@ -282,4 +282,4 @@ _Information about Final Fantasy Tactics Advance_
   </tr>
 </table>
 
-<div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki" alt="< Previous")> < Previous</a> -| <a href="#tactical-rpg-genre" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Game-Design-Document" alt="Next >")> Next ></a> </div>
+<div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki" alt="< Previous")> < Previous</a> | <a href="#tactical-rpg-genre" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Game-Design-Document" alt="Next >")> Next ></a> </div>
