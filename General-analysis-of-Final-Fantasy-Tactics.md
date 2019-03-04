@@ -278,7 +278,7 @@ _Information about Final Fantasy Tactics Advance_
   </tr>
 </table>
 
-### Optional Story
+### Secret Story
 <table>
   <tr><th><img src="https://vignette.wikia.nocookie.net/finalfantasy/images/2/28/FFTA-GameCover.jpg/revision/latest?cb=20071223044041" width="1000"/></th>
     <td>In addition to the main story, there is the parallel story of the judges. This addition to the story, which can only be accessed after completing the 300 main missions of the game, shows the corruption of a group of judges that jeopardizes the integrity of the entire Ivalice system. After completing this chain of missions, we can observe an alternative ending in which Marche remains in Ivalice and becomes the next heir of the sword of the Great Judge of Cid.</td>
@@ -312,6 +312,37 @@ _Information about Final Fantasy Tactics Advance_
 <tr>
 <td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Playable/cid.jpg" width="100%" /></td>
 <td><strong>Judgemaster Cid</strong> is Mewt Randell's father, he is the Judgemaster, leader of the Judges that enforce Ivalice's laws. While he can perform all of the duties of a normal judge, he also has the power to issue Advanced Laws, which can result in a Red Card for a character that takes any action forbidden by the Advanced Law.<br /><br /> <strong>Gender:&nbsp;</strong>Male<br /><strong>Race:</strong> Nu mou<br /> <strong>Job:&nbsp;</strong>Runeseeker</td>
+</tr>
+</tbody>
+</table>
+
+### Special Characters
+
+<table>
+<tbody>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Secret%20Characters/redmage.jpg" alt="" width="100%" /></td>
+<td><strong>Eldena</strong> , a viera, is one of six special recruits in Final Fantasy Tactics Advance. Eldena was once a jail breaker in Ivalice.<br /><br /> <strong>Gender:</strong> Female<br /><strong>Race:</strong> Viera<br /> <strong>Job:</strong> Red Mage</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Secret%20Characters/mogknight.jpg" width="100%" /></td>
+<td><strong>Lini</strong> , a moogle, is one of six special recruits.<br /><br /><strong>Race:</strong> Moogle<br /> <strong>Job:</strong> Mog Knight</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Secret%20Characters/hunter.jpg" width="100%" /></td>
+<td><strong>Cheney</strong> is one of six special recruits.<br /><br /> <strong>Gender:</strong>&nbsp;Male<br /><strong>Race:</strong> Human<br /> <strong>Job:&nbsp;</strong>Hunter</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Secret%20Characters/gladiator.png" width="100%" /></td>
+<td><strong>Pallanza</strong>, a bangaa, is one of six special recruits in.<br /><br /><strong>Race:</strong> Bangaa<br /> <strong>Job:&nbsp;</strong>Gladiator</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Secret%20Characters/mou-sage.jpg" width="100%" /></td>
+<td><strong>Quin</strong> is the member of the search party looking for Professor Auggie who originally posted the mission at the pub and, according to the mission board, is a student of Auggie's.<br /><br /> <strong>Gender:&nbsp;</strong>Female<br /><strong>Race:</strong>&nbsp;Nu mou<br /> <strong>Job:&nbsp;</strong>Sage</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Secret%20Characters/sniper.jpg" width="100%" /></td>
+<td><strong>Littlevili</strong>, a viera, is one of six special recruits.<br /><br /> <strong>Gender:&nbsp;</strong>Female<br /><strong>Race:</strong>&nbsp;Viera<br /> <strong>Job:&nbsp;</strong>Sniper</td>
 </tr>
 </tbody>
 </table>
