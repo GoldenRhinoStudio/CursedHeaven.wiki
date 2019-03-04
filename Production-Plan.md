@@ -1,7 +1,7 @@
 # Content of the section
 * [General Team Calendar](#general-team-calendar)
 * [Risk and Contingency List](#risk-and-contingency-list)
-* [Group Meetings](#group-meetings)
+* [Record](#record)
 
 
 
@@ -64,6 +64,6 @@ _Delivery date: 2th June_
 
 # Risk and Contingency List
 
-# Group Meetings
+# Record
 
 Go [back to top](#contents-of-the-section)
