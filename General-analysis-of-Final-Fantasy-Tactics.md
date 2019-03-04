@@ -402,7 +402,7 @@ There are four types of missions: regular, encounter, dispatch, and area:
 * In **dispatch missions**, which do not involve battle, Marche temporarily sends away one member from his party to complete a mission alone, and returns in time.
 * **Area missions** are usually a dispatch mission where Marche's clan can liberate certain regions to obtain bonuses and discounts at shops.
 
-Ivalice also introduces areas called **jagds**, lawless slums that Judges avoid. Jagds are the only places in the game in which a character can die; everywhere else, they are protected from death by the Judges and are simply knocked out.
+Ivalice also introduces areas called **Jagds**, lawless slums that Judges avoid. Jagds are the only places in the game in which a character can die; everywhere else, they are protected from death by the Judges and are simply knocked out.
 
 <table>
 <tbody>
