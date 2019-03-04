@@ -58,4 +58,4 @@ src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20
 
 ## File Format
 
-<div align="right"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Audio-Bible" alt="< Previous")> < Previous</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Tech-Design-Document" alt="Next >")> Next ></a> </div>
+<div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Audio-Bible" alt="< Previous")> < Previous</a> | <a href="#content-of-the-section" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Tech-Design-Document" alt="Next >")> Next ></a> </div>
