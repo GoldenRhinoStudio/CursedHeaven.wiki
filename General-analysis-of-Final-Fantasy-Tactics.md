@@ -378,7 +378,7 @@ _Information about Final Fantasy Tactics Advance_
 <tbody>
 <tr>
 <td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Other/mewt%20randell.jpg" width="100%" /></td>
-<td><strong>Mewt Randell</strong> in Ivalice Mewt is the prince, since the Gran Grimoire book used his imagination to create the fantasy world. His father Cid is the Judgemaster, enforcing Ivalice's laws, while his mother, Queen Remedi, dead in the real world, is alive in Ivalice.<br /><br /> <strong>Gender:</strong> Male<br /><strong>Race:</strong> Human<br /> <strong>Type:</strong> Prince</td>
+<td><strong>Mewt Randell</strong> in Ivalice Mewt is the prince, since the Gran Grimoire book used his imagination to create the fantasy world. His father Cid is the Judgemaster, enforcing Ivalice's laws, while his mother, Queen Remedi, dead in the real world, is alive in Ivalice.<br /><br /> <strong>Gender:</strong> Male<br /><strong>Race:</strong> Human<br /> <strong>Job:</strong> Prince</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Other/nono.jpg" width="100%" /></td>
