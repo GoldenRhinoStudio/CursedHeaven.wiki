@@ -48,4 +48,4 @@ The platforms for which the game will be delivered will be the computers of the 
 
 Go [back to top](#content-of-the-section).
 
-<div align="right"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Art-Bible" alt="< Previous")> < Previous</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/QA-Plan" alt="Next >")> Next ></a> </div>
+<div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Art-Bible" alt="< Previous")> < Previous</a> | <a href="#content-of-the-section" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/QA-Plan" alt="Next >")> Next ></a> </div>
