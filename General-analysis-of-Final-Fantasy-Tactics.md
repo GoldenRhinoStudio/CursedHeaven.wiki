@@ -285,8 +285,38 @@ _Information about Final Fantasy Tactics Advance_
   </tr>
 </table>
 
-<div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki" alt="< Previous")> < Previous</a> | <a href="#tactical-rpg-genre" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Game-Design-Document" alt="Next >")> Next ></a> </div>
-
 ## Characters
+### Playable Characters
+<table>
+<tbody>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Playable/marche.jpg" alt="" width="100%" /></td>
+<td><strong>Marche Radiuju</strong> is the protagonist of Final Fantasy Tactics Advance. A young child who has just moved into a new town, Marche finds it hard to fit in until he makes two new friends: the shy Mewt Randell and the more outspoken Ritz Malheur. After the trio discovers an ancient book with Marche's brother Doned, they are transported to the magical world of Ivalice. Marche vows to return him and his friends back to their true reality.<br /><br /> <strong>Gender:</strong> Male<br /><strong>Race:</strong> Human<br /> <strong>Job:</strong> Soldier, Pladin</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Playable/Ritz.jpg" width="100%" /></td>
+<td><strong>Ritz Malheur</strong> is the female protagonist of Final Fantasy Tactics Advance, and the leader of Clan Ritz. The headstrong class head, she appears bossy, but has a vulnerable side.<br /><br /> <strong>Gender:</strong>&nbsp;Female<br /><strong>Race:</strong> Human (Viera)<br /> <strong>Job:</strong> Class Head, Fencer, Red Mage, Elementalist</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Playable/montblanc.jpg" width="100%" /></td>
+<td><strong>Montblanc</strong> is a recurring character in the Ivalice series of games. He is a hard-working moogle, and in all his appearances leads a clan. He finds Marche Radiuju after St. Ivalice transforms into the land of Ivalice, and later decides to help him revert the land to normal.<br /><br /> <strong>Gender:</strong>&nbsp;Male<br /><strong>Race:</strong> Moogle<br /> <strong>Job:&nbsp;</strong>Black Mage</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Playable/shara.jpg" width="100%" /></td>
+<td><strong>Shara</strong> is a viera who specializes in archery and a member of Ritz Malheur's clan who she quickly befriends. Her past is a mystery, and not much is known about her. Like Ritz, she also has white hair.<br /><br /> <strong>Gender:</strong>&nbsp;Female<br /><strong>Race:</strong> Viera<br /> <strong>Job:&nbsp;</strong>Archer, Sniper</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Playable/babus.jpg" width="100%" /></td>
+<td><strong>Babus Swain</strong> is Mewt Randell's nu mou assistant from Final Fantasy Tactics Advance. An experienced mage, he will do anything to protect Mewt.<br /><br /> <strong>Gender:&nbsp;</strong>Male<br /><strong>Race:</strong>&nbsp;Human<br /> <strong>Job:&nbsp;</strong>Judgemaster</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Playable/cid.jpg" width="100%" /></td>
+<td><strong>Judgemaster Cid</strong> is Mewt Randell's father, he is the Judgemaster, leader of the Judges that enforce Ivalice's laws. While he can perform all of the duties of a normal judge, he also has the power to issue Advanced Laws, which can result in a Red Card for a character that takes any action forbidden by the Advanced Law.<br /><br /> <strong>Gender:&nbsp;</strong>Male<br /><strong>Race:</strong> Nu mou<br /> <strong>Job:&nbsp;</strong>Runeseeker</td>
+</tr>
+</tbody>
+</table>
 
 ## Gameplay
+
+
+<div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki" alt="< Previous")> < Previous</a> | <a href="#tactical-rpg-genre" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Game-Design-Document" alt="Next >")> Next ></a> </div>
