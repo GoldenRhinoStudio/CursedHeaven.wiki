@@ -16,7 +16,12 @@
 *Black Mage concept art*
 
 ![Black Mage Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/BlackMageB.png)
+
 *Black Mage in game sprite*
+
+![Black Mage Color Palette](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/BMPal.png)
+
+*Black Mage color palette*
 
 ### Rogue
 
@@ -25,7 +30,13 @@
 *Rogue concept art*
 
 ![Rogue Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/RogueB.png)
+
 *Rogue in game sprite*
+
+![Rogue Color Palette](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/RPal.png)
+
+*Rogue in color palette*
+
 
 ### Dragon Knight
 
@@ -34,23 +45,41 @@
 *Dragon Knight concept art*
 
 ![Dragon Knight Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DragonKnB.png)
+
 *Dragon Knight in game sprite*
+
+![Dragon Knight Color palette](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DKPal.png)
+
+*Dragon Knight color palette*
+
 
 ### Tank
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/TitanC.png" alt="Tank" width="680" height="405">
+
 *Tank concept art*
 
 ![Tank Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/TitanB.png)
-*Tank in game sprite*
+
+_Tank in game sprite_
+
+![Tank Color Palette](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/TPal.png)
+
+_Tank color palette_
 
 ### Old Man
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/Doga.jpg" alt="OldMan" width="346.5" height="500">
+
 *Old man concept art*
 
 ![Old man Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DogaB.png)
+
 *Old Man in game sprite*
+
+![Old man Color Palette](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DPal.png)
+
+*Old Man color palette*
 
 ### Visual Hierarchy
 ## Scenarios
