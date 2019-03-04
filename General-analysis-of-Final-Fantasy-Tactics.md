@@ -347,6 +347,50 @@ _Information about Final Fantasy Tactics Advance_
 </tbody>
 </table>
 
+## Antagonists
+<table>
+<tbody>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Anthagonists/Llednar.jpg" width="100%" /></td>
+<td><strong>Llednar Twem</strong> is one of the main antagonists. He appears in the story after Marche Radiuju defeats the Totema Exodus, Llednar replaces Judgemaster Cid Randell as Prince Mewt's guardian and personal attendant. His job class is Biskmatar.<br /><br /> <strong>Gender:</strong> Male<br /><strong>Race:</strong> Human<br /> <strong>Type:</strong> Boss</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Anthagonists/remedi.jpg" width="100%" /></td>
+<td><strong>Queen Remedi</strong> is Prince Mewt's mother and the main antagonist. She is the Queen of Ivalice, and determines the Laws of the land with her husband Judgemaster Cid Randell.<br /><br /><strong>Genre:</strong> Female<br /> <strong>Race:</strong> Human<br /> <strong>Type:</strong> Boss</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Anthagonists/lyle.JPG" width="100%" /></td>
+<td><strong>Lyle</strong> is a resident of St. Ivalice. Lyle attends the same school where Marche Radiuju enrolled after moving into town, where he is the PE Head&mdash;a student, usually a boy, who cleans up after a PE lesson.<br /><br /> <strong>Gender:</strong>&nbsp;Male<br /><strong>Race:</strong> Human</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Anthagonists/colin.JPG" width="100%" /></td>
+<td><strong>Colin</strong> is a character. A resident of St. Ivalice, Colin attends the same school where Marche Radiuju enrolled after moving into town, where he is the PE Head&mdash;a student, usually a boy, who cleans up the place after PE.<br /><br /><strong>Genre:</strong> Male<br /><strong>Race:</strong> Human</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Anthagonists/guiness.JPG" width="100%" /></td>
+<td><strong>Guinness</strong> is a resident of St. Ivalice, Guinness attends the same school where Marche Radiuju enrolled after moving into town, where he is the D.J.&mdash;a popular student who gets to use the public address system.<br /><br /> <strong>Gender:&nbsp;</strong>Male<br /><strong>Race:</strong> Human</td>
+</tr>
+</tbody>
+</table>
+
+## Other characters
+<table>
+<tbody>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Other/mewt%20randell.jpg" width="100%" /></td>
+<td><strong>Mewt Randell</strong> in Ivalice Mewt is the prince, since the Gran Grimoire book used his imagination to create the fantasy world. His father Cid is the Judgemaster, enforcing Ivalice's laws, while his mother, Queen Remedi, dead in the real world, is alive in Ivalice.<br /><br /> <strong>Gender:</strong> Male<br /><strong>Race:</strong> Human<br /> <strong>Type:</strong> Prince</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Other/nono.jpg" width="100%" /></td>
+<td><strong>Nono</strong> is a recurring moogle in games set in Ivalice. He is Montblanc's younger brother, making him one of the six moogle siblings. Nono is involved with airships and his outfit resembles a green color swap of the Tinker job.<br /><br /><strong>Genre:</strong>&nbsp;Male<br /> <strong>Race:</strong>&nbsp;Moogle</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Other/doned.jpg" width="100%" /></td>
+<td><strong>Doned Radiuju</strong> is Marche's brother from Final Fantasy Tactics Advance. He is first introduced as wheelchair-bound kid, and is apparently suffering from an illness.<br /><br /><strong>Genre:</strong> Male<br /><strong>Race:</strong> Human</td>
+</tr>
+</tbody>
+</table>
+
 ## Gameplay
 
 
