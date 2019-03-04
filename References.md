@@ -13,4 +13,4 @@ In this section we have put all the reference links to the pages we have checked
 * [Vandal Hearts](https://en.wikipedia.org/wiki/Vandal_Hearts)
 * [Game Boy Advance](https://en.wikipedia.org/wiki/Game_Boy_Advance#Game_Boy_Advance)
 
-<div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Production-Plan" alt="< Previous")> < Previous</a> </div>
+<div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Production-Plan" alt="< Previous")> < Previous</a> </div> | <a href="#content-of-the-section" alt="Top")> Top</a> 
