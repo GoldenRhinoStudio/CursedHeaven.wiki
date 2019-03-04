@@ -82,4 +82,4 @@ If you are interested in what do we do or in our project you can contact us at o
 
 Go [back to top](#content-of-the-section).
 
-[Next >](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/General-analysis-of-Final-Fantasy-Tactics)
+<div align="right"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/General-analysis-of-Final-Fantasy-Tactics" alt="Next >")> Next ></a></div>
