@@ -415,6 +415,20 @@ Ivalice also introduces areas called **Jagds**, lawless slums that Judges avoid.
 </tbody>
 </table>
 
+### Law System
+Every day a certain action, element, weapon type, job skill, and/or status effect is forbidden to be used during that day during a standard engagement. If a fighter performs an action that involves the forbidden action, the Judge will issue the offender with a card. The type of card received will depend on the effect of the action.
+Before each battle, Judges will arrive at the start of every engagement and supervise as the opposing forces engage.
+
+If a unit breaks the law, if it is the first time it will be penalized with a yellow card in the case that the attack does not end in a KO. If it does it will be an automatically red card and will be removed from the battle. A unit can get a second card in the case that breaks the law for a second time. As clan leader, if Marche gets any time a red card it will be Game Over.
+
+There are some characters that have "Boss medals" that will prevent them from getting ever a Red Card.
+
+### Judge Points
+Judge Points are received from Judges by either successfully and legally KOing an opponent, or performing a recommended action during battle as stated by the Law of the day.
+Judge Points can be used for two purposes:
+1. Allow a character to use his/her "Combo" ability. When a Combo is activated, all current JP is used up and any allies who are nearby will join in, however, their JP will not be used. The more JP the initiating character has, the more damage the Combo will deal. 
+2. Summon the Totemas when they are unlocked. Every invocation of a Totemas consumes 10 JP.
+
 
 ### Tokens
 The world map is initially empty except for the starting location; it is customized as the player wins location "tokens" after certain missions. These tokens represent different terrains and settlements, such as plains, mountains, deserts, forests, and towns, that can be placed in slots on the world map.
