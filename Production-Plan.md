@@ -29,19 +29,10 @@ To organize and assign the tasks efficiently, a [calendar of non-available hours
 
 ## Milestones
 ### Concept Discovery
-Exlpain what it is
 
 * Welcome Page
-  - Game title and description
-  - Team and our responsabilities
-  - Index
-  - License
 
 * General Analysis of the original game
-  - Genre, comparison, market position
-  - Technical profile
-  - History of the game
-  - Plot and narrative
 
 * GDD (Game Design Document)
 
@@ -56,10 +47,6 @@ Exlpain what it is
 * QA Plan
 
 * Production Plan
-  - Calendar of work
-  - Risk and Contingency list
-  - Gantt Chart
-  - Record of team meetings and postmortems
 
 _Delivery date: 10th March_
 
@@ -77,7 +64,9 @@ _Delivery date: 2th June_
 # Risk and Contingency List
 Starting a project of this magnitude with a team who haven't worked together before is quite risky. So, that's why is important to make a list in order to evaluate posible problems that could happen during the project in order avoid them.
 
-* If 
+* **If in a weekly sprint is not achieved what is expected:** We must do as much as we can to finish that sprint as soon as possible in order to not postpone the next sprint. 
+
+* 
 # Record
 
 <div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/QA-Plan" alt="< Previous")> < Previous</a> | <a href="#content-of-the-section" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/References" alt="Next >")> Next ></a> </div>
