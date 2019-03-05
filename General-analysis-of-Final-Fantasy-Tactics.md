@@ -9,8 +9,8 @@ In Final Fantasy Tactics the battles normally have some specific winning conditi
 Some of the first RPGs used a tactical form of combat such as "Tunnels of Doom"(1982), The Dragon and  Princess (1982) and Ultima III: Exodus(1983). Those games used the principle idea of tabletop role-playing games, such as Dungeons & Dragons evolving to the TRPG that is know today.
 
 ## Fire Emblem (1990)
-<img src="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Fe1box.jpg/220px-Fe1box.jpg" height="200"/>
-<img src="https://i.ytimg.com/vi/RDfO-YStuKU/maxresdefault.jpg" height="200"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FireEmblem_Cover.jpg" height="200"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FireEmblem_Game.jpg" height="200"/>
 
 _Fire Emblem cover and in-game footage_ 
 
