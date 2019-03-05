@@ -18,6 +18,8 @@ _Month of April_
 _Month of May_
 
 You can also see our calendar clicking on this [link](https://calendar.google.com/calendar?cid=NGtzMGRhMHN0ODVpNjJmcGdhcDM2cWdnNGdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
+
+
 To organize and assign the tasks efficiently, a [calendar of non-available hours](https://drive.google.com/open?id=1w-qSl9tkimW7y411hh2QvfrtK26T4MoH) has been done... 
 
 
@@ -73,7 +75,9 @@ _Delivery date: 2th June_
 
 
 # Risk and Contingency List
+Starting a project of this magnitude with a team who haven't worked together before is quite risky. So, that's why is important to make a list in order to evaluate posible problems that could happen during the project in order avoid them.
 
+* If 
 # Record
 
 <div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/QA-Plan" alt="< Previous")> < Previous</a> | <a href="#content-of-the-section" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/References" alt="Next >")> Next ></a> </div>
