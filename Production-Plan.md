@@ -72,4 +72,9 @@ In order to track all the information about weekly meeting
 
 You can see the full document clicking [here](https://docs.google.com/spreadsheets/d/1QPwQQdLMp2np4aBnv_xdDIKyT-ymRTDLJKuphTYTkgA/edit?usp=sharing)
 
+
+In order to calculate the deviation of time of the tasks done by each of our members
+
+You can see the full document clicking [here](https://docs.google.com/spreadsheets/d/17BQh-mORJVjEHHqzh4RKByNQ1_P1ZbTkqzVig0Kp-SI/edit?usp=sharing)
+
 <div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/QA-Plan" alt="< Previous")> < Previous</a> | <a href="#content-of-the-section" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/References" alt="Next >")> Next ></a> </div>
