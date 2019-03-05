@@ -395,6 +395,10 @@ _Information about Final Fantasy Tactics Advance_
 
 In Final Fantasy Tactics Advance, turn-based tactical battles take place on a three-dimensional isometric field. The player takes the role of Marche, a clan leader; he must organize the clan's members and advance their status through missions that are offered in pubs.
 
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/battle.png" height="200"/>
+
+_Battle Footage_
+
 There are four types of missions: regular, encounter, dispatch, and area:
 
 * In **regular missions**, Marche's entire party ventures to a particular location to battle to advance into the story. 
@@ -449,11 +453,19 @@ The world map is initially empty except for the starting location; it is customi
 Items are rewarded to the player depending on the placement of the tokens. 
 
 ### Job System
-There are 34 Jobs in the game that set different character's stats, equipment, and abilities.
+There are 25 Jobs in the game that set different character's stats, equipment, and abilities.
 Units have a primary job which determines the stat boosts they receive when they level up and the attributes associated with that class. A unit may also have a secondary job set of abilities, where it can use any abilities of the selected job, but with the stat profile of the primary job.
+
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Job_Menu.png" height="200"/>
+
+_Stats & Jobs Menu_
 
 When a battle is completed, characters will receive Ability Points distributed over their currently equipped weapons or items. Once a target amount of AP has been accumulated for a given ability, the character will master that ability, allowing the character to use them at any time, regardless of items equipped and job chosen. 
 Mastery of abilities in different jobs will eventually allow the character access to more jobs.
+
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/ability_points.png" height="200"/>
+
+_Abilities Menu_
 
 ### Multiplayer Functionality
 Tactics Advance also offers multiplayer capability for two players. Players may cooperate or 
