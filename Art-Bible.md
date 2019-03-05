@@ -98,7 +98,11 @@ _Tank color palette_
 
 ## Visual Heriarchy
 ## Camera
-## UI graphics
+## Level of detail
+### Character detail
+### Map detail
+
+# UI graphics
 
 # Art Technology
 ## Art Tools
