@@ -437,7 +437,9 @@ Items are rewarded to the player depending on the placement of the tokens. 
 ### Job System
 There are 34 Jobs in the game that set different character's stats, equipment, and abilities.
 Units have a primary job which determines the stat boosts they receive when they level up and the attributes associated with that class. A unit may also have a secondary job set of abilities, where it can use any abilities of the selected job, but with the stat profile of the primary job.
-When a battle is completed, characters will receive Ability Points distributed over their currently equipped weapons or items. Once a target amount of AP has been accumulated for a given ability, the character will master that ability, allowing the character to use them at any time, regardless of items equipped and job chosen. Mastery of abilities in different jobs will eventually allow the character access to more jobs.
+
+When a battle is completed, characters will receive Ability Points distributed over their currently equipped weapons or items. Once a target amount of AP has been accumulated for a given ability, the character will master that ability, allowing the character to use them at any time, regardless of items equipped and job chosen. 
+Mastery of abilities in different jobs will eventually allow the character access to more jobs.
 
 ### Multiplayer Functionality
 Tactics Advance also offers multiplayer capability for two players. Players may cooperate or 
