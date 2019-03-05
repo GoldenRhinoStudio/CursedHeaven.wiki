@@ -423,8 +423,22 @@ If a unit breaks the law, if it is the first time it will be penalized with a ye
 
 There are some characters that have "Boss medals" that will prevent them from getting ever a Red Card.
 
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Yellow_Card.png" height="200"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Red_Card.png" height="200"/>
+
+_Judge showing Yellow and Red card_
+
 ### Judge Points
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Judge_point.png" height="200"/>
+
+_Player receiveing Judge Points_
+
 Judge Points are received from Judges by either successfully and legally KOing an opponent, or performing a recommended action during battle as stated by the Law of the day.
+
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Judge_Points.png" height="200"/>
+
+_Player Judge Points_
+
 Judge Points can be used for two purposes:
 1. Allow a character to use his/her "Combo" ability. When a Combo is activated, all current JP is used up and any allies who are nearby will join in, however, their JP will not be used. The more JP the initiating character has, the more damage the Combo will deal. 
 2. Summon the Totemas when they are unlocked. Every invocation of a Totemas consumes 10 JP.
