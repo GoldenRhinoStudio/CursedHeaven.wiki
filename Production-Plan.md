@@ -70,6 +70,6 @@ Starting a project of this magnitude with a team who haven't worked together bef
 # Record
 In order to track all the information about weekly meeting
 
-You can see the full document clicking [here](https://drive.google.com/file/d/1sl2bFg9McZ--X2u0fkdspjck-0-sjH51/view?usp=sharing)
+You can see the full document clicking [here](https://docs.google.com/spreadsheets/d/1QPwQQdLMp2np4aBnv_xdDIKyT-ymRTDLJKuphTYTkgA/edit?usp=sharing)
 
 <div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/QA-Plan" alt="< Previous")> < Previous</a> | <a href="#content-of-the-section" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/References" alt="Next >")> Next ></a> </div>
