@@ -98,6 +98,7 @@ _Tank color palette_
 
 ## Visual Heriarchy
 ## Camera
+## UI graphics
 
 # Art Technology
 ## Art Tools
