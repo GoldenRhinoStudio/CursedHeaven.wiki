@@ -6,7 +6,7 @@
 
 
 # General Team Calendar 
-In order to develop Cursed Heaven, we have created a calendar where Is a document where all the team tasks will be shown in order to make members know what are their responsibilities...
+Cursed Heaven is expected to be developed before 2th June. To achieve it, we have created a calendar where Is a document where all the team tasks will be shown in order to make members know what are their responsibilities...
 
 [[https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/PlanProduction/march_calendar.PNG]]
 _Month of March_
