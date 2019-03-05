@@ -8,6 +8,15 @@
 # General Team Calendar 
 In order to develop Cursed Heaven, we have created a calendar where Is a document where all the team tasks will be shown in order to make members know what are their responsibilities...
 
+[[https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/PlanProduction/march_calendar.PNG]]
+_Month of March_
+
+[[https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/PlanProduction/april_calendar.PNG]]
+_Month of April_
+
+[[https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/PlanProduction/may_calendar.PNG]]
+_Month of May_
+
 To organize and assign the tasks efficiently, a [calendar of non-available hours](https://drive.google.com/open?id=1w-qSl9tkimW7y411hh2QvfrtK26T4MoH) has been done... 
 
 Our plan... [here](https://calendar.google.com/calendar?cid=NGtzMGRhMHN0ODVpNjJmcGdhcDM2cWdnNGdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
