@@ -10,6 +10,7 @@
 # Game Style Concept
 ## Characters & Color Palettes
 ### Black Mage
+#### Lore
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/BlackMageC.jpg" alt="BlackMage" width="285" height="547">
 
@@ -24,6 +25,8 @@
 *Black Mage color palette*
 
 ### Rogue
+#### Lore
+
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/RogueC.jpg" alt="Rogue" width="360" height="430">
 
@@ -39,6 +42,7 @@
 
 
 ### Dragon Knight
+#### Lore
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/DragonKnightC.png" alt="DragonKnight" width="380" height="415.5">
 
@@ -54,6 +58,7 @@
 
 
 ### Tank
+#### Lore
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/TitanC.png" alt="Tank" width="680" height="405">
 
@@ -68,6 +73,7 @@ _Tank in game sprite_
 _Tank color palette_
 
 ### Old Man
+#### Lore
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/Doga.jpg" alt="OldMan" width="346.5" height="500">
 
@@ -81,20 +87,17 @@ _Tank color palette_
 
 *Old Man color palette*
 
-### Visual Hierarchy
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/ColorH.png" alt="ColorH" width="326" height="326">
-
-*Visual Heriarchy graphical explanation*
 
 ## Scenarios
-### Camera
 ### Scale
-### Level of detail
+### Tile Maps
+#### 1
+#### Tile Color Palette
+#### 2
+#### Tile Color Palette
 
-# UI
-## Main Menu
-## In Game
-## UI Font
+## Visual Heriarchy
+## Camera
 
 # Art Technology
 ## Art Tools
