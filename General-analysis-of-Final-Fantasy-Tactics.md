@@ -19,8 +19,8 @@ Developed by Intelligent Systems and distributed by Nintendo and released on 199
 This game is considered among the firsts, if not the first Tactic RPG game. This game is the first of a series of 15 games, all of them let the player control a group of characters traveling through the world to complete their main mission. Also this game contains some basic aspects of traditional RPGs to customize all characters equipment, abilities and more.
 
 ## Ogre Battle: The March of the Black Queen (1993)
-<img src="https://m.media-amazon.com/images/M/MV5BMDJmMTVhZWItM2FhNS00ZDk0LWJhZDQtMmY3ODFlMjQzOWEwXkEyXkFqcGdeQXVyMTgwOTE5NDk@._V1_.jpg" height="200"/>
-<img src="https://fotos.trucoteca.com/fotos/15524/ogre-battle-the-march-of-the-black-queen-2.jpg" height="200"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/OggreBattle_Cover.jpg" height="200"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/OgreBattle_Game.jpg" height="200"/>
 
 _Ogre Battle: The March of the Black Queen cover and in-game footage_ 
 
@@ -29,9 +29,9 @@ Developed by Quest and released on 1993.
 Ogre Battle mixes movement elements of a Real-Time Tactics Game with the character development and combat of a RPG. The game consists of a series of battles in which the player deploys units to fight against enemies and liberate occupied towns and temples. A variety of character types can be recruited, ranging from common to rare, many of whom can change class with experience points. As a result, the character will either evolve or become an entirely new soldier with different abilities.
 
 ## Front Mission (1995)
-<img src="https://i.redd.it/evxlr9ikuqa01.jpg" 
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FrontMission_Cover.jpg" 
 height="200"/>
-<img src="http://3.bp.blogspot.com/-4OWDzsHsXzY/UAjIiI47v3I/AAAAAAAAAhQ/_c-a6BM9X-A/s1600/front+mission+game+play.png" 
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FrontMission_Game.png" 
 height="200"/>
 
 _Front Mission cover and in-game footage_
@@ -41,8 +41,8 @@ Developed by G-Craft and distributed by SquareSoft and released on 1995.
 This was one game in a series of Front Mission games, having the genre of Tactic RPG, most important thing of this game was his story telling. The player's main goal is to destroy other enemies units, having to control a mecha and use the different weapons without being destroyed.
 
 ## Vandal Hearts (1996)
-<img src="http://retroporuntubo.com/wp-content/uploads/2015/12/portada-vandal-hearts.jpg" height="200"/>
-<img src="https://i.ytimg.com/vi/nrLLx9nCoC4/maxresdefault.jpg" height="200"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/VandalHearts_Cover.jpg" height="200"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/VandalHearts_Game.jpg" height="200"/>
 
 _Vandal Hearts cover and in-game footage_ 
 
@@ -51,8 +51,8 @@ Developed and distributed by Konami and released on 1996.
 This game is a turn-based Tactical RPG using a 3D dimensional enviroment allowing the player to rotate it. The player will control a party and have to defeat all enemies on the field without letting the enemies kill the leader of the party. Depending on the mission the player will have to complete some goals to pass the mission. 
 
 ## Disgaea: Hour of Darkness (2003)
-<img src="https://images-na.ssl-images-amazon.com/images/I/510ybWi0T5L._SY445_.jpg" height="200"/>
-<img src="https://i.ytimg.com/vi/m_GfpyEKYGQ/hqdefault.jpg" height="200"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Disgaea_Cover.jpg" height="200"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Disgaea_Game.jpg" height="200"/>
 
 _Disgaea: Hour of Darkness cover and in-game footage_ 
 
@@ -139,7 +139,7 @@ _Review Scores of Final Fantasy Tactics Advance_
 
 This game was originally released for Game Boy Advance, years later with the release of new Game Boy Advance SP all the games from the original version would be compatible with the original. In this case we will use the Original Game Boy Advance Technical Specifications:
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Nintendo-Game-Boy-Advance-Purple-FL.jpg/250px-Nintendo-Game-Boy-Advance-Purple-FL.jpg" height="200" align="middle"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/GBA.jpg" height="200" align="middle"/>
 <table class="wikitable">
 
 <table>
@@ -187,7 +187,7 @@ This game was originally released for Game Boy Advance, years later with the rel
 
 # History of Final Fantasy Tactics Advance
 
-<img src="https://vignette.wikia.nocookie.net/es.finalfantasy/images/0/0c/Logo_Final_Fantasy_Tactics_Advance.jpg/revision/latest?cb=20080816135051" height="200" align="middle"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Game_Cover.jpg" height="200" align="middle"/>
 
 _Cover of Final Fantasy Tactics Advance_
 
@@ -271,7 +271,7 @@ _Information about Final Fantasy Tactics Advance_
 ### Main Story
 <table>
 <tr>
-<td><img src="https://i.kinja-img.com/gawker-media/image/upload/s--r3iQG52c--/c_scale,fl_progressive,q_80,w_800/18ah62mtx9ajwjpg.jpg" width="100%"/></td>
+<td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Concept_Game.jpg" width="100%"/></td>
   </tr>
   <tr>
     <td>Ivalice is a world created by four normal guys: Marche Radiuju, new student and resident of San Ivalice; Mewt Randell, a shy boy tied to the memory of his mother; Ritz Malheur, a classmate of Marche and Mewt with a strong temperament; and Doned Radiuju, Marche's younger brother, incapacitated by illness. Mewt discovers in an old book store an old tome containing a strange inscription. After reading it, Marche wakes up the next day in the magical world of Ivalice, an incarnation of the memories of the Final Fantasy video game that Mewt possessed.<br><br>Marche is separated from his friends and lost in a strange world, but he does not hesitate to start a search that will take them all back home. His other friends and Mewt's father, Cid, discover little by little, after Marche's efforts, that this idyllic world is nothing more than a fantasy created to fulfill his wishes: Mewt is no longer humiliated, he has met again with his mother and is the prince of Ivalice; Ritz has lost the albino color of his hair; Doned can walk and is no longer sick; Marche is strong and athletic; Cid is the highest ranking officer in the nation and they all live in the videogame world they adore.<br><br>In the end, Marche manages to return Ivalice to its original form. Thanks to the destruction of the crystals and the defeat of Li-Grim, it teaches the rest of the children that they can not live forever in a fantasy, but overcome their problems in the real world. Thanks to the experience, the group becomes stronger and they learn to live happily with their own real situation.</td>
@@ -280,7 +280,7 @@ _Information about Final Fantasy Tactics Advance_
 
 ### Secret Story
 <table>
-  <tr><th><img src="https://vignette.wikia.nocookie.net/finalfantasy/images/2/28/FFTA-GameCover.jpg/revision/latest?cb=20071223044041" width="1000"/></th>
+  <tr><th><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Judges_story.jpg" width="1000"/></th>
     <td>In addition to the main story, there is the parallel story of the judges. This addition to the story, which can only be accessed after completing the 300 main missions of the game, shows the corruption of a group of judges that jeopardizes the integrity of the entire Ivalice system. After completing this chain of missions, we can observe an alternative ending in which Marche remains in Ivalice and becomes the next heir of the sword of the Great Judge of Cid.</td>
   </tr>
 </table>
