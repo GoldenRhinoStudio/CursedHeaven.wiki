@@ -5,186 +5,6 @@ Also it puts emphasis on battle strategy, having the player to upgrade the equip
 
 In Final Fantasy Tactics the battles normally have some specific winning conditions, such as defeating all the enemies of a clan, defeat an specific enemy, free an specific zone from the enemy and other special conditions depending on the mission. After each mission the player will receive some "Guiles" to upgrade his character, use his ability points, buy new equipment and choose the next missions in the tabern.
 
-# Similar Games
-Some of the first RPGs used a tactical form of combat such as "Tunnels of Doom"(1982), The Dragon and  Princess (1982) and Ultima III: Exodus(1983). Those games used the principle idea of tabletop role-playing games, such as Dungeons & Dragons evolving to the TRPG that is know today.
-
-## Fire Emblem (1990)
-<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FireEmblem_Cover.jpg" height="200"/>
-<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FireEmblem_Game.jpg" height="200"/>
-
-_Fire Emblem cover and in-game footage_ 
-
-Developed by Intelligent Systems and distributed by Nintendo and released on 1990.
-
-This game is considered among the firsts, if not the first Tactic RPG game. This game is the first of a series of 15 games, all of them let the player control a group of characters traveling through the world to complete their main mission. Also this game contains some basic aspects of traditional RPGs to customize all characters equipment, abilities and more.
-
-## Ogre Battle: The March of the Black Queen (1993)
-<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/OggreBattle_Cover.jpg" height="200"/>
-<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/OgreBattle_Game.jpg" height="200"/>
-
-_Ogre Battle: The March of the Black Queen cover and in-game footage_ 
-
-Developed by Quest and released on 1993.
-
-Ogre Battle mixes movement elements of a Real-Time Tactics Game with the character development and combat of a RPG. The game consists of a series of battles in which the player deploys units to fight against enemies and liberate occupied towns and temples. A variety of character types can be recruited, ranging from common to rare, many of whom can change class with experience points. As a result, the character will either evolve or become an entirely new soldier with different abilities.
-
-## Front Mission (1995)
-<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FrontMission_Cover.jpg" 
-height="200"/>
-<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FrontMission_Game.png" 
-height="200"/>
-
-_Front Mission cover and in-game footage_
-
-Developed by G-Craft and distributed by SquareSoft and released on 1995.
-
-This was one game in a series of Front Mission games, having the genre of Tactic RPG, most important thing of this game was his story telling. The player's main goal is to destroy other enemies units, having to control a mecha and use the different weapons without being destroyed.
-
-## Vandal Hearts (1996)
-<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/VandalHearts_Cover.jpg" height="200"/>
-<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/VandalHearts_Game.jpg" height="200"/>
-
-_Vandal Hearts cover and in-game footage_ 
-
-Developed and distributed by Konami and released on 1996.
-
-This game is a turn-based Tactical RPG using a 3D dimensional enviroment allowing the player to rotate it. The player will control a party and have to defeat all enemies on the field without letting the enemies kill the leader of the party. Depending on the mission the player will have to complete some goals to pass the mission. 
-
-## Disgaea: Hour of Darkness (2003)
-<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Disgaea_Cover.jpg" height="200"/>
-<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Disgaea_Game.jpg" height="200"/>
-
-_Disgaea: Hour of Darkness cover and in-game footage_ 
-
-Developed and distributed by Nippon Ichi Software and released on 2003.
-
-Disgaea is a Tactical RPG. Battle gameplay takes place on a map divided into a square grid. The player controls a squad of humanoid units and monsters, and have to defeat all enemies in the map, the player will be able to damage one single unit or an area of the map. One interesting gameplay mechanic is that the player can capture some enemies and convert them as allies.
-
-# Market Positioning
-Final Fantasy Tactics sold more than 230.000 units on the first week in Japan, with a total of 450.000 on 2003. Months later Square Enix announced that the game had reached the milion units sold between Europe and United States.
-
-The game was well received in the market, with its graphics, music and game system that made the game win an award as the best game for a portable video game console in the "7th Annual Interactive Achievement Awards". Some critics where centered on how the GameBoy Advance title lose dramatism on the story compared to the PlayStation version, and the simplification of the gameplay for the market of Nintendo portable players.
-On 2007, Final Fantasy appears 14th as one of the best games launched for the GameBoy Advance of all time and 67th as the best game of Nintendo.
-
-<table class="infobox wikitable" style="width: 100%; border-bottom: none; margin: 0em;" cellspacing="0" cellpadding="0">
-<tbody>
-<tr>
-<th style="background: #d1dbdf;" colspan="2">Aggregate scores</th>
-</tr>
-<tr>
-<th style="background: #e8f4f8; text-align: center; vertical-align: middle;">Aggregator</th>
-<th style="background: #e8f4f8; vertical-align: middle;">Score</th>
-</tr>
-<tr>
-<td style="text-align: center; vertical-align: middle;"><a title="GameRankings" href="/wiki/GameRankings">GameRankings</a></td>
-<td style="text-align: center;">88%<sup id="cite_ref-23" class="reference"></sup></td>
-</tr>
-<tr>
-<td style="text-align: center; vertical-align: middle;"><a title="Metacritic" href="/wiki/Metacritic">Metacritic</a></td>
-<td style="text-align: center;">87/100<sup id="cite_ref-24" class="reference"></sup></td>
-</tr>
-<tr>
-<th style="background: #d1dbdf;" colspan="2">Review scores</th>
-</tr>
-<tr>
-<th style="background: #e8f4f8; text-align: center; vertical-align: middle;">Publication</th>
-<th style="background: #e8f4f8; vertical-align: middle;">Score</th>
-</tr>
-<tr>
-<td style="text-align: center; vertical-align: middle;"><a title="Edge (magazine)" href="/wiki/Edge_(magazine)"><em>Edge</em></a></td>
-<td style="text-align: center;">7/10<sup id="cite_ref-25" class="reference"></sup></td>
-</tr>
-<tr>
-<td style="text-align: center; vertical-align: middle;"><a title="Electronic Gaming Monthly" href="/wiki/Electronic_Gaming_Monthly"><em>EGM</em></a></td>
-<td style="text-align: center;">9/10<sup id="cite_ref-26" class="reference"></sup></td>
-</tr>
-<tr>
-<td style="text-align: center; vertical-align: middle;"><a title="Famitsu" href="/wiki/Famitsu"><em>Famitsu</em></a></td>
-<td style="text-align: center;">34/40<sup id="cite_ref-27" class="reference"></sup></td>
-</tr>
-<tr>
-<td style="text-align: center; vertical-align: middle;"><a title="Game Informer" href="/wiki/Game_Informer"><em>Game Informer</em></a></td>
-<td style="text-align: center;">9.5/10<sup id="cite_ref-gameinformer_28-0" class="reference"></sup></td>
-</tr>
-<tr>
-<td style="text-align: center; vertical-align: middle;"><a title="GameSpot" href="/wiki/GameSpot"><em>GameSpot</em></a></td>
-<td style="text-align: center;">8.2/10<sup id="cite_ref-29" class="reference"></sup></td>
-</tr>
-<tr>
-<td style="text-align: center; vertical-align: middle;"><a title="IGN" href="/wiki/IGN"><em>IGN</em></a></td>
-<td style="text-align: center;">9/10<sup id="cite_ref-30" class="reference"></sup></td>
-</tr>
-<tr>
-<td style="text-align: center; vertical-align: middle;"><em>Nintendo World Report</em></td>
-<td style="text-align: center;">7.5/10<sup id="cite_ref-31" class="reference"></sup></td>
-</tr>
-<tr>
-<td style="text-align: center; vertical-align: middle;"><a title="X-Play" href="/wiki/X-Play"><em>X-Play</em></a></td>
-<td style="text-align: center;">8/10<sup id="cite_ref-32" class="reference"></sup></td>
-</tr>
-<tr>
-<td style="text-align: center; vertical-align: middle;"><em>RPGFan</em></td>
-<td style="text-align: center;">8.1/10<sup id="cite_ref-33" class="reference"></sup></td>
-</tr>
-<tr>
-<td style="text-align: center; vertical-align: middle;"><em><a title="GameNOW" href="/wiki/GameNOW">GameNOW</a></em></td>
-<td style="text-align: center;">10/10<sup id="cite_ref-gamenow_34-0" class="reference"></sup></td>
-</tr>
-</tbody>
-</table>
-
-_Review Scores of Final Fantasy Tactics Advance_
-
-# Technical Profile
-
-This game was originally released for Game Boy Advance, years later with the release of new Game Boy Advance SP all the games from the original version would be compatible with the original. In this case we will use the Original Game Boy Advance Technical Specifications:
-
-<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/GBA.jpg" height="200" align="middle"/>
-<table class="wikitable">
-
-<table>
-<tbody>
-<tr>
-<th>Size:</th>
-<td>approximately 14.45&nbsp;cm (5.69&nbsp;in) x 2.45&nbsp;cm (0.96&nbsp;in) x 8.2&nbsp;cm (3.2&nbsp;in) (LxWxH), 140&nbsp;g (4.9&nbsp;oz).</td>
-</tr>
-<tr>
-<th>Screen:</th>
-<td>2.9&nbsp;inches reflective thin-film transistor (TFT) color LCD.</td>
-</tr>
-<tr>
-<th>Power:</th>
-<td>2&times; AA batteries</td>
-</tr>
-<tr>
-<th valign="top">Battery life:</th>
-<td>approximately 15 hours on average while playing Game Boy Advance games (also dependent on the Game Pak being played, volume setting and any external peripherals being used - e.g. a screen light<sup id="cite_ref-faq_20-0" class="reference"></sup>)</td>
-</tr>
-<tr>
-<th>CPU:</th>
-<td>16.8&nbsp;MHz 32-bit ARM7TDMI with embedded memory. 8.4 or 4.2&nbsp;MHz Sharp LR35902 (8080-derived)
-<p>coprocessor for Game Boy backward compatibility.</p>
-</td>
-</tr>
-<tr>
-<th>Memory:</th>
-<td>32 kilobyte + 96 kilobyte VRAM (internal to the CPU), 256 kilobyte DRAM (outside the CPU).</td>
-</tr>
-<tr>
-<th>Resolution:</th>
-<td>240 &times; 160 pixels (3:2 aspect ratio).</td>
-</tr>
-<tr>
-<th valign="top">Color&nbsp;support:</th>
-<td>15-bit BGR (5 bits depth per channel), capable of displaying 512 simultaneous colors in "character mode" and 32,768 (2<sup>15</sup>) simultaneous colors in "bitmap mode".</td>
-</tr>
-<tr>
-<th>Sound:</th>
-<td>Dual 8-bit DAC for stereo sound (called Direct Sound), plus all legacy channels from Game Boy. The new DACs can be used to play back streams of wave data, or can be used to output multiple wave samples processed/mixed in software by the CPU.</td>
-</tr>
-</tbody>
-</table>
-
 # History of Final Fantasy Tactics Advance
 
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Game_Cover.jpg" height="200" align="middle"/>
@@ -480,5 +300,185 @@ _Abilities Menu_
 Tactics Advance also offers multiplayer capability for two players. Players may cooperate or 
 compete using a link-cable peripheral, and also trade items and party members. Additional 
 missions and items are also offered when players link.
+
+# Similar Games
+Some of the first RPGs used a tactical form of combat such as "Tunnels of Doom"(1982), The Dragon and  Princess (1982) and Ultima III: Exodus(1983). Those games used the principle idea of tabletop role-playing games, such as Dungeons & Dragons evolving to the TRPG that is know today.
+
+## Fire Emblem (1990)
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FireEmblem_Cover.jpg" height="200"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FireEmblem_Game.jpg" height="200"/>
+
+_Fire Emblem cover and in-game footage_ 
+
+Developed by Intelligent Systems and distributed by Nintendo and released on 1990.
+
+This game is considered among the firsts, if not the first Tactic RPG game. This game is the first of a series of 15 games, all of them let the player control a group of characters traveling through the world to complete their main mission. Also this game contains some basic aspects of traditional RPGs to customize all characters equipment, abilities and more.
+
+## Ogre Battle: The March of the Black Queen (1993)
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/OggreBattle_Cover.jpg" height="200"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/OgreBattle_Game.jpg" height="200"/>
+
+_Ogre Battle: The March of the Black Queen cover and in-game footage_ 
+
+Developed by Quest and released on 1993.
+
+Ogre Battle mixes movement elements of a Real-Time Tactics Game with the character development and combat of a RPG. The game consists of a series of battles in which the player deploys units to fight against enemies and liberate occupied towns and temples. A variety of character types can be recruited, ranging from common to rare, many of whom can change class with experience points. As a result, the character will either evolve or become an entirely new soldier with different abilities.
+
+## Front Mission (1995)
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FrontMission_Cover.jpg" 
+height="200"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FrontMission_Game.png" 
+height="200"/>
+
+_Front Mission cover and in-game footage_
+
+Developed by G-Craft and distributed by SquareSoft and released on 1995.
+
+This was one game in a series of Front Mission games, having the genre of Tactic RPG, most important thing of this game was his story telling. The player's main goal is to destroy other enemies units, having to control a mecha and use the different weapons without being destroyed.
+
+## Vandal Hearts (1996)
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/VandalHearts_Cover.jpg" height="200"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/VandalHearts_Game.jpg" height="200"/>
+
+_Vandal Hearts cover and in-game footage_ 
+
+Developed and distributed by Konami and released on 1996.
+
+This game is a turn-based Tactical RPG using a 3D dimensional enviroment allowing the player to rotate it. The player will control a party and have to defeat all enemies on the field without letting the enemies kill the leader of the party. Depending on the mission the player will have to complete some goals to pass the mission. 
+
+## Disgaea: Hour of Darkness (2003)
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Disgaea_Cover.jpg" height="200"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Disgaea_Game.jpg" height="200"/>
+
+_Disgaea: Hour of Darkness cover and in-game footage_ 
+
+Developed and distributed by Nippon Ichi Software and released on 2003.
+
+Disgaea is a Tactical RPG. Battle gameplay takes place on a map divided into a square grid. The player controls a squad of humanoid units and monsters, and have to defeat all enemies in the map, the player will be able to damage one single unit or an area of the map. One interesting gameplay mechanic is that the player can capture some enemies and convert them as allies.
+
+# Technical Profile
+
+This game was originally released for Game Boy Advance, years later with the release of new Game Boy Advance SP all the games from the original version would be compatible with the original. In this case we will use the Original Game Boy Advance Technical Specifications:
+
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/GBA.jpg" height="200" align="middle"/>
+<table class="wikitable">
+
+<table>
+<tbody>
+<tr>
+<th>Size:</th>
+<td>approximately 14.45&nbsp;cm (5.69&nbsp;in) x 2.45&nbsp;cm (0.96&nbsp;in) x 8.2&nbsp;cm (3.2&nbsp;in) (LxWxH), 140&nbsp;g (4.9&nbsp;oz).</td>
+</tr>
+<tr>
+<th>Screen:</th>
+<td>2.9&nbsp;inches reflective thin-film transistor (TFT) color LCD.</td>
+</tr>
+<tr>
+<th>Power:</th>
+<td>2&times; AA batteries</td>
+</tr>
+<tr>
+<th valign="top">Battery life:</th>
+<td>approximately 15 hours on average while playing Game Boy Advance games (also dependent on the Game Pak being played, volume setting and any external peripherals being used - e.g. a screen light<sup id="cite_ref-faq_20-0" class="reference"></sup>)</td>
+</tr>
+<tr>
+<th>CPU:</th>
+<td>16.8&nbsp;MHz 32-bit ARM7TDMI with embedded memory. 8.4 or 4.2&nbsp;MHz Sharp LR35902 (8080-derived)
+<p>coprocessor for Game Boy backward compatibility.</p>
+</td>
+</tr>
+<tr>
+<th>Memory:</th>
+<td>32 kilobyte + 96 kilobyte VRAM (internal to the CPU), 256 kilobyte DRAM (outside the CPU).</td>
+</tr>
+<tr>
+<th>Resolution:</th>
+<td>240 &times; 160 pixels (3:2 aspect ratio).</td>
+</tr>
+<tr>
+<th valign="top">Color&nbsp;support:</th>
+<td>15-bit BGR (5 bits depth per channel), capable of displaying 512 simultaneous colors in "character mode" and 32,768 (2<sup>15</sup>) simultaneous colors in "bitmap mode".</td>
+</tr>
+<tr>
+<th>Sound:</th>
+<td>Dual 8-bit DAC for stereo sound (called Direct Sound), plus all legacy channels from Game Boy. The new DACs can be used to play back streams of wave data, or can be used to output multiple wave samples processed/mixed in software by the CPU.</td>
+</tr>
+</tbody>
+</table>
+
+# Market Positioning
+Final Fantasy Tactics sold more than 230.000 units on the first week in Japan, with a total of 450.000 on 2003. Months later Square Enix announced that the game had reached the milion units sold between Europe and United States.
+
+The game was well received in the market, with its graphics, music and game system that made the game win an award as the best game for a portable video game console in the "7th Annual Interactive Achievement Awards". Some critics where centered on how the GameBoy Advance title lose dramatism on the story compared to the PlayStation version, and the simplification of the gameplay for the market of Nintendo portable players.
+On 2007, Final Fantasy appears 14th as one of the best games launched for the GameBoy Advance of all time and 67th as the best game of Nintendo.
+
+<table class="infobox wikitable" style="width: 100%; border-bottom: none; margin: 0em;" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<th style="background: #d1dbdf;" colspan="2">Aggregate scores</th>
+</tr>
+<tr>
+<th style="background: #e8f4f8; text-align: center; vertical-align: middle;">Aggregator</th>
+<th style="background: #e8f4f8; vertical-align: middle;">Score</th>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="GameRankings" href="/wiki/GameRankings">GameRankings</a></td>
+<td style="text-align: center;">88%<sup id="cite_ref-23" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="Metacritic" href="/wiki/Metacritic">Metacritic</a></td>
+<td style="text-align: center;">87/100<sup id="cite_ref-24" class="reference"></sup></td>
+</tr>
+<tr>
+<th style="background: #d1dbdf;" colspan="2">Review scores</th>
+</tr>
+<tr>
+<th style="background: #e8f4f8; text-align: center; vertical-align: middle;">Publication</th>
+<th style="background: #e8f4f8; vertical-align: middle;">Score</th>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="Edge (magazine)" href="/wiki/Edge_(magazine)"><em>Edge</em></a></td>
+<td style="text-align: center;">7/10<sup id="cite_ref-25" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="Electronic Gaming Monthly" href="/wiki/Electronic_Gaming_Monthly"><em>EGM</em></a></td>
+<td style="text-align: center;">9/10<sup id="cite_ref-26" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="Famitsu" href="/wiki/Famitsu"><em>Famitsu</em></a></td>
+<td style="text-align: center;">34/40<sup id="cite_ref-27" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="Game Informer" href="/wiki/Game_Informer"><em>Game Informer</em></a></td>
+<td style="text-align: center;">9.5/10<sup id="cite_ref-gameinformer_28-0" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="GameSpot" href="/wiki/GameSpot"><em>GameSpot</em></a></td>
+<td style="text-align: center;">8.2/10<sup id="cite_ref-29" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="IGN" href="/wiki/IGN"><em>IGN</em></a></td>
+<td style="text-align: center;">9/10<sup id="cite_ref-30" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><em>Nintendo World Report</em></td>
+<td style="text-align: center;">7.5/10<sup id="cite_ref-31" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><a title="X-Play" href="/wiki/X-Play"><em>X-Play</em></a></td>
+<td style="text-align: center;">8/10<sup id="cite_ref-32" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><em>RPGFan</em></td>
+<td style="text-align: center;">8.1/10<sup id="cite_ref-33" class="reference"></sup></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;"><em><a title="GameNOW" href="/wiki/GameNOW">GameNOW</a></em></td>
+<td style="text-align: center;">10/10<sup id="cite_ref-gamenow_34-0" class="reference"></sup></td>
+</tr>
+</tbody>
+</table>
+
+_Review Scores of Final Fantasy Tactics Advance_
 
 <div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki" alt="< Previous")> < Previous</a> | <a href="#tactical-rpg-genre" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Game-Design-Document" alt="Next >")> Next ></a> </div>
