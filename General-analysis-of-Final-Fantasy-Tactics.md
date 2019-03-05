@@ -1,3 +1,33 @@
+# Content of the section
+* [Tactical RPG Genre](#1.-Tactical-RPG-Genre)
+* [Plot](#plot)
+* [Game pilars](#game-pillars)
+* [Game flow](#game-flow)
+    * [Dungeon exploration](#target-hardware)
+    * [Boss fight](#target-software)
+    * [Outside the dungeon](#outside-the-dungeon)
+* [Gameplay](#gameplay)
+    * [Objectives](#objectives)
+    * [Win/Loss conditions](#win/loss-conditions)
+    * [Gameplay systems](#gameplay-systems)
+* [Elements and features](#elements-and-features)
+    * [Characters](#characters)
+         * [Playable characters](#playable-characters)
+         * [NPCs](#npcs)
+    * [Enemies](#enemies)
+         * [Common enemies](#common-enemies)
+         * [Bosses](#bosses) 
+    * [Items](#items)
+    * [Balancing the game](#balancing-the-game)
+* [Map](#map)
+    * [Levels](#levels)
+         * [Open Land](#open-land)
+         * [Greenmount](#greenmount)   
+         * [Skycrown](#skycrown)
+         * [Angelica](#angelica)
+* [Tutorial](#tutorial)
+* [Controls](#controls)
+
 # 1. Tactical RPG Genre
 Tactical RPG is considered a subgenre of RPGs principally refering to games that incorporate elements from strategy video games to traditional RPGs. Like standard RPGs, the player typically controls a finite party members and battles a similar number of enemies. And like other RPGs, death is usually temporary. But this genre incorporates strategic gameplay such as tactical movement and turn based combat on an isometric grid. And, unlike other video game genres, tactical RPGs tend not to feature multiplayer play.
 
