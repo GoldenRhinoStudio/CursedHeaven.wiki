@@ -1,6 +1,6 @@
 # Content of the section
-* [Tactical RPG Genre](1.-tactical-rpg-genre)
-* [History of Final Fantasy Tactics Advance](2.-history-of-final-fantasy-tactics-advance)
+* [Tactical RPG Genre](#tactical-rpg-genre)
+* [History of Final Fantasy Tactics Advance](#history-of-final-fantasy-tactics-advance)
 * [Game pilars](#game-pillars)
 * [Game flow](#game-flow)
     * [Dungeon exploration](#target-hardware)
@@ -442,69 +442,69 @@ Final Fantasy Tactics sold more than 230.000 units on the first week in Japan, w
 The game was well received in the market, with its graphics, music and game system that made the game win an award as the best game for a portable video game console in the "7th Annual Interactive Achievement Awards". Some critics where centered on how the GameBoy Advance title lose dramatism on the story compared to the PlayStation version, and the simplification of the gameplay for the market of Nintendo portable players.
 On 2007, Final Fantasy appears 14th as one of the best games launched for the GameBoy Advance of all time and 67th as the best game of Nintendo.
 
-<table class="infobox wikitable" style="width: 100%; border-bottom: none; margin: 0em;" cellspacing="0" cellpadding="0">
+<table>
 <tbody>
 <tr>
-<th style="background: #d1dbdf;" colspan="2">Aggregate scores</th>
+<th>Aggregate scores</th>
 </tr>
 <tr>
-<th style="background: #e8f4f8; text-align: center; vertical-align: middle;">Aggregator</th>
-<th style="background: #e8f4f8; vertical-align: middle;">Score</th>
+<th>Aggregator</th>
+<th>Score</th>
 </tr>
 <tr>
-<td style="text-align: center; vertical-align: middle;"><a title="GameRankings" href="/wiki/GameRankings">GameRankings</a></td>
-<td style="text-align: center;">88%<sup id="cite_ref-23" class="reference"></sup></td>
+<td>GameRankings</td>
+<td>88%</td>
 </tr>
 <tr>
-<td style="text-align: center; vertical-align: middle;"><a title="Metacritic" href="/wiki/Metacritic">Metacritic</a></td>
-<td style="text-align: center;">87/100<sup id="cite_ref-24" class="reference"></sup></td>
+<td>Metacritic</td>
+<td>87/100</td>
 </tr>
 <tr>
-<th style="background: #d1dbdf;" colspan="2">Review scores</th>
+<th>Review scores</th>
 </tr>
 <tr>
-<th style="background: #e8f4f8; text-align: center; vertical-align: middle;">Publication</th>
-<th style="background: #e8f4f8; vertical-align: middle;">Score</th>
+<th>Publication</th>
+<th>Score</th>
 </tr>
 <tr>
-<td style="text-align: center; vertical-align: middle;"><a title="Edge (magazine)" href="/wiki/Edge_(magazine)"><em>Edge</em></a></td>
-<td style="text-align: center;">7/10<sup id="cite_ref-25" class="reference"></sup></td>
+<td><em>Edge</em></td>
+<td>7/10</td>
 </tr>
 <tr>
-<td style="text-align: center; vertical-align: middle;"><a title="Electronic Gaming Monthly" href="/wiki/Electronic_Gaming_Monthly"><em>EGM</em></a></td>
-<td style="text-align: center;">9/10<sup id="cite_ref-26" class="reference"></sup></td>
+<td><em>EGM</em></td>
+<td>9/10</td>
 </tr>
 <tr>
-<td style="text-align: center; vertical-align: middle;"><a title="Famitsu" href="/wiki/Famitsu"><em>Famitsu</em></a></td>
-<td style="text-align: center;">34/40<sup id="cite_ref-27" class="reference"></sup></td>
+<td><em>Famitsu</em></td>
+<td>34/40</td>
 </tr>
 <tr>
-<td style="text-align: center; vertical-align: middle;"><a title="Game Informer" href="/wiki/Game_Informer"><em>Game Informer</em></a></td>
-<td style="text-align: center;">9.5/10<sup id="cite_ref-gameinformer_28-0" class="reference"></sup></td>
+<td><em>Game Informer</em></td>
+<td>9.5/10</td>
 </tr>
 <tr>
-<td style="text-align: center; vertical-align: middle;"><a title="GameSpot" href="/wiki/GameSpot"><em>GameSpot</em></a></td>
-<td style="text-align: center;">8.2/10<sup id="cite_ref-29" class="reference"></sup></td>
+<td><em>GameSpot</em></td>
+<td>8.2/10</td>
 </tr>
 <tr>
-<td style="text-align: center; vertical-align: middle;"><a title="IGN" href="/wiki/IGN"><em>IGN</em></a></td>
-<td style="text-align: center;">9/10<sup id="cite_ref-30" class="reference"></sup></td>
+<td><em>IGN</em></td>
+<td>9/10</td>
 </tr>
 <tr>
-<td style="text-align: center; vertical-align: middle;"><em>Nintendo World Report</em></td>
-<td style="text-align: center;">7.5/10<sup id="cite_ref-31" class="reference"></sup></td>
+<td><em>Nintendo World Report</em></td>
+<td>7.5/10</td>
 </tr>
 <tr>
-<td style="text-align: center; vertical-align: middle;"><a title="X-Play" href="/wiki/X-Play"><em>X-Play</em></a></td>
-<td style="text-align: center;">8/10<sup id="cite_ref-32" class="reference"></sup></td>
+<td><em>X-Play</em></td>
+<td>8/10</td>
 </tr>
 <tr>
-<td style="text-align: center; vertical-align: middle;"><em>RPGFan</em></td>
-<td style="text-align: center;">8.1/10<sup id="cite_ref-33" class="reference"></sup></td>
+<td><em>RPGFan</em></td>
+<td>8.1/10</td>
 </tr>
 <tr>
-<td style="text-align: center; vertical-align: middle;"><em><a title="GameNOW" href="/wiki/GameNOW">GameNOW</a></em></td>
-<td style="text-align: center;">10/10<sup id="cite_ref-gamenow_34-0" class="reference"></sup></td>
+<td><em>GameNOW</em></td>
+<td>10/10</td>
 </tr>
 </tbody>
 </table>
