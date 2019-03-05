@@ -1,6 +1,6 @@
 # Content of the section
-* [Tactical RPG Genre](#1.-Tactical-RPG-Genre)
-* [Plot](#plot)
+* [Tactical RPG Genre](1.-tactical-rpg-genre)
+* [History of Final Fantasy Tactics Advance](2.-history-of-final-fantasy-tactics-advance)
 * [Game pilars](#game-pillars)
 * [Game flow](#game-flow)
     * [Dungeon exploration](#target-hardware)
