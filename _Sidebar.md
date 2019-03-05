@@ -1,6 +1,6 @@
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/SIDEBAR/welcome_page.png" alt="WELCOME" width="20" height="20"> [Welcome page](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki)
 
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/SIDEBAR/general_analysis.png" alt="ANALYISIS" width="20" height="20"> [General analysis of Final Fantasy Tactics](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/General-analysis-of-Final-Fantasy-Tactics)
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/SIDEBAR/general_analysis.png" alt="ANALYISIS" width="20" height="20"> [General analysis of Final Fantasy Tactics](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/General-analysis-of-Final-Fantasy-Tactics-Advance)
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/SIDEBAR/gdd.png" alt="GDD" width="20" height="20"> [Game Design Document](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Game-Design-Document)
 
