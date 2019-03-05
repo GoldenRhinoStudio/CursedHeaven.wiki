@@ -1,41 +1,37 @@
 # Content of the section
 * [Tactical RPG Genre](#tactical-rpg-genre)
 * [History of Final Fantasy Tactics Advance](#history-of-final-fantasy-tactics-advance)
-* [Game pilars](#game-pillars)
-* [Game flow](#game-flow)
-    * [Dungeon exploration](#target-hardware)
-    * [Boss fight](#target-software)
-    * [Outside the dungeon](#outside-the-dungeon)
-* [Gameplay](#gameplay)
-    * [Objectives](#objectives)
-    * [Win/Loss conditions](#win/loss-conditions)
-    * [Gameplay systems](#gameplay-systems)
-* [Elements and features](#elements-and-features)
+    * [Plot and Narrative](#plot-and-narrative)
+        * [Main Story](#main-story)
+        * [Secret Story](#secret-story)
     * [Characters](#characters)
-         * [Playable characters](#playable-characters)
-         * [NPCs](#npcs)
-    * [Enemies](#enemies)
-         * [Common enemies](#common-enemies)
-         * [Bosses](#bosses) 
-    * [Items](#items)
-    * [Balancing the game](#balancing-the-game)
-* [Map](#map)
-    * [Levels](#levels)
-         * [Open Land](#open-land)
-         * [Greenmount](#greenmount)   
-         * [Skycrown](#skycrown)
-         * [Angelica](#angelica)
-* [Tutorial](#tutorial)
-* [Controls](#controls)
+        * [Playable Characters](#playable-characters)
+        * [Special Playable Characters](#special-playable-characters)
+        * [Antagonists](#antagonists)
+        * [Other characters](#other-characters)
+    * [Gameplay](#gameplay)
+        * [Law System](#law-system)
+        * [Judge Points](#judge-points)
+        * [Tokens](#tokens)
+        * [Job System](#job-system)
+        * [Multiplayer Functionality](#multiplayer-functionality)
+* [Similar Games](#similar-games)
+    * [Fire Emblem (1990)](#fire-emblem-(1990))
+    * [Ogre Battle: The March of the Black Queen (1993)](#ogre-battle:-the-march-of-the-black-queen-(1993))
+    * [Front Mission (1995)](#front-mission-(1995))
+    * [Vandal Hearts (1996)](#vandal-hearts-(1996))
+    * [Disgaea: Hour of Darkness (2003)](#disgaea:-hour-of-darkness-(2003))
+* [Technical Profile](#technical-profile)
+* [Market Positioning](#market-positioning)
 
-# 1. Tactical RPG Genre
+# Tactical RPG Genre
 Tactical RPG is considered a subgenre of RPGs principally refering to games that incorporate elements from strategy video games to traditional RPGs. Like standard RPGs, the player typically controls a finite party members and battles a similar number of enemies. And like other RPGs, death is usually temporary. But this genre incorporates strategic gameplay such as tactical movement and turn based combat on an isometric grid. And, unlike other video game genres, tactical RPGs tend not to feature multiplayer play.
 
 Also it puts emphasis on battle strategy, having the player to upgrade the equipment and training the character for the battle. Normally there might be some type of characters like warriors, magic users and other characters depending on the game. Characters after the completion of any mission will gain experience points leveling up and making them stronger. 
 
 In Final Fantasy Tactics the battles normally have some specific winning conditions, such as defeating all the enemies of a clan, defeat an specific enemy, free an specific zone from the enemy and other special conditions depending on the mission. After each mission the player will receive some "Guiles" to upgrade his character, use his ability points, buy new equipment and choose the next missions in the tabern.
 
-# 2. History of Final Fantasy Tactics Advance
+# History of Final Fantasy Tactics Advance
 
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Game_Cover.jpg" height="200" align="middle"/>
 
@@ -116,9 +112,9 @@ Final Fantasy Tactics Advance is a Tactical RPG game developed and distributed b
 
 _Information about Final Fantasy Tactics Advance_
 
-## 2.1 Plot and Narrative
+## Plot and Narrative
 
-### 2.1.1 Main Story
+### Main Story
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Concept_Game.jpg" width="100%"/></td>
@@ -128,15 +124,15 @@ _Information about Final Fantasy Tactics Advance_
   </tr>
 </table>
 
-### 2.1.2 Secret Story
+### Secret Story
 <table>
   <tr><th><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Judges_story.jpg" width="1000"/></th>
     <td>In addition to the main story, there is the parallel story of the judges. This addition to the story, which can only be accessed after completing the 300 main missions of the game, shows the corruption of a group of judges that jeopardizes the integrity of the entire Ivalice system. After completing this chain of missions, we can observe an alternative ending in which Marche remains in Ivalice and becomes the next heir of the sword of the Great Judge of Cid.</td>
   </tr>
 </table>
 
-## 2.2 Characters
-### 2.2.1 Playable Characters
+## Characters
+### Playable Characters
 <table>
 <tbody>
 <tr>
@@ -166,7 +162,7 @@ _Information about Final Fantasy Tactics Advance_
 </tbody>
 </table>
 
-### 2.2.2 Special Playable Characters
+### Special Playable Characters
 
 <table>
 <tbody>
@@ -197,7 +193,7 @@ _Information about Final Fantasy Tactics Advance_
 </tbody>
 </table>
 
-### 2.2.3 Antagonists
+### Antagonists
 <table>
 <tbody>
 <tr>
@@ -223,7 +219,7 @@ _Information about Final Fantasy Tactics Advance_
 </tbody>
 </table>
 
-### 2.2.4 Other characters
+### Other characters
 <table>
 <tbody>
 <tr>
@@ -241,7 +237,7 @@ _Information about Final Fantasy Tactics Advance_
 </tbody>
 </table>
 
-## 2.3 Gameplay
+## Gameplay
 
 In Final Fantasy Tactics Advance, turn-based tactical battles take place on a three-dimensional isometric field. The player takes the role of Marche, a clan leader; he must organize the clan's members and advance their status through missions that are offered in pubs.
 
@@ -274,7 +270,7 @@ Ivalice also introduces areas called **Jagds**, lawless slums that Judges avoid.
 </tbody>
 </table>
 
-### 2.3.1 Law System
+### Law System
 Every day a certain action, element, weapon type, job skill, and/or status effect is forbidden to be used during that day during a standard engagement. If a fighter performs an action that involves the forbidden action, the Judge will issue the offender with a card. The type of card received will depend on the effect of the action.
 Before each battle, Judges will arrive at the start of every engagement and supervise as the opposing forces engage.
 
@@ -291,7 +287,7 @@ There are some characters that have "Boss medals" that will prevent them from ge
 
 _Judge showing Yellow and Red card_
 
-### 2.3.2 Judge Points
+### Judge Points
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Judge_point.png" height="200"/>
 
 _Player receiveing Judge Points_
@@ -307,11 +303,11 @@ Judge Points can be used for two purposes:
 2. Summon the Totemas when they are unlocked. Every invocation of a Totemas consumes 10 JP.
 
 
-### 2.3.3 Tokens
+### Tokens
 The world map is initially empty except for the starting location; it is customized as the player wins location "tokens" after certain missions. These tokens represent different terrains and settlements, such as plains, mountains, deserts, forests, and towns, that can be placed in slots on the world map.
 Items are rewarded to the player depending on the placement of the tokens. 
 
-### 2.3.4 Job System
+### Job System
 There are 25 Jobs in the game that set different character's stats, equipment, and abilities.
 Units have a primary job which determines the stat boosts they receive when they level up and the attributes associated with that class. A unit may also have a secondary job set of abilities, where it can use any abilities of the selected job, but with the stat profile of the primary job.
 
@@ -326,15 +322,15 @@ Mastery of abilities in different jobs will eventually allow the character acces
 
 _Abilities Menu_
 
-### 2.3.4 Multiplayer Functionality
+### Multiplayer Functionality
 Tactics Advance also offers multiplayer capability for two players. Players may cooperate or 
 compete using a link-cable peripheral, and also trade items and party members. Additional 
 missions and items are also offered when players link.
 
-# 3. Similar Games
+# Similar Games
 Some of the first RPGs used a tactical form of combat such as "Tunnels of Doom"(1982), The Dragon and  Princess (1982) and Ultima III: Exodus(1983). Those games used the principle idea of tabletop role-playing games, such as Dungeons & Dragons evolving to the TRPG that is know today.
 
-## 3.1 Fire Emblem (1990)
+## Fire Emblem (1990)
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FireEmblem_Cover.jpg" height="200"/>
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FireEmblem_Game.jpg" height="200"/>
 
@@ -344,7 +340,7 @@ Developed by Intelligent Systems and distributed by Nintendo and released on 199
 
 This game is considered among the firsts, if not the first Tactic RPG game. This game is the first of a series of 15 games, all of them let the player control a group of characters traveling through the world to complete their main mission. Also this game contains some basic aspects of traditional RPGs to customize all characters equipment, abilities and more.
 
-## 3.2 Ogre Battle: The March of the Black Queen (1993)
+## Ogre Battle: The March of the Black Queen (1993)
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/OggreBattle_Cover.jpg" height="200"/>
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/OgreBattle_Game.jpg" height="200"/>
 
@@ -354,7 +350,7 @@ Developed by Quest and released on 1993.
 
 Ogre Battle mixes movement elements of a Real-Time Tactics Game with the character development and combat of a RPG. The game consists of a series of battles in which the player deploys units to fight against enemies and liberate occupied towns and temples. A variety of character types can be recruited, ranging from common to rare, many of whom can change class with experience points. As a result, the character will either evolve or become an entirely new soldier with different abilities.
 
-## 3.3 Front Mission (1995)
+## Front Mission (1995)
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FrontMission_Cover.jpg" 
 height="200"/>
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FrontMission_Game.png" 
@@ -366,7 +362,7 @@ Developed by G-Craft and distributed by SquareSoft and released on 1995.
 
 This was one game in a series of Front Mission games, having the genre of Tactic RPG, most important thing of this game was his story telling. The player's main goal is to destroy other enemies units, having to control a mecha and use the different weapons without being destroyed.
 
-## 3.4 Vandal Hearts (1996)
+## Vandal Hearts (1996)
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/VandalHearts_Cover.jpg" height="200"/>
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/VandalHearts_Game.jpg" height="200"/>
 
@@ -376,7 +372,7 @@ Developed and distributed by Konami and released on 1996.
 
 This game is a turn-based Tactical RPG using a 3D dimensional enviroment allowing the player to rotate it. The player will control a party and have to defeat all enemies on the field without letting the enemies kill the leader of the party. Depending on the mission the player will have to complete some goals to pass the mission. 
 
-## 3.5 Disgaea: Hour of Darkness (2003)
+## Disgaea: Hour of Darkness (2003)
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Disgaea_Cover.jpg" height="200"/>
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Disgaea_Game.jpg" height="200"/>
 
@@ -386,7 +382,7 @@ Developed and distributed by Nippon Ichi Software and released on 2003.
 
 Disgaea is a Tactical RPG. Battle gameplay takes place on a map divided into a square grid. The player controls a squad of humanoid units and monsters, and have to defeat all enemies in the map, the player will be able to damage one single unit or an area of the map. One interesting gameplay mechanic is that the player can capture some enemies and convert them as allies.
 
-# 4. Technical Profile
+# Technical Profile
 
 This game was originally released for Game Boy Advance, years later with the release of new Game Boy Advance SP all the games from the original version would be compatible with the original. In this case we will use the Original Game Boy Advance Technical Specifications:
 
@@ -436,16 +432,16 @@ This game was originally released for Game Boy Advance, years later with the rel
 </tbody>
 </table>
 
-# 5. Market Positioning
+# Market Positioning
 Final Fantasy Tactics sold more than 230.000 units on the first week in Japan, with a total of 450.000 on 2003. Months later Square Enix announced that the game had reached the milion units sold between Europe and United States.
 
 The game was well received in the market, with its graphics, music and game system that made the game win an award as the best game for a portable video game console in the "7th Annual Interactive Achievement Awards". Some critics where centered on how the GameBoy Advance title lose dramatism on the story compared to the PlayStation version, and the simplification of the gameplay for the market of Nintendo portable players.
 On 2007, Final Fantasy appears 14th as one of the best games launched for the GameBoy Advance of all time and 67th as the best game of Nintendo.
 
-<table>
+<table cellspacing="0" cellpadding="0">
 <tbody>
 <tr>
-<th>Aggregate scores</th>
+<th colspan="2">Aggregate scores</th>
 </tr>
 <tr>
 <th>Aggregator</th>
@@ -460,7 +456,7 @@ On 2007, Final Fantasy appears 14th as one of the best games launched for the Ga
 <td>87/100</td>
 </tr>
 <tr>
-<th>Review scores</th>
+<th colspan="2">Review scores</th>
 </tr>
 <tr>
 <th>Publication</th>
