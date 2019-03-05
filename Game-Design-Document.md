@@ -81,4 +81,4 @@
 
 
 
-<div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/General-analysis-of-Final-Fantasy-Tactics" alt="< Previous")> < Previous</a> | <a href="#content-of-the-section" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/UI-Document" alt="Next >")> Next ></a> </div>
+<div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/General-analysis-of-Final-Fantasy-Tactics-Advance" alt="< Previous")> < Previous</a> | <a href="#content-of-the-section" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/UI-Document" alt="Next >")> Next ></a> </div>
