@@ -406,6 +406,11 @@ There are four types of missions: regular, encounter, dispatch, and area:
 * In **dispatch missions**, which do not involve battle, Marche temporarily sends away one member from his party to complete a mission alone, and returns in time.
 * **Area missions** are usually a dispatch mission where Marche's clan can liberate certain regions to obtain bonuses and discounts at shops.
 
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/mission.png" height="200"/>
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/misison_map.jpg" height="200"/>
+
+_Accepting new Mission_
+
 Ivalice also introduces areas called **Jagds**, lawless slums that Judges avoid. Jagds are the only places in the game in which a character can die; everywhere else, they are protected from death by the Judges and are simply knocked out.
 
 <table>
@@ -422,6 +427,10 @@ Ivalice also introduces areas called **Jagds**, lawless slums that Judges avoid.
 ### Law System
 Every day a certain action, element, weapon type, job skill, and/or status effect is forbidden to be used during that day during a standard engagement. If a fighter performs an action that involves the forbidden action, the Judge will issue the offender with a card. The type of card received will depend on the effect of the action.
 Before each battle, Judges will arrive at the start of every engagement and supervise as the opposing forces engage.
+
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/LawSystem.png" height="200"/>
+
+_Active Laws_
 
 If a unit breaks the law, if it is the first time it will be penalized with a yellow card in the case that the attack does not end in a KO. If it does it will be an automatically red card and will be removed from the battle. A unit can get a second card in the case that breaks the law for a second time. As clan leader, if Marche gets any time a red card it will be Game Over.
 
