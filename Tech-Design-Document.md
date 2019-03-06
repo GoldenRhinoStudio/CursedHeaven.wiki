@@ -36,7 +36,17 @@
 ## Code style guidelines
 ### Naming
 * All the code must be in English.
-* There will be used whitespaces between operators, outside parentheses and brackets and between names and signs: `return (a + b) * c` is a lot better than `return(a+b)*c`.
+* Defines must be in uppercase: `#define GRAVITY 9.81`.
+* The name of an enum and the elements inside it must be in uppercase. Besides, each element of the enum must go in a different line:
+
+        enum DIRECTIONS {
+        UP,
+        DOWN,
+        RIGHT,
+        LEFT 
+        };
+
+* There will be used whitespaces between operators, outside parentheses and brackets and between names, signs and initialization of variables: `return (a + b) * c` is a lot better than `return(a+b)*c`.
 * The star (`*`) of the pointers must be near the variable type instead of near the name: `float* var` rather than `float *var`.
 ### Variables
 * Pointers must be initialized to `nullptr`: `Collider* playerCollider = nullptr`.
@@ -75,6 +85,11 @@
         
         if(condition)
             doSomething();             <-- Easy to read
+
+* If there are a lot conditions inside a conditional they will be divided in different lines by intuitive blocks that facilitate their readability:
+
+        if ((x <= 0 && x >= MAX_X) ||
+        (y <= 0 && y >= MAX_Y))
 
 ### Classes & structs
 ### XML files
