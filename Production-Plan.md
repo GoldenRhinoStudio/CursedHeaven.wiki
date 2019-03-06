@@ -5,7 +5,7 @@
 
 
 # General Team Calendar 
-Cursed Heaven is expected to be developed before 2th June. To achieve it, we have created a calendar that will show what we have to do in order to accomplish the sprints and the milestones. This will make us to be regular during the whole process.
+Cursed Heaven is expected to be developed before 2th June. To achieve it, we have created a calendar that will show what we have to do in order to accomplish the sprints and the milestones we have planned. This will make us to be regular and optimum during the whole process of creation.
 
 [[https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/PlanProduction/march_calendar.PNG]]
 _Month of March_
@@ -20,8 +20,7 @@ You can also see our calendar clicking [here](https://calendar.google.com/calend
 
 
 
-In order to assign the tasks in a more efficient way, I have created a document of non-available hours of the team. 
-This schedule shows the free time of all the members, so it will help me to stablish the deadlines.
+I have created a document of the non-available hours of the team. This schedule shows the free time of all the members during the week, so it will help me to assign the tasks and the deadlines taking into account their disponiblity.
 
 You can see the scheldule clicking [here](https://drive.google.com/open?id=1w-qSl9tkimW7y411hh2QvfrtK26T4MoH).
 
