@@ -25,11 +25,11 @@
 * [Market Positioning](#market-positioning)
 
 # Tactical RPG Genre
-Tactical RPG is considered a subgenre of RPGs principally refering to games that incorporate elements from strategy video games to traditional RPGs. Like standard RPGs, the player typically controls a finite party members and battles a similar number of enemies. And like other RPGs, death is usually temporary. But this genre incorporates strategic gameplay such as tactical movement and turn based combat on an isometric grid. And, unlike other video game genres, tactical RPGs tend not to feature multiplayer play.
+Tactical RPG is considered a subgenre of RPGs principally referring to games that incorporate elements from strategy video games to traditional RPGs. Like standard RPGs, the player typically controls finite party members and battles a similar number of enemies. And like other RPGs, death is usually temporary. But this genre incorporates strategic gameplay such as tactical movement and turn-based combat on an isometric grid. And, unlike other video game genres, tactical RPGs tend not to feature multiplayer play.
 
-Also it puts emphasis on battle strategy, having the player to upgrade the equipment and training the character for the battle. Normally there might be some type of characters like warriors, magic users and other characters depending on the game. Characters after the completion of any mission will gain experience points leveling up and making them stronger. 
+Also, it puts emphasis on battle strategy, having the player to upgrade the equipment and training the character for the battle. Normally there might be some type of characters like warriors, magic users and other characters depending on the game. Characters after the completion of any mission will gain experience points leveling up and making them stronger. 
 
-In Final Fantasy Tactics the battles normally have some specific winning conditions, such as defeating all the enemies of a clan, defeat an specific enemy, free an specific zone from the enemy and other special conditions depending on the mission. After each mission the player will receive some "Guiles" to upgrade his character, use his ability points, buy new equipment and choose the next missions in the tabern.
+In Final Fantasy Tactics, the battles normally have some specific winning conditions, such as defeating all the enemies of a clan, defeat a specific enemy, free a specific zone from the enemy and other special conditions depending on the mission. After each mission, the player will receive some "Guiles" to upgrade his character, use his ability points, buy new equipment and choose the next missions in the tavern.
 
 # History of Final Fantasy Tactics Advance
 
@@ -37,7 +37,7 @@ In Final Fantasy Tactics the battles normally have some specific winning conditi
 
 _Cover of Final Fantasy Tactics Advance_
 
-Final Fantasy Tactics Advance is a Tactical RPG game developed and distributed by SquareSoft on 2003 for Nintendo Game Boy Advance. This game forms part of the series of games Final Fantasy, although there is a game named Final Fantasy Tactics and is very similar to this game, this game is not considered a direct sequel of that game. On this game the player creates a clan with some charactes, being able to control their actions over a grid-like battlefield. The player are free to choose the classes, abilities and all the stadistics of their characters. Years later of the release the game had a sequel for the Ninendo DS console named Final Fantasy Tactics A2: Grimoire of the Rift on 2007 and a re-release for the Nintendo Wii U Console on 2016.
+Final Fantasy Tactics Advance is a Tactical RPG game developed and distributed by SquareSoft on 2003 for Nintendo Game Boy Advance. This game forms part of the series of games Final Fantasy, although there is a game named Final Fantasy Tactics and is very similar to this game, this game is not considered a direct sequel of that game. On this game the player creates a clan with some characters, being able to control their actions over a grid-like battlefield. The player is free to choose the classes, abilities and all the statistics of their characters. Years later of the release the game had a sequel for the Nintendo DS console named Final Fantasy Tactics A2: Grimoire of the Rift on 2007 and a re-release for the Nintendo Wii U Console on 2016.
 
 <table>
 <tbody>
@@ -278,7 +278,7 @@ Before each battle, Judges will arrive at the start of every engagement and supe
 
 _Active Laws_
 
-If a unit breaks the law, if it is the first time it will be penalized with a yellow card in the case that the attack does not end in a KO. If it does it will be an automatically red card and will be removed from the battle. A unit can get a second card in the case that breaks the law for a second time. As clan leader, if Marche gets any time a red card it will be Game Over.
+If a unit breaks the law, if it is the first time it will be penalized with a yellow card in the case that the attack does not end in a KO. If it does it will be an automatic red card and will be removed from the battle. A unit can get a second card in the case that breaks the law for a second time. As clan leader, if Marche gets any time a red card it will be Game Over.
 
 There are some characters that have "Boss medals" that will prevent them from getting ever a Red Card.
 
@@ -290,7 +290,7 @@ _Judge showing Yellow and Red card_
 ### Judge Points
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Judge_point.png" height="200"/>
 
-_Player receiveing Judge Points_
+_Player receiving Judge Points_
 
 Judge Points are received from Judges by either successfully and legally KOing an opponent, or performing a recommended action during battle as stated by the Law of the day.
 
@@ -323,12 +323,10 @@ Mastery of abilities in different jobs will eventually allow the character acces
 _Abilities Menu_
 
 ### Multiplayer Functionality
-Tactics Advance also offers multiplayer capability for two players. Players may cooperate or 
-compete using a link-cable peripheral, and also trade items and party members. Additional 
-missions and items are also offered when players link.
+Tactics Advance also offers the multiplayer capability for two players. Players may cooperate or compete using a link-cable peripheral, and also trade items and party members. Additional missions and items are also offered when players link.
 
 # Similar Games
-Some of the first RPGs used a tactical form of combat such as "Tunnels of Doom"(1982), The Dragon and  Princess (1982) and Ultima III: Exodus(1983). Those games used the principle idea of tabletop role-playing games, such as Dungeons & Dragons evolving to the TRPG that is know today.
+Some of the first RPGs used a tactical form of combat such as "Tunnels of Doom"(1982), The Dragon and  Princess (1982) and Ultima III: Exodus(1983). Those games used the principle idea of tabletop role-playing games, such as Dungeons & Dragons evolving to the TRPG that is known today.
 
 ## Fire Emblem (1990)
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FireEmblem_Cover.jpg" height="200"/>
@@ -338,7 +336,7 @@ _Fire Emblem cover and in-game footage_
 
 Developed by Intelligent Systems and distributed by Nintendo and released on 1990.
 
-This game is considered among the firsts, if not the first Tactic RPG game. This game is the first of a series of 15 games, all of them let the player control a group of characters traveling through the world to complete their main mission. Also this game contains some basic aspects of traditional RPGs to customize all characters equipment, abilities and more.
+This game is considered among the firsts, if not the first Tactic RPG game. This game is the first of a series of 15 games, all of them let the player control a group of characters traveling through the world to complete their main mission. Also, this game contains some basic aspects of traditional RPGs to customize all characters equipment, abilities and more.
 
 ## Ogre Battle: The March of the Black Queen (1993)
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/OggreBattle_Cover.jpg" height="200"/>
@@ -346,9 +344,9 @@ This game is considered among the firsts, if not the first Tactic RPG game. This
 
 _Ogre Battle: The March of the Black Queen cover and in-game footage_ 
 
-Developed by Quest and released on 1993.
+Developed by Quest and released in 1993.
 
-Ogre Battle mixes movement elements of a Real-Time Tactics Game with the character development and combat of a RPG. The game consists of a series of battles in which the player deploys units to fight against enemies and liberate occupied towns and temples. A variety of character types can be recruited, ranging from common to rare, many of whom can change class with experience points. As a result, the character will either evolve or become an entirely new soldier with different abilities.
+Ogre Battle mixes movement elements of a Real-Time Tactics Game with the character development and combat of an RPG. The game consists of a series of battles in which the player deploys units to fight against enemies and liberate occupied towns and temples. A variety of character types can be recruited, ranging from common to rare, many of whom can change class with experience points. As a result, the character will either evolve or become an entirely new soldier with different abilities.
 
 ## Front Mission (1995)
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/FrontMission_Cover.jpg" 
@@ -358,9 +356,9 @@ height="200"/>
 
 _Front Mission cover and in-game footage_
 
-Developed by G-Craft and distributed by SquareSoft and released on 1995.
+Developed by G-Craft and distributed by SquareSoft and released in 1995.
 
-This was one game in a series of Front Mission games, having the genre of Tactic RPG, most important thing of this game was his story telling. The player's main goal is to destroy other enemies units, having to control a mecha and use the different weapons without being destroyed.
+This was one game in a series of Front Mission games, having the genre of Tactic RPG, most important thing of this game was his storytelling. The player's main goal is to destroy other enemies units, having to control a mecha and use the different weapons without being destroyed.
 
 ## Vandal Hearts (1996)
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/VandalHearts_Cover.jpg" height="200"/>
@@ -368,9 +366,9 @@ This was one game in a series of Front Mission games, having the genre of Tactic
 
 _Vandal Hearts cover and in-game footage_ 
 
-Developed and distributed by Konami and released on 1996.
+Developed and distributed by Konami and released in 1996.
 
-This game is a turn-based Tactical RPG using a 3D dimensional enviroment allowing the player to rotate it. The player will control a party and have to defeat all enemies on the field without letting the enemies kill the leader of the party. Depending on the mission the player will have to complete some goals to pass the mission. 
+This game is a turn-based Tactical RPG using a 3D dimensional environment allowing the player to rotate it. The player will control a party and have to defeat all enemies on the field without letting the enemies kill the leader of the party. Depending on the mission the player will have to complete some goals to pass the mission. 
 
 ## Disgaea: Hour of Darkness (2003)
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Disgaea_Cover.jpg" height="200"/>
@@ -378,13 +376,13 @@ This game is a turn-based Tactical RPG using a 3D dimensional enviroment allowin
 
 _Disgaea: Hour of Darkness cover and in-game footage_ 
 
-Developed and distributed by Nippon Ichi Software and released on 2003.
+Developed and distributed by Nippon Ichi Software and released in 2003.
 
 Disgaea is a Tactical RPG. Battle gameplay takes place on a map divided into a square grid. The player controls a squad of humanoid units and monsters, and have to defeat all enemies in the map, the player will be able to damage one single unit or an area of the map. One interesting gameplay mechanic is that the player can capture some enemies and convert them as allies.
 
 # Technical Profile
 
-This game was originally released for Game Boy Advance, years later with the release of new Game Boy Advance SP all the games from the original version would be compatible with the original. In this case we will use the Original Game Boy Advance Technical Specifications:
+This game was originally released for Game Boy Advance, years later with the release of new Game Boy Advance SP, all the games from the original version would be compatible with the original. In this case, we will use the Original Game Boy Advance Technical Specifications:
 
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/GBA.jpg" height="200" align="middle"/>
 <table class="wikitable">
@@ -433,9 +431,9 @@ This game was originally released for Game Boy Advance, years later with the rel
 </table>
 
 # Market Positioning
-Final Fantasy Tactics sold more than 230.000 units on the first week in Japan, with a total of 450.000 on 2003. Months later Square Enix announced that the game had reached the milion units sold between Europe and United States.
+Final Fantasy Tactics sold more than 230.000 units on the first week in Japan, with a total of 450.000 on 2003. Months later Square Enix announced that the game had reached a million units sold between Europe and the United States.
 
-The game was well received in the market, with its graphics, music and game system that made the game win an award as the best game for a portable video game console in the "7th Annual Interactive Achievement Awards". Some critics where centered on how the GameBoy Advance title lose dramatism on the story compared to the PlayStation version, and the simplification of the gameplay for the market of Nintendo portable players.
+The game was well received in the market, with its graphics, music and game system that made the game win an award as the best game for a portable video game console in the "7th Annual Interactive Achievement Awards". Some critics were centered on how the GameBoy Advance title lose dramatism on the story compared to the PlayStation version, and the simplification of the gameplay for the market of Nintendo portable players.
 On 2007, Final Fantasy appears 14th as one of the best games launched for the GameBoy Advance of all time and 67th as the best game of Nintendo.
 
 <table cellspacing="0" cellpadding="0">
