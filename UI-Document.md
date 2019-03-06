@@ -1,5 +1,5 @@
 # Content of the section
-In this section is explained the way in which the user interface will be displayed in our game. The interfaces in which this document is focused are:
+In this section is explained the way in which the user interface will be displayed in our game. The interfaces in which this document is focused on are:
 * [Main Menu](#main-menu)
 * [Choose Character](#choose-character)
 * [Game HUD](#game-hud)
@@ -30,7 +30,7 @@ In this menu, the player will have five different buttons:
 
 When the player clicks the option of playing the game, there will appear this screen for the player to choose between the 2 characters: the fighter or the wizard.
 
-![Choose Character Initial](https://media.giphy.com/media/4NrRZTjQT49PvT9UPF/giphy.gif)
+![Choose Character Initial](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/Choose%20Character.gif)
 
 *Animation showing how the player will interact with both options*
 
@@ -47,10 +47,10 @@ The image below is just showing the display of the user interface elements in th
 
 All the elements shown above are the tools used by the player while playing, explained from left to right:
 * On the top left of the screen, we see a blue circle and two bars:
-  * The **blue circle** will show you the character you are, which you chose in the Chosing Character menu.
-  * The **green and red bar** is the lifebar, it will show the health points that the player has.
+  * The **blue circle** will show you the character you are, which you chose in the Choosing Character menu.
+  * The **green and red bar** is the life bar, it will show the health points that the player has.
   * The **green thin bar** will show the stamina of the player, meaning he will be able to use special attacks.
-* Below this, we find the **five boxes**. Each of them can contain an special ability of the player or an object which you can find through the map in order to use it. The **numbers** next to each of them are the button you'll have to press in order to activate its functionality.
+* Below this, we find the **five boxes**. Each of them can contain a special ability of the player or an object which you can find through the map in order to use it. The **numbers** next to each of them are the button you'll have to press in order to activate its functionality.
 * In the middle of the screen, we can see a **yellow arrow**, this will be pointing to your character, in order for the player to be able to see easily where is he at every moment.
 * In the top-right of the screen, we see the **gear button**, this will open the [middle-game menu](#middle-game-menu) which will be explained in the next section.
 * The last element, in the bottom-right of the screen, we have the **minimap**, which will show a remote view of the map.
@@ -62,7 +62,7 @@ While playing the game, the player will have the option of opening this menu by 
 ![In-Game Menu's Display](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/IN-GAME%20MENU_img.png)
 *Display of the in-game menu*
 
-The buttons options will follow this rules: 
+The buttons options will follow these rules: 
 
 1. The "**Continue**" button will close this menu and resume the game.
 2. The "**Save**" option will save the actual state of the game.
