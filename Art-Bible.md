@@ -11,6 +11,7 @@
 ## Characters & Color Palettes
 ### Black Mage
 #### Lore
+The Black Mages are a wizard typing surrounded by shadow, they wear robes consisting of blue coat and pointy hats, usually yellow. Their faces are usually not visible and their faces are dark except for their bright yellow eyes. A Black Mage's primary ability is to cast Black Magic, which usually consists of attack spells, but also contains some effect spells.
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/BlackMageC.jpg" alt="BlackMage" width="285" height="547">
 
@@ -27,6 +28,9 @@
 ### Rogue
 #### Lore
 
+An agile warrior with powerfull skills with knives, daggers and fast dark magic to make quick work of enemies.
+
+Lurking in the shadows, adhering to no laws but his own, he punish the wicked, proudly living with the wealth he steals. Thought by many to be mere common criminals, some would say they play an unseen hand in society.
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/RogueC.jpg" alt="Rogue" width="360" height="430">
 
@@ -41,24 +45,28 @@
 *Rogue in color palette*
 
 
-### Dragon Knight
+### Dragoon Knight
 #### Lore
 
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/DragonKnightC.png" alt="DragonKnight" width="380" height="415.5">
+Dragoons are powerful physical attackers who wield spears and lances. They wear special armor meant to invoke the imagery of dragons, including helmets shaped like a dragon's head, spikes, and wing and scale designs. Dragoons are sometimes more directly tied to dragons, such as owning them as pets or otherwise befriending them.
 
-*Dragon Knight concept art*
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/DragonKnightC.png" alt="DragoonKnight" width="380" height="415.5">
 
-![Dragon Knight Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DragonKnB.png)
+*Dragoon Knight concept art*
 
-*Dragon Knight in game sprite*
+![Dragoon Knight Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DragonKnB.png)
 
-![Dragon Knight Color palette](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DKPal.png)
+*Dragoon Knight in game sprite*
 
-*Dragon Knight color palette*
+![Dragoon Knight Color palette](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DKPal.png)
+
+*Dragoon Knight color palette*
 
 
 ### Tank
 #### Lore
+
+An ancient elemental of the earth, arrives pulling out heavy punches and using the power of the eart in his advantage to deliver maximum damage.
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/TitanC.png" alt="Tank" width="680" height="405">
 
@@ -74,6 +82,7 @@ _Tank color palette_
 
 ### Old Man
 #### Lore
+A misterious old man that follows you on your quest misteriously
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/Doga.jpg" alt="OldMan" width="346.5" height="500">
 
