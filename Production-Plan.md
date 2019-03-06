@@ -1,12 +1,12 @@
 # Content of the section
 * [General Team Calendar](#general-team-calendar)
 * [Risk and Contingency List](#risk-and-contingency-list)
-* [Record](#record)
+* [Record of meetings and log of hours](#record-of-meetings-and-log-of-hours)
 
 
 
 # General Team Calendar 
-Cursed Heaven is expected to be developed before 2th June. To achieve it, we have created a calendar where Is a document where all the team tasks will be shown in order to make members know what are their responsibilities...
+Cursed Heaven is expected to be developed before 2th June. To achieve it, we have created a calendar that will guide us to be regular Is a document where all the team tasks will be shown in order to make members know what are their responsibilities...
 
 [[https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/PlanProduction/march_calendar.PNG]]
 _Month of March_
@@ -67,7 +67,7 @@ Starting a project of this magnitude with a team who haven't worked together bef
 * **If in a weekly sprint is not achieved what is expected:** We must do as much as we can to finish that sprint as soon as possible in order to not postpone the next sprint. 
 
 * 
-# Record
+# Record of meetings and log of hours
 In order to track all the information about weekly meeting
 
 You can see the full document clicking [here](https://docs.google.com/spreadsheets/d/1QPwQQdLMp2np4aBnv_xdDIKyT-ymRTDLJKuphTYTkgA/edit?usp=sharing)
