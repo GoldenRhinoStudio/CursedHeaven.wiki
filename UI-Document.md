@@ -28,7 +28,11 @@ In this menu, the player will have five different buttons:
 
 ## Choose Character
 
-When the player clicks the option of playing the game, there will appear this screen for the player to choose between the 2 characters: the fighter or the wizard. 
+When the player clicks the option of playing the game, there will appear this screen for the player to choose between the 2 characters: the fighter or the wizard.
+
+![Choose Character Initial](https://media.giphy.com/media/4NrRZTjQT49PvT9UPF/giphy.gif)
+
+*Animation showing how the player will interact with both options*
 
 ## Game HUD
 
