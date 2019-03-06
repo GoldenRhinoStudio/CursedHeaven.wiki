@@ -52,13 +52,13 @@ _Delivery date: 10th March_
 
 ### Vertical Slice
 
-_Delivery date: 22th April_
+_Delivery date: 22nd April_
 ### Alpha
 
 _Delivery date: 19th May_
 ### Gold
 
-_Delivery date: 2th June_
+_Delivery date: 2nd June_
 
 
 # Risk and Contingency List
