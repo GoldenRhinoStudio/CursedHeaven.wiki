@@ -5,7 +5,7 @@
 
 
 # General Team Calendar 
-Cursed Heaven is expected to be developed before 2th June. To achieve it, we have created a calendar that will show what we have to do in order to accomplish the sprints and the milestones we have planned. This will make us to be regular and optimum during the whole process of creation.
+Cursed Heaven is expected to be developed before 2nd June. To achieve it, we have created a calendar that will show what we have to do in order to accomplish the sprints and the milestones we have planned. This will make us be regular and optimum during the whole process of creation.
 
 [[https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/PlanProduction/march_calendar.PNG]]
 _Month of March_
@@ -20,9 +20,9 @@ You can also see our calendar clicking [here](https://calendar.google.com/calend
 
 
 
-I have created a document of the non-available hours of the team. This schedule shows the free time of all the members during the week, so it will help me to assign the tasks and the deadlines taking into account their disponiblity.
+I have created a document of the non-available hours of the team. This schedule shows the free time of all the members during the week, so it will help me to assign the tasks and the deadlines taking into account their disponibility.
 
-You can see the scheldule clicking [here](https://drive.google.com/open?id=1w-qSl9tkimW7y411hh2QvfrtK26T4MoH).
+You can see the schedule clicking [here](https://drive.google.com/open?id=1w-qSl9tkimW7y411hh2QvfrtK26T4MoH).
 
 
 ## Sprints
@@ -62,13 +62,13 @@ _Delivery date: 2th June_
 
 
 # Risk and Contingency List
-Starting a project of this magnitude with a team who haven't worked together before is quite risky. So, that's why is important to make a list in order to evaluate posible problems that could happen during the project in order avoid them.
+Starting a project of this magnitude with a team who haven't worked together before is quite risky. So, that's why is important to make a list in order to evaluate possible problems that could happen during the project in order to avoid them.
 
 * **If in a weekly sprint is not achieved what is expected:** We must do as much as we can to finish that sprint as soon as possible in order to not postpone the next sprint. 
 
 * 
 # Record of meetings and log of hours
-In order to track all the information about weekly meeting
+In order to track all the information about the weekly meeting
 
 You can see the full document clicking [here](https://docs.google.com/spreadsheets/d/1QPwQQdLMp2np4aBnv_xdDIKyT-ymRTDLJKuphTYTkgA/edit?usp=sharing).
 
