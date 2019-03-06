@@ -38,7 +38,7 @@
 
 ### Naming
 * All the code must be in English.
-* Defines must be in uppercase: `#define GRAVITY 9.81`.
+* Defines must be in uppercase: `#define GRAVITY 9.81f`.
 * The name of an enum and the elements inside it must be in uppercase. Besides, each element of the enum must go in a different line:
 
         enum DIRECTIONS {
@@ -48,7 +48,7 @@
         LEFT 
         };
 
-* There will be used whitespaces between operators, outside parentheses and brackets and between names, signs and initialization of variables: `return (a + b) * c` is a lot better than `return(a+b)*c`.
+* There will be used whitespaces between operators, outside parentheses and brackets and between names, signs, and initialization of variables: `return (a + b) * c` is a lot better than `return(a+b)*c`.
 * The star (`*`) of the pointers must be near the variable type instead of near the name: `float* var` rather than `float *var`.
 
 ### Variables
