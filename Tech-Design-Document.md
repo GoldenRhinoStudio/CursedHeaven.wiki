@@ -37,7 +37,7 @@
 ### Naming
 * All the code must be in English.
 * There will be used whitespaces between operators, outside parentheses and brackets and between names and signs: `return (a + b) * c` is a lot better than `return(a+b)*c`.
-* The star (`*`) of the pointers must be near to the variable type instead of the name: `float* var` rather than `float *var`.
+* The star (`*`) of the pointers must be near the variable type instead of near the name: `float* var` rather than `float *var`.
 ### Variables
 * Pointers must be initialized to `nullptr`: `Collider* playerCollider = nullptr`.
 * Floats must be initialized to `0.0f`: `float speed = 0.0f`.
