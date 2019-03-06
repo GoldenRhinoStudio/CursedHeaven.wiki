@@ -30,9 +30,11 @@
 ## Code style guidelines
 ### Naming
 All the code must be in English.
-* 
+* The star (`*`) of the pointers must be near to the variable type insted of the name: `float* var` rather then `float *var`.
 ### Variables
-*
+* All pointers must be initialized to `nullptr`: `Collider* playerCollider = nullptr`.
+* All floats must be initialized to `0.0f`: `float speed = 0.0f`.
+* All integers must be initialized to `0`: `int = 0`.
 ### Loops
 We will not use `do-while` loops.
 ### Conditionals
@@ -47,7 +49,7 @@ We will not use `do-while` loops.
                                                                 function2();
                                                             }
 
-* The conditional and the code inside it will be in different lines:
+* The conditional and the code inside it will be in different lines unless it is a very simple function:
 
         if(condition) doSomething();   <-- Not easy to read
         
@@ -56,6 +58,17 @@ We will not use `do-while` loops.
 
 ### Classes & structs
 ### XML files
+* Booleans must be either `true` or `false` instead of using 1 and 0.
+* Animations will follow this hierarchy:
+
+        <idle loop="true" speed="15.0f">
+          <animation x="2" y="184" w="22" h="25"/>
+          <animation x="33" y="184" w="24" h="25"/>
+          <animation x="65" y="184" w="24" h="25"/>
+          <animation x="97" y="184" w="24" h="25"/>
+          <animation x="130" y="184" w="22" h="25"/>
+          <animation x="163" y="184" w="21" h="25"/>
+        </idle>
 
 ## UML
 ## Branching policy
