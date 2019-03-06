@@ -100,12 +100,35 @@ A misterious old man that follows you on your quest misteriously
 ## Scenarios
 ### Scale
 ### Tile Maps
-#### 1
+#### Level 1 
+Level 1 tileset
+
+![Level1](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/Lvl1B.png)
+
 #### Tile Color Palette
-#### 2
+#### Level 2 
+Level 2 tileset
+
+![Level2](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/Lvl2B.png)
+
+
 #### Tile Color Palette
 
+#### Level 3 
+Level 3 tileset
+
+![Level3](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/Lvl3B.png)
+
+#### Tile Color Palette
+
+#### Level 3 
+Boss lever tileset
+
+![LevelBoss](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/LvlBoss.png)
+
+#### Tile Color Palette
 ## Visual Heriarchy
+
 ## Camera
 The camera will be positioned isometrically and it will be fixed in every room.
 [Put an empty isometric map]
