@@ -99,6 +99,12 @@ A misterious old man that follows you on your quest misteriously
 
 ## Scenarios
 ### Scale
+Character in a 4x4 grid of tiles for size comparison
+
+![Size](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/Size.png)
+
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/Size.png" alt="Size" width="416" height="236">
+
 ### Tile Maps
 #### Level 1 
 Level 1 tileset
