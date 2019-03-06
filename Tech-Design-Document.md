@@ -24,9 +24,24 @@
 * Dungeon exploration.
 * Movement in eight directions.
 * Possibility to choose between four totally different characters.
+* Four unique boss combats.
 
 ## Technical risks
 ## Code style guidelines
+### Naming
+All the code must be in English.
+* 
+### Variables
+*
+### Loops
+We will not use `do-while`loops.
+### Conditionals
+We will not use `condition ? true : false` conditionals.
+Avoid operators in the conditions: `if(condition){}` rather than `if(condition == true)`.
+
+### Classes & structs
+### XML files
+
 ## UML
 ## Branching policy
 
