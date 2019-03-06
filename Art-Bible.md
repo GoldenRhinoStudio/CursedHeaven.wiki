@@ -105,28 +105,37 @@ Level 1 tileset
 
 ![Level1](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/Lvl1B.png)
 
-#### Tile Color Palette
+#### Tileset Color Palette
+
+![Level1P](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/1Pal.png)
+
 #### Level 2 
 Level 2 tileset
 
 ![Level2](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/Lvl2B.png)
 
 
-#### Tile Color Palette
+#### Tileset Color Palette
+![Level2P](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/2Pal.png)
 
 #### Level 3 
 Level 3 tileset
 
 ![Level3](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/Lvl3B.png)
 
-#### Tile Color Palette
+#### Tileset Color Palette
 
-#### Level 3 
+![Level3P](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/3Pal.png)
+
+#### Boss level 
 Boss lever tileset
 
 ![LevelBoss](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/LvlBoss.png)
 
-#### Tile Color Palette
+#### Tileset Color Palette
+
+![LevelB](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/BPal.png)
+
 ## Visual Heriarchy
 
 ## Camera
