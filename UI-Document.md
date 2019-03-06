@@ -30,7 +30,7 @@ In this menu, the player will have five different buttons:
 
 When the player clicks the option of playing the game, there will appear this screen for the player to choose between the 2 characters: the fighter or the wizard.
 
-![Choose Character Initial](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/Choose%20Character.gif)
+![Choose Character Initial](https://media.giphy.com/media/27c7DtruCPTu678Aem/giphy.gif)
 
 *Animation showing how the player will interact with both options*
 
