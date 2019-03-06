@@ -28,11 +28,11 @@ In this menu, the player will have five different buttons:
 
 ## Choose Character
 
-When the player clicks the option of playing the game, there will appear this screen for the player to choose between the 2 characters: the fighter or the wizard.
+When the "Play" button is clicked, the player will be sent to this screen, where he will have to choose between 4 different characters: Black Mage, Dragoon Knight, Rogue and Tank.
 
-![Choose Character Initial](https://media.giphy.com/media/27c7DtruCPTu678Aem/giphy.gif)
+![Choose Character Initial](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/Choose%20Character.gif)
 
-*Animation showing how the player will interact with both options*
+*Animation showing how the player will interact with his options*
 
 If the mouse is hovering one character, this will stand out as shown in the animation above. If one of them is clicked, the game will start with the player being this character.
 
