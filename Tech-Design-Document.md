@@ -53,6 +53,4 @@ The platforms for which the game will be delivered will be the computers of the 
 | OS |  Windows 10 Pro |
 | Direct X | Version 12 |
 
-Go [back to top](#content-of-the-section).
-
 <div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Art-Bible" alt="< Previous")> < Previous</a> | <a href="#content-of-the-section" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/QA-Plan" alt="Next >")> Next ></a> </div>
