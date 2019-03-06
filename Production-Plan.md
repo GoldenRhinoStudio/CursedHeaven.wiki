@@ -4,9 +4,8 @@
 * [Record of meetings and log of hours](#record-of-meetings-and-log-of-hours)
 
 
-
 # General Team Calendar 
-Cursed Heaven is expected to be developed before 2th June. To achieve it, we have created a calendar that will guide us to be regular Is a document where all the team tasks will be shown in order to make members know what are their responsibilities...
+Cursed Heaven is expected to be developed before 2th June. To achieve it, we have created a calendar that will show what we have to do in order to accomplish the sprints and the milestones. This will make us to be regular during the whole process.
 
 [[https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/PlanProduction/march_calendar.PNG]]
 _Month of March_
@@ -17,12 +16,14 @@ _Month of April_
 [[https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/PlanProduction/may_calendar.PNG]]
 _Month of May_
 
-You can also see our calendar clicking [here](https://calendar.google.com/calendar?cid=NGtzMGRhMHN0ODVpNjJmcGdhcDM2cWdnNGdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
+You can also see our calendar clicking [here](https://calendar.google.com/calendar?cid=NGtzMGRhMHN0ODVpNjJmcGdhcDM2cWdnNGdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
 
 
-To organize and assign the tasks efficiently, a [calendar of non-available hours](https://drive.google.com/open?id=1w-qSl9tkimW7y411hh2QvfrtK26T4MoH) has been done... 
 
+In order to assign the tasks in a more efficient way, I have created a document of non-available hours of the team. 
+This schedule shows the free time of all the members, so it will help me to stablish the deadlines.
 
+You can see the scheldule clicking [here](https://drive.google.com/open?id=1w-qSl9tkimW7y411hh2QvfrtK26T4MoH).
 
 
 ## Sprints
@@ -70,11 +71,11 @@ Starting a project of this magnitude with a team who haven't worked together bef
 # Record of meetings and log of hours
 In order to track all the information about weekly meeting
 
-You can see the full document clicking [here](https://docs.google.com/spreadsheets/d/1QPwQQdLMp2np4aBnv_xdDIKyT-ymRTDLJKuphTYTkgA/edit?usp=sharing)
+You can see the full document clicking [here](https://docs.google.com/spreadsheets/d/1QPwQQdLMp2np4aBnv_xdDIKyT-ymRTDLJKuphTYTkgA/edit?usp=sharing).
 
 
 In order to calculate the deviation of time of the tasks done by each of our members
 
-You can see the full document clicking [here](https://docs.google.com/spreadsheets/d/17BQh-mORJVjEHHqzh4RKByNQ1_P1ZbTkqzVig0Kp-SI/edit?usp=sharing)
+You can see the full document clicking [here](https://docs.google.com/spreadsheets/d/17BQh-mORJVjEHHqzh4RKByNQ1_P1ZbTkqzVig0Kp-SI/edit?usp=sharing).
 
 <div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/QA-Plan" alt="< Previous")> < Previous</a> | <a href="#content-of-the-section" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/References" alt="Next >")> Next ></a> </div>
