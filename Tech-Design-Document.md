@@ -36,8 +36,15 @@ All the code must be in English.
 ### Loops
 We will not use `do-while`loops.
 ### Conditionals
-We will not use `condition ? true : false` conditionals.
-Avoid operators in the conditions: `if(condition){}` rather than `if(condition == true)`.
+* We will not use `condition ? true : false` conditionals.
+* Avoid operators in the conditions: `if(condition){}` rather than `if(condition == true){}`.
+* Avoid the scopes {} when they are not necessary:
+        if(condition)                                         if(condition) {
+            function1();                                          function1();
+        else                        is preferred to           }
+            function2();                                      else {    
+                                                                  function2();
+                                                              }
 
 ### Classes & structs
 ### XML files
