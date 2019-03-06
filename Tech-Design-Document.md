@@ -34,19 +34,21 @@
 Our game will run at 60 frames per second.
 
 ## Version list
-        Version v0.1
-        asdfasdf
+        Version v0.1                       Version v0.2 
+        asdfasdf                           asdfasdf
 
-        asdasdfa
-        sdfsa
+        Version v0.3                       Version v0.4 
+        asdfasdf                           asdfasdf
+  
+        Version v0.5                       Version v0.6 
+        asdfasdf                           asdfasdf
 
-        Version v0.1
-        asdfasdf
+        Version v0.7                       Version v0.8 
+        asdfasdf                           asdfasdf
 
-        Version v0.1
-        asdfasdf
-
-
+        Version v0.9                       Version v1.0
+                                           Game polishing
+                                           Bug fixing
 
 ## Build delivery method
 To deliver the builds we will use [AppVeyor](https://www.appveyor.com/). AppVeyor is an application which drafts a new release every time a member of the time makes a commit. Linking this app with the Development branch we are going to have a new release every time a feature is implemented.
