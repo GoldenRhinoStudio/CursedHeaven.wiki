@@ -34,7 +34,7 @@ All the code must be in English.
 ### Variables
 *
 ### Loops
-We will not use `do-while`loops.
+We will not use `do-while` loops.
 ### Conditionals
 * We will not use `condition ? true : false` conditionals.
 * Avoid operators in the conditions: `if(condition){}` rather than `if(condition == true){}`.
@@ -46,6 +46,13 @@ We will not use `do-while`loops.
             function2();                                    else {    
                                                                 function2();
                                                             }
+
+* The conditional and the code inside it will be in different lines:
+
+        if(condition) doSomething();   <-- Not easy to read
+        
+        if(condition)
+            doSomething();             <-- Easy to read
 
 ### Classes & structs
 ### XML files
