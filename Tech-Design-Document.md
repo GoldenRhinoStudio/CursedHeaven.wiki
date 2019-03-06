@@ -8,7 +8,7 @@
         * [Variables](#variables)
         * [Loops](#loops)
         * [Naming](#naming)
-        * [XML files](#XML files)
+        * [XML files](#XML-files)
     * [UML](#uml)
     * [Branching policy](#branching-policy)
     * [Performance budgets](#performance-budgets)
