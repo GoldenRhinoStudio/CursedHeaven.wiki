@@ -40,12 +40,12 @@ We will not use `do-while`loops.
 * Avoid operators in the conditions: `if(condition){}` rather than `if(condition == true){}`.
 * Avoid the scopes `{}` when they are not necessary:
 
-        if(condition)                                         if(condition) {
-            function1();                                          function1();
-        else                        is preferred to           }
-            function2();                                      else {    
-                                                                  function2();
-                                                              }
+        if(condition)                                       if(condition) {
+            function1();                                        function1();
+        else                      is preferred to           }
+            function2();                                    else {    
+                                                                function2();
+                                                            }
 
 ### Classes & structs
 ### XML files
