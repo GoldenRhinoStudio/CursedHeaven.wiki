@@ -4,6 +4,11 @@
     * [Technical goals](#technical-goals) 
     * [Technical risks](#technical-risks)
     * [Code style guidelines](#code-style-guidelines)
+        * [Naming](#naming)
+        * [Variables](#variables)
+        * [Loops](#loops)
+        * [Naming](#naming)
+        * [XML files](#XML files)
     * [UML](#uml)
     * [Branching policy](#branching-policy)
     * [Performance budgets](#performance-budgets)
@@ -29,14 +34,26 @@
 ## Technical risks
 ## Code style guidelines
 ### Naming
-All the code must be in English.
-* The star (`*`) of the pointers must be near to the variable type insted of the name: `float* var` rather then `float *var`.
+* All the code must be in English.
+* There will be used whitespaces between operators, outside parentheses and brackets and between names and signs: `return (a + b) * c` is a lot better than `return(a+b)*c`.
+* The star (`*`) of the pointers must be near to the variable type instead of the name: `float* var` rather than `float *var`.
 ### Variables
-* All pointers must be initialized to `nullptr`: `Collider* playerCollider = nullptr`.
-* All floats must be initialized to `0.0f`: `float speed = 0.0f`.
-* All integers must be initialized to `0`: `int = 0`.
+* Pointers must be initialized to `nullptr`: `Collider* playerCollider = nullptr`.
+* Floats must be initialized to `0.0f`: `float speed = 0.0f`.
+* Integers must be initialized to `0`: `int = 0`.
+* Bools must be initialized to `true`or `false`: `bool isAlive = true`.
 ### Loops
-We will not use `do-while` loops.
+* We will not use `do-while` loops.
+* If we are using implementing a typical `for` that uses numbers, the iterator variable will be called i. If there are nested loops they will be called j and k:
+
+        for(int i = 0; i < MAX_1; ++i){
+            for(int j = 0; j < MAX_2; ++j){
+                for(int j = 0; j < MAX_3; ++j){
+                    // Code
+                }
+            }
+        }
+
 ### Conditionals
 * We will not use `condition ? true : false` conditionals.
 * Avoid operators in the conditions: `if(condition){}` rather than `if(condition == true){}`.
@@ -77,6 +94,7 @@ We will not use `do-while` loops.
 Our game will run at 60 frames per second.
 
 ## Version list
+
         Version v0.1                       Version v0.2 
         asdfasdf                           asdfasdf
 
