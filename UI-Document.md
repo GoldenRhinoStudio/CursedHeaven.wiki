@@ -34,6 +34,8 @@ When the player clicks the option of playing the game, there will appear this sc
 
 *Animation showing how the player will interact with both options*
 
+If the mouse is hovering one character, this will stand out as shown in the animation above. If one of them is clicked, the game will start with the player being this character.
+
 ## Game HUD
 
 This section will talk about the game's HUD, explaining all the tools that the player has in order to understand the gameplay while playing. 
