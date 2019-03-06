@@ -17,18 +17,33 @@
     * [Target software](#target-software)
 
 # Working guidelines
+
 ## List of the GDD features
+
 ## Technical goals
+* Dungeon exploration.
+* Movement in eight directions.
+* Possibility to choose between four totally different characters.
+
 ## Technical risks
 ## Code style guidelines
 ## UML
 ## Branching policy
-## Performance budgets
+
+## Performance Budgets
+Our game will run at 60 frames per second.
+
 ## Version list
+        asdfasd
+        asdfasdf
+
 ## Build delivery method
+To deliver the builds we will use [AppVeyor](https://www.appveyor.com/). AppVeyor is an application which drafts a new release every time a member of the time makes a commit. Linking this app with the Development branch we are going to have a new release every time a feature is implemented.
+
+As it is specified in the Production Plan document, we are going to make a release each week on Sundays. This release will be delivered by our member in charge of the QA, Òscar Faura. 
 
 # Tool usage
-We will use Visual Studio Community 2017 v15.9.7 to develop our game and Tiled to create all the maps of the levels.
+We will use Visual Studio Community 2017 `v15.9.7` to develop our game and Tiled to create all the maps of the levels. Besides, we will use Brofiler to check the performance of our game.
 
 ## External libraries
 ## Details about the 3D objects, terrain and scene management
@@ -40,7 +55,7 @@ The platforms for which the game will be delivered will be the computers of the 
 
 ## Target hardware
 | Platform hardware |  Requirements  |
-|--------------------|:--------------:|
+|-------------------|:--------------:|
 | CPU |  Intel Core i7-3770QM @ 3.40GHz  |
 | GPU |    |
 | RAM |  8192MB  |
