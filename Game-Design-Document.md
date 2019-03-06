@@ -30,6 +30,7 @@
 
 
 # Overview
+![Cursed Skies](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/GDD/Cursed_skies.jpg)
 Cursed Heaven is an isometric dungeon crawler game that uses the Final Fantasy art style adapted to our new mechanics and plot. It is a dynamic game of dungeon exploration and combat that can be replayed several times to complete the 100% of the quests. It will take 20/25 minutes to complete the main quest.
 
 The player will have to do different strategies for every character he chooses, think new strategies every time and adapt to the environment. When the main story is over, the player will be able to replay the maps to complete secondary quests and upgrade its' character.
