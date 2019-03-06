@@ -1,19 +1,29 @@
 # Content of the section
 * [Working guidelines](#working-guidelines)
-    * [List of all features](#list-of-all-GDD-features)
-    * [Game engine](#choice-of-the-game-engine)
+    * [List of the GDD features](#list-of-the-GDD-features)
+    * [Technical goals](#technical-goals) 
+    * [Technical risks](#technical-risks)
+    * [Code style guidelines](#code-style-guidelines)
+    * [UML](#uml)
+    * [Branching policy](#branching-policy)
+    * [Performance budgets](#performance-budgets)
+    * [Version list](#version-list)
+    * [Build delivery method](#build-delivery-method)
     * [Game logic & AI](#game-logic-and-artificial-intelligence)
 * [Tool usage](#tool-usage)
+    * [External libraries](#external-libraries)
 * [Delivery platform](#delivery-platform)
     * [Target hardware](#target-hardware)
     * [Target software](#target-software)
 
 # Working guidelines
-## List of all GDD features
+## List of the GDD features
+## Technical goals
+## Technical risks
+## Code style guidelines
 ## UML
-## Code style
-## Performance budgets
 ## Branching policy
+## Performance budgets
 ## Version list
 ## Build delivery method
 
@@ -21,7 +31,6 @@
 We will use Visual Studio Community 2017 v15.9.7 to develop our game and Tiled to create all the maps of the levels.
 
 ## External libraries
-## Choice of the game engine
 ## Details about the 3D objects, terrain and scene management
 ## Collision detection, physics, and interaction
 ## Game logic and artificial intelligence
@@ -30,7 +39,7 @@ We will use Visual Studio Community 2017 v15.9.7 to develop our game and Tiled t
 The platforms for which the game will be delivered will be the computers of the UPC's CITM Campus.
 
 ## Target hardware
-|  Platform  harware |  Requirements  |
+| Platform hardware |  Requirements  |
 |--------------------|:--------------:|
 | CPU |  Intel Core i7-3770QM @ 3.40GHz  |
 | GPU |    |
@@ -43,8 +52,6 @@ The platforms for which the game will be delivered will be the computers of the 
 |-----------|:-------------:|
 | OS |  Windows 10 Pro |
 | Direct X | Version 12 |
-
-
 
 Go [back to top](#content-of-the-section).
 
