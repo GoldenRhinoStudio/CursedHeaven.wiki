@@ -33,7 +33,9 @@
 * Four unique boss combats.
 
 ## Technical risks
+
 ## Code style guidelines
+
 ### Naming
 * All the code must be in English.
 * Defines must be in uppercase: `#define GRAVITY 9.81`.
@@ -48,11 +50,14 @@
 
 * There will be used whitespaces between operators, outside parentheses and brackets and between names, signs and initialization of variables: `return (a + b) * c` is a lot better than `return(a+b)*c`.
 * The star (`*`) of the pointers must be near the variable type instead of near the name: `float* var` rather than `float *var`.
+
 ### Variables
+* We want no magic numbers in our code: something like `int life = 300` is not allowed.
 * Pointers must be initialized to `nullptr`: `Collider* playerCollider = nullptr`.
 * Floats must be initialized to `0.0f`: `float speed = 0.0f`.
 * Integers must be initialized to `0`: `int = 0`.
 * Bools must be initialized to `true`or `false`: `bool isAlive = true`.
+
 ### Loops
 * We will not use `do-while` loops.
 * If we are using implementing a typical `for` that uses numbers, the iterator variable will be called i. If there are nested loops they will be called j and k:
@@ -88,10 +93,11 @@
 
 * If there are a lot conditions inside a conditional they will be divided in different lines by intuitive blocks that facilitate their readability:
 
-        if ((x <= 0 && x >= MAX_X) ||
-        (y <= 0 && y >= MAX_Y))
+        if ((x >= 0 && x <= MAX_X) ||
+        (y >= 0 && y <= MAX_Y))
 
 ### Classes & structs
+
 ### XML files
 * Booleans must be either `true` or `false` instead of using 1 and 0.
 * Animations will follow this hierarchy:
@@ -106,6 +112,7 @@
         </idle>
 
 ## UML
+
 ## Branching policy
 
 ## Performance Budgets
