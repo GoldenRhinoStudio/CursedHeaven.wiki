@@ -22,7 +22,7 @@ You can also see our calendar clicking [here](https://calendar.google.com/calend
 
 
 
-I have created a document of the non-available hours of the team. This schedule shows the free time of all the members during the week, so it will help me to assign the tasks and the deadlines taking into account their availability.
+A document of the non-available hours of the team has been created. This schedule shows the free time of all the members during the week, so it will help me to assign the tasks and the deadlines taking into account their availability.
 
 You can see the schedule clicking [here](https://drive.google.com/open?id=1w-qSl9tkimW7y411hh2QvfrtK26T4MoH).
 
@@ -34,7 +34,7 @@ You can see the schedule clicking [here](https://drive.google.com/open?id=1w-qSl
 
 * Welcome Page
 
-* General Analysis of the original game
+* General analysis of the original game
 
 * GDD (Game Design Document)
 
