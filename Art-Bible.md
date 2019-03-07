@@ -1,3 +1,4 @@
+# Art Bible
 # Art Bible Index
 * [References](#References)
 * [Game Style Concept](#Game-Style-Concept)
@@ -182,6 +183,9 @@ Character in a 4x4 grid of tiles for size comparison
 </table>
 
 ## Visual Heriarchy
+We will use mostly saturated colors for the characters and less saturated ones for the scenarios as seen in the previous color palettes.
+![Heriarchy](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/Heri.jpg)
+*Color square of darkness and saturation*
 
 ## Camera
 The camera will be positioned isometrically and it will be fixed in every room.
@@ -189,15 +193,24 @@ The camera will be positioned isometrically and it will be fixed in every room.
 
 ## Level of detail
 ### Character detail
-*pixels*
+
+The character will have a height of 38 pixels and a width of 22 pixels average, special characters will be bigger depending on necessity
+
+![Character](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/ChDet.png)
+*Base character sprite with size reference*
+
 ### Map detail
-*pixels*
+The tiles will have a height of 26 pixels and a width of 46 pixels average.
+
+![Tile](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/TilDet.png)
+*Base tile sprite with size reference*
 
 # UI graphics
 
 # Art Technology
+All the information for the software that will be used in the project and the technical use of the files
 ## Art Tools
-
+Software that will be used in this project
 
 <table>
 <tbody>
@@ -231,5 +244,6 @@ The camera will be positioned isometrically and it will be fixed in every room.
 
 ## File Format
 Every final image for the videogame should be exported as a png with a transparent background.
-
+#
+* [Art Bible Index](#Art-Bible-Index)
 <div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Audio-Bible" alt="< Previous")> < Previous</a> | <a href="#content-of-the-section" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Tech-Design-Document" alt="Next >")> Next ></a> </div>
