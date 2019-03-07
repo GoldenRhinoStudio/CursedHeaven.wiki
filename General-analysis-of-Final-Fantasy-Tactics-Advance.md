@@ -137,7 +137,7 @@ _Information about Final Fantasy Tactics Advance_
 <tbody>
 <tr>
 <td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Playable/marche.jpg" alt="" width="100%" /></td>
-<td><strong>Marche Radiuju</strong> is the protagonist of Final Fantasy Tactics Advance. A young child who has just moved into a new town, Marche finds it hard to fit in until he makes two new friends: the shy Mewt Randell and the more outspoken Ritz Malheur. After the trio discovers an ancient book with Marche's brother Doned, they are transported to the magical world of Ivalice. Marche vows to return him and his friends back to their true reality.<br /><br /> <strong>Gender:</strong> Male<br /><strong>Race:</strong> Human<br /> <strong>Job:</strong> Soldier, Pladin</td>
+<td><strong>Marche Radiuju</strong> is the protagonist of Final Fantasy Tactics Advance. A young child who has just moved into a new town, Marche finds it hard to fit in until he makes two new friends: the shy Mewt Randell and the more outspoken Ritz Malheur. After the trio discovers an ancient book with Marche's brother Doned, they are transported to the magical world of Ivalice. Marche vows to return him and his friends back to their true reality.<br /><br /> <strong>Gender:</strong> Male<br /><strong>Race:</strong> Human<br /> <strong>Job:</strong> Soldier, Paladin</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/Characters/Playable/Ritz.jpg" width="100%" /></td>
