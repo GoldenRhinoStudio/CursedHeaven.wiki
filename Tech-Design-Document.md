@@ -1,6 +1,9 @@
+The Technical Design Document is a scheme for all the technical aspects of the features which are defined in the Game Design document. It is an architectural description of the game from the developer’s point of view.
+
 # Content of the section
 * [Working guidelines](#working-guidelines)
     * [List of the GDD features](#list-of-the-GDD-features)
+    * [Performance budgets](#performance-budgets)
     * [Technical goals](#technical-goals) 
     * [Technical risks](#technical-risks)
     * [Code style guidelines](#code-style-guidelines)
@@ -12,7 +15,6 @@
         * [XML files](#XML-files)
     * [UML](#uml)
     * [Branching policy](#branching-policy)
-    * [Performance budgets](#performance-budgets)
     * [Version list](#version-list)
     * [Build delivery method](#build-delivery-method)
     * [Game logic & AI](#game-logic-and-artificial-intelligence)
@@ -32,18 +34,51 @@
 * Possibility to choose between four totally different characters.
 * Four unique boss combats.
 
+## Performance Budgets
+Our game will run at 60 frames per second.
+
 ## Technical risks
+Since the game we are aiming to made . Nevertheless, there are a few of them we must take into account:
+* The game may not be able to run at 60 frames per second.
 
 ## Code style guidelines
-In order to have an organized and homogeneous code we will follow these guidelines when we are coding our game.
+In order to have an organized and homogeneous code, we will follow these guidelines when we are coding our game.
 
 ### Naming
 * All the code must be in English.
+* The list of includes must start with the ones from C/C++ libraries, then from external libraries and then from game files. There must be a blank line between each `#include`block:
+
+        #include <iostream>
+
+        #include "SDL\include\SDL_rect.h"
+
+        #include “App.h”
+        #include “EntityManager.h”
+        #include “Gui.h”
+
 * Defines must be in uppercase: `#define GRAVITY 9.81f`.
-* Function names will be compound and as most self-explanatory and short as possible. They will start in lowercase and the first letter of each word will be a capital letter:
+* Use the comments (`//`) as titles that explain what each function or code block does. If a function has several code lines use the comments to explain what each part of the function does:
+
+        // Limit X camera position
+	if (App->render->camera.x > 0)
+		App->render->camera.x = 0;
+
+* Use the comments (`/**/`) to comment a whole function. That will mean that section is not being used at the moment but that it might be in the future:
+
+        /*if (App->render->camera.x > 0)
+		App->render->camera.x = 0;*/
+
+* Function names will be compound and as most self-explanatory and short as possible. The first letter of each word will be a capital letter:
 
         moveThePositionOfThePlayer()  <-- Bad function name
-        updatePlayerPosition()        <-- Good function name
+        UpdatePlayerPosition()        <-- Good function name
+
+* Temporary variables must have very short names: `int temp`.
+* The other variables must be self-explanatory and in the case they have compound names they will follow the same uppercase and lowercase rule as the functions: `float playerSpeed`.
+* In the case there are two variables with almost the same name it will be used underscore `_` to highlight the difference between them: 
+
+        int playerPosition_Y
+        int playerPosition_X
 
 * The name of an enum and the elements inside it must be in uppercase. Besides, each element of the enum must go in a different line:
 
@@ -54,8 +89,10 @@ In order to have an organized and homogeneous code we will follow these guidelin
         LEFT 
         };
 
+* Every tame an enum variable is created it must be called as the enum itself (with slight variations if there are more than one): `DIRECTIONS directions`.
 * There will be used whitespaces between operators, outside parentheses and brackets and between names, signs, and initialization of variables: `return (a + b) * c` is a lot better than `return(a+b)*c`.
 * The star (`*`) of the pointers must be near the variable type instead of near the name: `float* var` rather than `float *var`.
+* Every time a class or a struct is created their name must start with capital letter: `class Enemy`. 
 
 ### Variables
 * We want no magic numbers in our code: something like `int life = 300` is not allowed.
@@ -63,6 +100,7 @@ In order to have an organized and homogeneous code we will follow these guidelin
 * Floats must be initialized to `0.0f`: `float speed = 0.0f`.
 * Integers must be initialized to `0`: `int = 0`.
 * Bools must be initialized to `true`or `false`: `bool isAlive = true`.
+* When making operations, it is preferred to use the short version of the operation: `y += x` rather than `y = y + x'.
 
 ### Loops
 * We will not use `do-while` loops.
@@ -121,25 +159,30 @@ In order to have an organized and homogeneous code we will follow these guidelin
 
 ## Branching policy
 
-## Performance Budgets
-Our game will run at 60 frames per second.
-
 ## Version list
 
-        Version v0.1                       Version v0.2 
-        asdfasdf                           asdfasdf
+        Version v0.1                           Version v0.2 
+        Level 1 scenery                        Black Mage 
+        Camera movement                        Dragoon Knight
+        Collision system                       2 Enemies      
 
-        Version v0.3                       Version v0.4 
-        asdfasdf                           asdfasdf
+        Version v0.3                           Version v0.4 
+        HUD                                    Minimap
+        Enemy drops                        Level 1 Boss
+        Judge                              Main menu
   
         Version v0.5                       Version v0.6 
-        asdfasdf                           asdfasdf
+        Level 2 scenery                    Level 2 Boss
+        Tank                               Level 3 scenery
+        Rogue                              Rest of the enemies
 
         Version v0.7                       Version v0.8 
-        asdfasdf                           asdfasdf
+        Level 3 Boss                       Final Boss
+        Level 4 scenery                    Shop
+        Overworld (inter-level stage)
 
         Version v0.9                       Version v1.0
-                                           Game polishing
+        Animated logo                      Game polishing
                                            Bug fixing
 
 ## Build delivery method
@@ -148,9 +191,11 @@ To deliver the builds we will use [AppVeyor](https://www.appveyor.com/). AppVeyo
 As it is specified in the Production Plan document, we are going to make a release each week on Sundays. This release will be delivered by our member in charge of the QA, Òscar Faura. 
 
 # Tool usage
-We will use Visual Studio Community 2017 `v15.9.7` to develop our game and Tiled to create all the maps of the levels. Besides, we will use Brofiler to check the performance of our game.
+We will use Visual Studio Community 2017 `v15.9.7` to develop our game and Tiled to create all the maps of the levels. Besides, we will use Brofiler to check the performance of each code section of our game.
 
 ## External libraries
+To develop our project we will use the SDL and STL libraries.
+
 ## Details about the 3D objects, terrain and scene management
 ## Collision detection, physics, and interaction
 ## Game logic and artificial intelligence
