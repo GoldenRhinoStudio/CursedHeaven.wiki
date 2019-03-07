@@ -140,7 +140,7 @@ In order to have an organized and homogeneous code, we will follow these guideli
         if ((x >= 0 && x <= MAX_X) ||
         (y >= 0 && y <= MAX_Y))
 
-### Classes & structs
+### Classes and structs
 * If it is going to contain a few variables and just a couple of functions we will make a `struct`. In any other case, it will be a `class`.
 * Data in classes will follow this order: a `public` section will contain the public functions of the class, then a `private` one will contain the private functions of the class, then another `public` section again will contain the public variables and to end another `private` one will contain the private variables.
 
