@@ -417,6 +417,69 @@ This Seller will be located in the shop and will sell the player items to upgrad
 </table>
 
 ### Bosses
+#### MindFlyer
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/MindFlyer.JPG" width="20" /></td>
+<th>Damage</th>
+<th>Resistance</th>
+<th>HP</th>
+<th>Speed</th>
+<th>Range</th>
+</tr>
+<tr>
+<td align="center">200</td>
+<td align="center">50</td>
+<td align="center">100</td>
+<td align="center">200</td>
+<td align="center">200</td>
+</tr>
+</tbody>
+</table>
+
+#### Velius
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Velius.JPG" width="40" /></td>
+<th>Damage</th>
+<th>Resistance</th>
+<th>HP</th>
+<th>Speed</th>
+<th>Range</th>
+</tr>
+<tr>
+<td align="center">200</td>
+<td align="center">50</td>
+<td align="center">100</td>
+<td align="center">200</td>
+<td align="center">200</td>
+</tr>
+</tbody>
+</table>
+
+#### Exodus
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Exodus.jpg" width="60" /></td>
+<th>Damage</th>
+<th>Resistance</th>
+<th>HP</th>
+<th>Speed</th>
+<th>Range</th>
+</tr>
+<tr>
+<td align="center">200</td>
+<td align="center">50</td>
+<td align="center">100</td>
+<td align="center">200</td>
+<td align="center">200</td>
+</tr>
+</tbody>
+</table>
+
 ## Items
 ## Balancing the game
 As there are a lot of character, enemies, stats, items... We need a really good game balancing to make it fair and challenging. To do so, every time one of the listed things above is implemented, we will test it in every possible situation. Then we will adjust the numbers to make it as we want them to be. When the final result pleases us, we will include it to the game.
