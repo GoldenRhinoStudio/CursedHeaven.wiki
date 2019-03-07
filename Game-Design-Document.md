@@ -37,7 +37,7 @@ The player will have to do different strategies for every character he chooses, 
 # Plot
 # Game pillars
 - **Dungeon exploration:** the main pillar of the game is dungeon exploration, finding items, defeating enemies, completing quests...
-- **Real time combat:** in this game, we have a fast, frenetic combat. It is really important to dodge projectiles, move around enemies, using abilities, managing your mana resources...
+- **Real-time combat:** in this game, we have a fast, frenetic combat. It is really important to dodge projectiles, move around enemies, using abilities, managing your mana resources...
 - **Replayability:** even when the main plot is over, you can go back to the lower levels to complete quests and find hidden objects. Replaying the game will allow the player to upgrade the character beyond its' possibilities. 
 # Game flow
 ## Dungeon exploration
@@ -46,7 +46,7 @@ The player will have to do different strategies for every character he chooses, 
 <tr>
 <td rowspan="2" align="center"><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Merveille.png" width="1000" /></td>
   <td>
-    Every time a new dungeon floor is entered, the player appears in the floor starting room. From that room there will be some bridges that connect to other islands. Each island will contain different enemies, items and secrets. Once the island is clear, new bridges will spawn to take the player to another island. The player can choose between finding the right path to the boss room or exploring everything. Once the boss room is found, the next game step starts.
+    Every time a new dungeon floor is entered, the player appears in the floor starting room. From that room, there will be some bridges that connect to other islands. Each island will contain different enemies, items and secrets. Once the island is clear, new bridges will spawn to take the player to another island. The player can choose between finding the right path to the boss room or exploring everything. Once the boss room is found, the next game step starts.
   </td>
 </tr>
 </tbody>
@@ -72,7 +72,7 @@ The player will have to do different strategies for every character he chooses, 
 <tr>
 <td rowspan="2" align="center"><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/map.jpg" width="780" /></td>
   <td>
-    Entering the portal at the boss fight will take the character to the general map, where the shop can be entered. Inside it, the player have the possibility of buying and selling items to upgrade itself. When the main story is over, this map will be used to select the dungeon floor that will be entered. Here will also appear the old man that gives you quests.
+    Entering the portal at the boss fight will take the character to the general map, where the shop can be entered. Inside it, the player has the possibility of buying and selling items to upgrade itself. When the main story is over, this map will be used to select the dungeon floor that will be entered. Here will also appear the old man that gives you quests.
   </td>
 </tr>
 </tbody>
@@ -85,22 +85,22 @@ The player will have to do different strategies for every character he chooses, 
 _Royal Mamausa Jewel_
 
 The game main objective is to deliver the Royal Mamausa to the king of the Angelica, the Heavens' capital, to release the skies from the terrible curse that devastates it. To do so, you will have to carry it from the gates of heaven to the top and hand it over to the king. 
-There are also minor objectives presented in quest form. This will be randomly chosen from a quest pool and given to the player by an old mystery man.
+There are also minor objectives presented in the quest form. This will be randomly chosen from a quest pool and given to the player by an old mystery man.
 ## Win/Loss conditions
 To win the game, you must defeat the final boss in Angelica. Even though it is a win, the player can keep playing the dungeon to complete secondary side quests.
 
-If the character life points get to 0, he will die and be teleported to the beggining of that level.
+If the character life points get to 0, he will die and be teleported to the beginning of that level.
 ## Gameplay systems
 The gameplay of the game is based on exploration and combat.
 
 **Exploration**
 
-Exploration is a main core of this game so it has to be really well designed to make it enjoyable. Moving around and looking everywhere is really important. There are hidden chests and quests that encourage exploration. Completing the 100% of a level will allow you to earn more rewards to upgrade your character faster. 
+Exploration is the main core of this game so it has to be really well designed to make it enjoyable. Moving around and looking everywhere is really important. There are hidden chests and quests that encourage exploration. Completing the 100% of a level will allow you to earn more rewards to upgrade your character faster. 
 
 **Combat**
 
-Combat is the other main core of the game and is really attached to exploration. Almost every room, there will be a certain amount of enemies you will have to defeat using your normal attack and character abilities. If you get hit by an enemy attack or you touch it, the character will lose some HP (health points).If your HP reach 0, you die and have to restart the level you were playing. If you hit an enemy with a basic attack, you inflict him some damage and also knockback him a little. Character abilities are helpful in different ways to beat combats easily.
-In addition, at the end of every level, there is a boss fight. Bosses have specific attack patterns and huge amounts of life, damage and resistance. If you defeat them, you will be full healed and rewarded with a large sum of gold coins
+Combat is the other main core of the game and is really attached to exploration. Almost every room, there will be a certain amount of enemies you will have to defeat using your normal attack and character abilities. If you get hit by an enemy attack or you touch it, the character will lose some HP (health points). If your HP reaches 0, you die and have to restart the level you were playing. If you hit an enemy with a basic attack, you inflict him some damage and also knockback him a little. Character abilities are helpful in different ways to beat combats easily.
+In addition, at the end of every level, there is a boss fight. Bosses have specific attack patterns and huge amounts of life, damage and resistance. If you defeat them, you will be fully healed and rewarded with a large sum of gold coins
 
 # Elements and features
 ## Characters
@@ -307,6 +307,21 @@ In addition, at the end of every level, there is a boss fight. Bosses have speci
 </table>
 
 ### NPCs
+#### Judge
+![](https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Judge.png)
+
+This Royal Knight will be the judge who will establish the rules before each battle that the player will face.
+
+#### Old man
+![](https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/Art%20Bible/Sprites/Characters/DogaB.png)
+
+This Old man will appear to the player and give him the main mission of returning the Royal Mamausa Jewel to the top of Angelica Reign.
+
+#### Seller
+![](https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Judge.png)
+
+This Seller will be located in the shop and will sell the player items to upgrade his equipment, abilities and stats.
+
 ## Enemies
 ### Common enemies
 ### Bosses
