@@ -52,8 +52,14 @@ The game main objective is to deliver the Royal Mamausa to the king of the Angel
 There are also minor objectives presented in quest form. This will be randomly chosen from a quest pool and given to the player by an old mystery man.
 ## Win/Loss conditions
 To win the game, you must defeat the final boss in Angelica. Even though it is a win, the player can keep playing the dungeon to complete secondary side quests.
+
 To lose the game, if the Mamausa is not delivered to the top of Heaven before the timer stops.
 ## Gameplay systems
+The gameplay of the game is based on exploration and combat.
+
+**Exploration**
+Exploration is a main core of this game so it has to be really well designed to make it enjoyable.
+
 # Elements and features
 ## Characters
 ### Playable characters
