@@ -38,7 +38,7 @@ The Technical Design Document is a scheme for all the technical aspects of the f
 Our game will run at 60 frames per second.
 
 ## Technical risks
-Since the game we are aiming to made . Nevertheless, there are a few of them we must take into account:
+Since the game we are aiming to make does not use a lot of heavy features we do not expect a lot of technical risks to appear. Nevertheless, there are a few of them we must take into account:
 * The game may not be able to run at 60 frames per second.
 
 ## Code style guidelines
@@ -74,7 +74,7 @@ In order to have an organized and homogeneous code, we will follow these guideli
         UpdatePlayerPosition()        <-- Good function name
 
 * Temporary variables must have very short names: `int temp`.
-* The other variables must be self-explanatory and in the case they have compound names they will follow the same uppercase and lowercase rule as the functions: `float playerSpeed`.
+* The other variables must be self-explanatory. In the case they have compound names they will follow the same uppercase and lowercase rule as the functions: `float playerSpeed`.
 * In the case there are two variables with almost the same name it will be used underscore `_` to highlight the difference between them: 
 
         int playerPosition_Y
@@ -162,6 +162,7 @@ In order to have an organized and homogeneous code, we will follow these guideli
 ## Branching policy
 
 ## Version list
+The following list is what we have planned to have for each game release. It will serve us as a guideline to follow and to keep us on track in which phase of the development are we.
 
         Version v0.1                           Version v0.2 
         ------------                           ------------
