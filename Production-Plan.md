@@ -1,3 +1,5 @@
+The production planning is the process that takes place within a business and which involves making sure that sufficient material, staff and other necessary items are ready to create products according to the schedule specified.
+
 # Content of the section
 * [General Team Calendar](#general-team-calendar)
 * [Risk and Contingency List](#risk-and-contingency-list)
