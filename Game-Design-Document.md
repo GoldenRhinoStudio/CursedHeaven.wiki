@@ -53,35 +53,231 @@ There are also minor objectives presented in quest form. This will be randomly c
 ## Win/Loss conditions
 To win the game, you must defeat the final boss in Angelica. Even though it is a win, the player can keep playing the dungeon to complete secondary side quests.
 
-If the Mamausa is not delivered to the top of Heaven before the timer stops, the game is lost.
+If the character life points get to 0, he will die and be teleported to the beggining of that level.
 ## Gameplay systems
 The gameplay of the game is based on exploration and combat.
 
 **Exploration**
-Exploration is a main core of this game so it has to be really well designed to make it enjoyable.
+
+Exploration is a main core of this game so it has to be really well designed to make it enjoyable. Moving around and looking everywhere is really important. There are hidden chests and quests that encourage exploration. Completing the 100% of a level will allow you to earn more rewards to upgrade your character faster. 
+
+**Combat**
+
+Combat is the other main core of the game and is really attached to exploration. Almost every room, there will be a certain amount of enemies you will have to defeat using your normal attack and character abilities. If you get hit by an enemy attack or you touch it, the character will lose some HP (health points).If your HP reach 0, you die and have to restart the level you were playing. If you hit an enemy with a basic attack, you inflict him some damage and also knockback him a little. Character abilities are helpful in different ways to beat combats easily.
+In addition, at the end of every level, there is a boss fight. Bosses have specific attack patterns and huge amounts of life, damage and resistance. If you defeat them, you will be full healed and rewarded with a large sum of gold coins
 
 # Elements and features
 ## Characters
 ### Playable characters
-#### asd
+
+#### Dark Mage
 <table>
+<tbody>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td rowspan="2" align="center"><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/Art%20Bible/Sprites/Characters/BlackMageB.png" /></td>
+<th>Damage</th>
+<th>Resistance</th>
+<th>HP</th>
+<th>Speed</th>
 </tr>
+<tr>
+<td align="center">200</td>
+<td align="center">50</td>
+<td align="center">100</td>
+<td align="center">200</td>
+</tr>
+</tbody>
 </table>
+<table>
+<tbody>
+<tr>
+<th colspan="2">Abilities</th>
+<th>Cooldown</th>
+<th>Power</th>
+<th colspan="3">Description</th>
+</tr>
+<tr>
+<td align="center">Fire Ball</td>
+<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center">0</td>
+<td align="center">200 DMG</td>
+<td colspan="3" width="400">The player basic attack that summons a fire ball.</td>
+</tr>
+<tr>
+<td align="center">Fire Area</td>
+<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center">10s</td>
+<td align="center">100 DMG</td>
+<td colspan="3" width="400">The player summons an attack of fire from the ground.</td>
+</tr>
+<tr>
+<td align="center">Speed+</td>
+<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center">15s</td>
+<td align="center">+200% Speed</td>
+<td colspan="3" width="400">The player has 5s of extra movement speed.</td>
+</tr>
+</tbody>
+</table>
+
+#### Rogue
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/Art%20Bible/Sprites/Characters/RogueB.png" width="29" height="42" /></td>
+<th>Damage</th>
+<th>Resistance</th>
+<th>HP</th>
+<th>Speed</th>
+</tr>
+<tr>
+<td align="center">200</td>
+<td align="center">50</td>
+<td align="center">100</td>
+<td align="center">200</td>
+</tr>
+</tbody>
+</table>
+<table>
+<tbody>
+<tr>
+<th colspan="2">Abilities</th>
+<th>Cooldown</th>
+<th>Power</th>
+<th colspan="3">Description</th>
+</tr>
+<tr>
+<td align="center">Color Fist</td>
+<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center">0</td>
+<td align="center">200 DMG</td>
+<td colspan="3" width="400">The player basic attack that punches the enemies.</td>
+</tr>
+<tr>
+<td align="center">Atk Speed+</td>
+<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center">15s</td>
+<td align="center">+150% DMG</td>
+<td colspan="3" width="400">The speed of the basic attack increases during 5s.</td>
+</tr>
+<tr>
+<td align="center">Life Steal</td>
+<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center">25s</td>
+<td align="center">+5HP/ Unit</td>
+<td colspan="3" width="400">The player steals 5HP for every Unit it hits during 5s.</td>
+</tr>
+</tbody>
+</table>
+
+#### Dragoon Knight
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/Art%20Bible/Sprites/Characters/DragonKnB.png" width="29" height="42" /></td>
+<th>Damage</th>
+<th>Resistance</th>
+<th>HP</th>
+<th>Speed</th>
+</tr>
+<tr>
+<td align="center">150</td>
+<td align="center">100</td>
+<td align="center">200</td>
+<td align="center">100</td>
+</tr>
+</tbody>
+</table>
+<table>
+<tbody>
+<tr>
+<th colspan="2">Abilities</th>
+<th>Cooldown</th>
+<th>Power</th>
+<th colspan="3">Description</th>
+</tr>
+<tr>
+<td align="center">Sword</td>
+<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center">0s</td>
+<td align="center">150 DMG</td>
+<td colspan="3" width="400">The player basic attack is to&nbsp;slash with his sword.</td>
+</tr>
+<tr>
+<td align="center">Dash</td>
+<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center">5s</td>
+<td align="center">0</td>
+<td colspan="3" width="400">The player dashes a short distance.</td>
+</tr>
+<tr>
+<td align="center">Rage</td>
+<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center">25s</td>
+<td align="center">+100 DMG</td>
+<td colspan="3" width="400">The player increases his damage during 5s.</td>
+</tr>
+</tbody>
+</table>
+
+#### Tank
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/Art%20Bible/Sprites/Characters/TitanB.png" width="29" height="42" /></td>
+<th>Damage</th>
+<th>Resistance</th>
+<th>HP</th>
+<th>Speed</th>
+</tr>
+<tr>
+<td align="center">100</td>
+<td align="center">200</td>
+<td align="center">200</td>
+<td align="center">50</td>
+</tr>
+</tbody>
+</table>
+<table>
+<tbody>
+<tr>
+<th colspan="2">Abilities</th>
+<th>Cooldown</th>
+<th>Power</th>
+<th colspan="3">Description</th>
+</tr>
+<tr>
+<td align="center">Fist</td>
+<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center">0s</td>
+<td align="center">100 DMG</td>
+<td colspan="3" width="400">The player basic attack is to&nbsp;slash with his sword.</td>
+</tr>
+<tr>
+<td align="center">Smash</td>
+<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center">15s</td>
+<td align="center">1500 DMG</td>
+<td colspan="3" width="400">The player smashes the ground in the character area.</td>
+</tr>
+<tr>
+<td align="center">Resistance</td>
+<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center">20s</td>
+<td align="center">+100 RES</td>
+<td colspan="3" width="400">The player increases his resistance during 5s.</td>
+</tr>
+</tbody>
+</table>
+
 ### NPCs
-
 ## Enemies
-
 ### Common enemies
-
 ### Bosses
-
 ## Items
 ## Balancing the game
+As there are a lot of character, enemies, stats, items... We need a really good game balancing to make it fair and challenging. To do so, every time one of the listed things above is implemented, we will test it in every possible situation. Then we will adjust the numbers to make it as we want them to be. When the final result pleases us, we will include it to the game.
+
 # Map
 ## Levels
 ### Open Land
