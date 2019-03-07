@@ -1,4 +1,3 @@
-# Art Bible
 # Art Bible Index
 * [References](#References)
 * [Game Style Concept](#Game-Style-Concept)
