@@ -52,6 +52,8 @@ Once found a new bug, the steps to follow are:
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/QA%20Plan/labels.JPG" align = "middle"/>
 
 # Workflow Used
+When a new bug is found, we will follow this process:
+
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/QA%20Plan/bug_workflow.jpg" align = "middle"/>
 
 # Milestones
