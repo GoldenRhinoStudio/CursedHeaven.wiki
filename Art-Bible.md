@@ -29,7 +29,8 @@
 
 <table>
   <tr >
-  <td colspan="2">The Black Mages are a wizard typing surrounded by shadow, they wear robes consisting of blue coat and pointy hats, usually yellow. Their faces are usually not visible and their faces are dark except for their bright yellow eyes. A Black Mage's primary ability is to cast Black Magic, which usually consists of attack spells, but also contains some effect spells.</strong>
+  <td colspan="2">
+The Black Mages are a wizard typing surrounded by shadow, they wear robes consisting of blue coat and pointy hats, usually yellow. Their faces are usually not visible and their faces are dark except for their bright yellow eyes. A Black Mage's primary ability is to cast Black Magic, which usually consists of attack spells, but also contains some effect spells.</strong>
 </td>
   </tr>
   <tr >
@@ -41,94 +42,81 @@
   <tr>
   <td><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/BMPal.png" alt="DragoonKnight" ></td></tr>
 </table>
-#### Lore
-The Black Mages are a wizard typing surrounded by shadow, they wear robes consisting of blue coat and pointy hats, usually yellow. Their faces are usually not visible and their faces are dark except for their bright yellow eyes. A Black Mage's primary ability is to cast Black Magic, which usually consists of attack spells, but also contains some effect spells.
-
-
-
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/BlackMageC.jpg" alt="BlackMage" width="285" height="547">
-
-*Black Mage concept art*
-
-![Black Mage Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/BlackMageB.png)
-
-*Black Mage in game sprite*
-
-![Black Mage Color Palette](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/BMPal.png)
-
-*Black Mage color palette*
 
 ### Rogue
-#### Lore
 
+<table>
+  <tr >
+  <td colspan="2">
 An agile warrior with powerfull skills with knives, daggers and fast dark magic to make quick work of enemies.
 
-Lurking in the shadows, adhering to no laws but his own, he punish the wicked, proudly living with the wealth he steals. Thought by many to be mere common criminals, some would say they play an unseen hand in society.
-
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/RogueC.jpg" alt="Rogue" width="360" height="430">
-
-*Rogue concept art*
-
-![Rogue Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/RogueB.png)
-
-*Rogue in game sprite*
-
-![Rogue Color Palette](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/RPal.png)
-
-*Rogue in color palette*
+Lurking in the shadows, adhering to no laws but his own, he punish the wicked, proudly living with the wealth he steals. Thought by many to be mere common criminals, some would say they play an unseen hand in society.</strong>
+</td>
+  </tr>
+  <tr >
+  <td rowspan="2">
+   <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/RogueC.jpg" alt="Rogue" width="360" height="430">
+    </td>
+    <td><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/RogueB.png" alt="Rogue" ></td>
+  </tr>
+  <tr>
+  <td><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/RPal.png" alt="DragoonKnight" ></td></tr>
+</table>
 
 
 ### Dragoon Knight
-#### Lore
-
-Dragoons are powerful physical attackers who wield spears and lances. They wear special armor meant to invoke the imagery of dragons, including helmets shaped like a dragon's head, spikes, and wing and scale designs. Dragoons are sometimes more directly tied to dragons, such as owning them as pets or otherwise befriending them.
-
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/DragonKnightC.png" alt="DragoonKnight" width="380" height="415.5">
-
-*Dragoon Knight concept art*
-
-![Dragoon Knight Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DragonKnB.png)
-
-*Dragoon Knight in game sprite*
-
-![Dragoon Knight Color palette](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DKPal.png)
-
-*Dragoon Knight color palette*
-
+<table>
+  <tr >
+  <td colspan="2">
+Dragoons are powerful physical attackers who wield spears and lances. They wear special armor meant to invoke the imagery of dragons, including helmets shaped like a dragon's head, spikes, and wing and scale designs. Dragoons are sometimes more directly tied to dragons, such as owning them as pets or otherwise befriending them.</strong>
+</td>
+  </tr>
+  <tr >
+  <td rowspan="2">
+   <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/DragonKnightC.png" alt="DragoonKnight" width="380" height="415.5">
+    </td>
+    <td><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DragonKnB.png" alt="Rogue" ></td>
+  </tr>
+  <tr>
+  <td><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DKPal.png" alt="DragoonKnight" ></td></tr>
+</table>
 
 ### Tank
-#### Lore
 
-An ancient elemental of the earth, arrives pulling out heavy punches and using the power of the eart in his advantage to deliver maximum damage.
-
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/TitanC.png" alt="Tank" width="680" height="405">
-
-*Tank concept art*
-
-![Tank Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/TitanB.png)
-
-_Tank in game sprite_
-
-![Tank Color Palette](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/TPal.png)
-
-_Tank color palette_
+<table>
+  <tr >
+  <td colspan="2">
+An ancient elemental of the earth, arrives pulling out heavy punches and using the power of the eart in his advantage to deliver maximum damage.</strong>
+</td>
+  </tr>
+  <tr >
+  <td rowspan="2">
+   <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/TitanC.png" alt="Tank" width="680" height="405">
+    </td>
+    <td><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/TitanB.png" alt="Tank" ></td>
+  </tr>
+  <tr>
+  <td><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/TPal.png" alt="Tank" ></td></tr>
+</table>
 
 ### Old Man
-#### Lore
-A misterious old man that follows you on your quest misteriously
 
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/Doga.jpg" alt="OldMan" width="346.5" height="500">
 
-*Old man concept art*
-
-![Old man Sprite](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DogaB.png)
-
-*Old Man in game sprite*
-
-![Old man Color Palette](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DPal.png)
-
-*Old Man color palette*
-
+<table>
+  <tr >
+  <td colspan="2">
+A misterious old man that follows you on your quest misteriously</strong>
+</td>
+  </tr>
+  <tr >
+  <td rowspan="2">
+  <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/Doga.jpg" alt="OldMan" width="346.5" height="500">
+    </td>
+    <td><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DogaB.png" alt="Oldman" ></td>
+  </tr>
+  <tr>
+  <td><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/DPal.png" alt="Oldman" ></td></tr>
+</table>
 
 ## Scenarios
 ### Scale
