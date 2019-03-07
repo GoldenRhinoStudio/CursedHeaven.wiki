@@ -190,9 +190,9 @@ The following list is what we have planned to have for each game release. It wil
 
         Version v0.9                           Version v1.0
         ------------                           ------------
-        Animated logo                          Final game polishing
+        Secondary quests                       Final game polishing
         Polish the UI                          Bug fixing
-        Polish the overworld and the shop
+        Polish the overworld and the shop      Animated logo
 
 ## Build delivery method
 To deliver the builds we will use [AppVeyor](https://www.appveyor.com/). AppVeyor is an application which drafts a new release every time a member of the time makes a commit. Linking this app with the Development branch we are going to have a new release every time a feature is implemented.
@@ -205,8 +205,6 @@ We will use Visual Studio Community 2017 `v15.9.7` to develop our game and Tiled
 ## External libraries
 To develop our project we will use the SDL and STL libraries.
 
-## Details about the 3D objects, terrain and scene management
-## Collision detection, physics, and interaction
 ## Game logic and artificial intelligence
 
 # Delivery platform
