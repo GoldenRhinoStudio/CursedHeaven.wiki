@@ -80,6 +80,10 @@ The player will have to do different strategies for every character he chooses, 
 
 # Gameplay
 ## Objectives
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/royal_mamausa.jpg" width="200" />
+
+_Royal Mamausa Jewel_
+
 The game main objective is to deliver the Royal Mamausa to the king of the Angelica, the Heavens' capital, to release the skies from the terrible curse that devastates it. To do so, you will have to carry it from the gates of heaven to the top and hand it over to the king. 
 There are also minor objectives presented in quest form. This will be randomly chosen from a quest pool and given to the player by an old mystery man.
 ## Win/Loss conditions
