@@ -1,6 +1,22 @@
 # Art Bible Index
 * [References](#References)
 * [Game Style Concept](#Game-Style-Concept)
+    * [Characters & Color Palettes](#Characters--Color-Palettes)
+        * [Black Mage](#Black-Mage)
+        * [Rogue](#Rogue)
+        * [Dragoon Knight](#Dragoon-Knight)
+        * [Tank](#Tank)
+        * [Old man](#Old-man)
+* [Scenarios](#Scenarios)
+    * [Tile Maps](#Tile-Maps)
+        * [Level 1](#level-1)
+        * [Tileset Color Palette](#Tileset-Color-Palette-1)
+        * [Level 2](#level-2)
+        * [Tileset Color Palette](#Tileset-Color-Palette-2)
+        * [Level 3](#level-3)
+        * [Tileset Color Palette](#Tileset-Color-Palette-3)
+        * [Level Boss](#Boss-level)
+        * [Tileset Color Palette](#Tileset-Color-Palette-Boss)
 * [UI](#UI)
 * [Art Technology](#Art-Technology)
 
@@ -111,7 +127,7 @@ Level 1 tileset
 
 ![Level1](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/Lvl1B.png)
 
-#### Tileset Color Palette
+#### Tileset Color Palette 1
 
 ![Level1P](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/1Pal.png)
 
@@ -121,7 +137,7 @@ Level 2 tileset
 ![Level2](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/Lvl2B.png)
 
 
-#### Tileset Color Palette
+#### Tileset Color Palette 2
 ![Level2P](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/2Pal.png)
 
 #### Level 3 
@@ -129,7 +145,7 @@ Level 3 tileset
 
 ![Level3](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/Lvl3B.png)
 
-#### Tileset Color Palette
+#### Tileset Color Palette 3
 
 ![Level3P](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/3Pal.png)
 
@@ -138,7 +154,7 @@ Boss lever tileset
 
 ![LevelBoss](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/LvlBoss.png)
 
-#### Tileset Color Palette
+#### Tileset Color Palette Boss
 
 ![LevelB](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/BPal.png)
 
