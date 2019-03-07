@@ -3,9 +3,9 @@ In this section is explained the way in which the user interface will be display
 
 * [Main Menu](#main-menu)
 * [Choose Character](#choose-character)
+* [Overworld](#overworld)
 * [Game HUD](#game-hud)
 * [Middle-Game Menu](#middle-game-menu)
-
 
 ## Main Menu
 
@@ -35,6 +35,10 @@ When the "Play" button is clicked, the player will be sent to this screen, where
 *Animation showing how the player will interact with his options*
 
 If the mouse is hovering one character, this will stand out as shown in the animation above. If one of them is clicked, the game will start with the player being this character.
+
+## Overworld
+
+The overworld is the scenes they happen between the levels. There we find the map and the store of the game.
 
 ## Game HUD
 
