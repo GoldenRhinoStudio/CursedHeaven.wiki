@@ -42,8 +42,8 @@ In order to have an organized and homogeneous code we will follow these guidelin
 * Defines must be in uppercase: `#define GRAVITY 9.81f`.
 * Function names will be compound and as most self-explanatory and short as possible. They will start in lowercase and the first letter of each word will be a capital letter:
 
-        moveThePositionOfThePlayer()         <-- Bad function name
-        updatePlayerPosition()               <-- Good function name
+        moveThePositionOfThePlayer()    <-- Bad function name
+        updatePlayerPosition()          <-- Good function name
 
 * The name of an enum and the elements inside it must be in uppercase. Besides, each element of the enum must go in a different line:
 
