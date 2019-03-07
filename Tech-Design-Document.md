@@ -100,7 +100,7 @@ In order to have an organized and homogeneous code, we will follow these guideli
 * Floats must be initialized to `0.0f`: `float speed = 0.0f`.
 * Integers must be initialized to `0`: `int = 0`.
 * Bools must be initialized to `true`or `false`: `bool isAlive = true`.
-* When making operations, it is preferred to use the short version of the operation: `y += x` rather than `y = y + x'.
+* When making operations, it is preferred to use the short version of the operation: `y += x` rather than `y = y + x`.
 
 ### Loops
 * We will not use `do-while` loops.
