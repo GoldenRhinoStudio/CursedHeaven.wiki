@@ -33,32 +33,48 @@ You can see the schedule clicking [here](https://drive.google.com/open?id=1w-qSl
 ### Concept Discovery
 
 * Welcome Page
-
 * General analysis of the original game
-
 * GDD (Game Design Document)
-
 * UI Document
-
 * Audio Bible
-
 * Art Bible
-
 * TDD (Tech Design Document)
-
 * QA Plan
-
 * Production Plan
 
 _Delivery date: 10th March_
 
 ### Vertical Slice
 
+* Level 1
+* 2 characters (with corresponding abilities)
+* 2 types of enemies
+* 1 boss
+* Minimap
+* Judge
+* Basic UI
+* 2 types of drops
+
 _Delivery date: 22nd April_
 ### Alpha
 
+* Shop
+* Level 2, 3, 4
+* 2 characters (with corresponding abilities)
+* 2/3 types of enemies
+* 3 bosses
+* Complete the UI
+* 3 types of drops
+
 _Delivery date: 19th May_
 ### Gold
+
+* Fix bugs
+* Polish the game
+* Trailer
+* Gameplay
+* Website
+* Other pending tasks (if it's necessary)
 
 _Delivery date: 2nd June_
 
@@ -66,7 +82,9 @@ _Delivery date: 2nd June_
 # Risk and Contingency List
 Starting a project of this magnitude with a team who haven't worked together before is quite risky. So, that's why is important to make a list in order to evaluate possible problems that could happen during the project in order to avoid them.
 
-* **If in a weekly sprint is not achieved what is expected:** We must do as much as we can to finish that sprint as soon as possible in order to not postpone the next sprint. 
+* **If in a weekly sprint is not achieved what is expected:** We must do as much as we can to finish that sprint as soon as possible in order to not postpone the next sprint.
+
+* **If a member of the group doesn't do his tasks:** The leader will ask him what's happening, then his tasks will be distributed to every member of the group to be completed. If that person continues the same way, the leader will speak with the teacher.
 
 * 
 # Record of meetings and log of hours
