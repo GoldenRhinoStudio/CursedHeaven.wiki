@@ -26,8 +26,25 @@
 # Game Style Concept
 ## Characters & Color Palettes
 ### Black Mage
+
+<table>
+  <tr >
+  <td colspan="2">The Black Mages are a wizard typing surrounded by shadow, they wear robes consisting of blue coat and pointy hats, usually yellow. Their faces are usually not visible and their faces are dark except for their bright yellow eyes. A Black Mage's primary ability is to cast Black Magic, which usually consists of attack spells, but also contains some effect spells.</strong>
+</td>
+  </tr>
+  <tr >
+  <td rowspan="2">
+    <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/BlackMageC.jpg" alt="BlackMage" width="285" height="547">
+    </td>
+    <td><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/BlackMageB.png" alt="Rogue" ></td>
+  </tr>
+  <tr>
+  <td><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Characters/BMPal.png" alt="DragoonKnight" ></td></tr>
+</table>
 #### Lore
 The Black Mages are a wizard typing surrounded by shadow, they wear robes consisting of blue coat and pointy hats, usually yellow. Their faces are usually not visible and their faces are dark except for their bright yellow eyes. A Black Mage's primary ability is to cast Black Magic, which usually consists of attack spells, but also contains some effect spells.
+
+
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/BlackMageC.jpg" alt="BlackMage" width="285" height="547">
 
