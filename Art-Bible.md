@@ -10,15 +10,16 @@
 * [Scenarios](#Scenarios)
     * [Tile Maps](#Tile-Maps)
         * [Level 1](#level-1)
-        * [Tileset Color Palette](#Tileset-Color-Palette-1)
         * [Level 2](#level-2)
-        * [Tileset Color Palette](#Tileset-Color-Palette-2)
         * [Level 3](#level-3)
-        * [Tileset Color Palette](#Tileset-Color-Palette-3)
         * [Level Boss](#Boss-level)
-        * [Tileset Color Palette](#Tileset-Color-Palette-Boss)
-* [UI](#UI)
+    * [Camera](#Camera)
+    * [Level of detail](#Level-of-detail)
+        * [Character detail](#Character-detail)
+        * [Map detail](#Map-detail)
+* [UI Graphics](#UI-Graphics)
 * [Art Technology](#Art-Technology)
+    * [Art tools](#Art-tools)
 
 # References
 ![Mood Board](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/MoodBoard.png)
@@ -127,41 +128,58 @@ Character in a 4x4 grid of tiles for size comparison
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/Size.png" alt="Size" width="416" height="236">
 
 ### Tile Maps
+
 #### Level 1 
-Level 1 tileset
 
-![Level1](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/Lvl1B.png)
+<table>
+  
+  <tr >
+  <td>
+   <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/Lvl1B.png" alt="Map" >
+    </td>
+    <td><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/1Pal.png" alt="Map" ></td>
+  </tr>
 
-#### Tileset Color Palette 1
-
-![Level1P](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/1Pal.png)
+</table>
 
 #### Level 2 
-Level 2 tileset
 
-![Level2](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/Lvl2B.png)
+<table>
+  
+  <tr >
+  <td>
+   <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/Lvl2B.png" alt="Map" >
+    </td>
+    <td><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/2Pal.png" alt="Map" ></td>
+  </tr>
 
-
-#### Tileset Color Palette 2
-![Level2P](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/2Pal.png)
+</table>
 
 #### Level 3 
-Level 3 tileset
 
-![Level3](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/Lvl3B.png)
+<table>
+  
+  <tr >
+  <td>
+   <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/Lvl3B.png" alt="Map" >
+    </td>
+    <td><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/3Pal.png" alt="Map" ></td>
+  </tr>
 
-#### Tileset Color Palette 3
-
-![Level3P](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/3Pal.png)
+</table>
 
 #### Boss level 
-Boss lever tileset
 
-![LevelBoss](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/LvlBoss.png)
+<table>
+  
+  <tr >
+  <td>
+   <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/LvlBoss.png" alt="Map" >
+    </td>
+    <td><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/BPal.png" alt="Map" ></td>
+  </tr>
 
-#### Tileset Color Palette Boss
-
-![LevelB](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Tilesets/BPal.png)
+</table>
 
 ## Visual Heriarchy
 
@@ -210,29 +228,6 @@ The camera will be positioned isometrically and it will be fixed in every room.
 </tbody>
 </table>
 
-### Photoshop
-
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/Photoshop.jpg" alt="PHOTOSHOP" width="100" height="100">
-
-*Photoshop*
-
-### Clip Studio Paint
-
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/ClipStudio.jpg" alt="PAINT" width="100" height="100">
-
-*Clip studio paint*
-
-### Tiled
-
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/Tiled.png" alt="TILED" width="100" height="100">
-
-*Tiled*
-
-### Aseprite
-
-<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/Aseprite.jpg" alt="Aseprite" width="100" height="100">
-
-*Aseprite*
 
 ## File Format
 Every final image for the videogame should be exported as a png with a transparent background.
