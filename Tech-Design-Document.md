@@ -35,10 +35,16 @@
 ## Technical risks
 
 ## Code style guidelines
+In order to have an organized and homogeneous code we will follow these guidelines when we are coding our game.
 
 ### Naming
 * All the code must be in English.
 * Defines must be in uppercase: `#define GRAVITY 9.81f`.
+* Function names will be compound and as most self-explanatory and short as possible. They will start in lowercase and the first letter of each word will be a capital letter:
+
+        moveThePositionOfThePlayer()         <-- Bad function name
+        updatePlayerPosition()               <-- Good function name
+
 * The name of an enum and the elements inside it must be in uppercase. Besides, each element of the enum must go in a different line:
 
         enum DIRECTIONS {
@@ -60,7 +66,7 @@
 
 ### Loops
 * We will not use `do-while` loops.
-* If we are using implementing a typical `for` that uses numbers, the iterator variable will be called i. If there are nested loops they will be called j and k:
+* If we are using implementing a typical `for` that uses numbers, the iterator variable will be called `i`. If there are nested loops they will be called `j` and `k`:
 
         for(int i = 0; i < MAX_1; ++i){
             for(int j = 0; j < MAX_2; ++j){
@@ -99,7 +105,7 @@
 ### Classes & structs
 
 ### XML files
-* Booleans must be either `true` or `false` instead of using 1 and 0.
+* Booleans must be either `true` or `false` instead of using `1` and `0`.
 * Animations will follow this hierarchy:
 
         <idle loop="true" speed="15.0f">
@@ -156,7 +162,7 @@ The platforms for which the game will be delivered will be the computers of the 
 | Platform hardware |  Requirements  |
 |-------------------|:--------------:|
 | CPU |  Intel Core i7-3770QM @ 3.40GHz  |
-| GPU |    |
+| GPU |  NVIDIA Quadro 600  |
 | RAM |  8192MB  |
 | Free disk space |  200MB  |
 | Peripherals | Mouse, keyboard & headphones/speakers |
