@@ -41,6 +41,8 @@ The player will have to do different strategies for every character he chooses, 
 - **Replayability:** even when the main plot is over, you can go back to the lower levels to complete quests and find hidden objects. Replaying the game will allow the player to upgrade the character beyond its' possibilities. 
 # Game flow
 ## Dungeon exploration
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Merveille.png" height="200" />
+
 Every time a new dungeon floor is entered, the player appears in the floor starting room. From that room there will be some bridges that connect to other islands. Each island will contain different enemies, items and secrets. Once the island is clear, new bridges will spawn to take the player to another island. The player can choose between finding the right path to the boss room or exploring everything. Once the boss room is found, the next game step starts.
 ## Boss fight
 The boss fight takes place in the boss room of the level. Before entering the room, a chest will spawn with a reward for completing the dungeon part of the level. Then, the boss will spawn and attack the player with different attack patterns. Once the boss is defeated, the player will regenerate to full health and a portal to the overworld will appear.
