@@ -324,6 +324,98 @@ This Seller will be located in the shop and will sell the player items to upgrad
 
 ## Enemies
 ### Common enemies
+#### Slime
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Slime.jpg"  width="30"/></td>
+<th>Damage</th>
+<th>Resistance</th>
+<th>HP</th>
+<th>Speed</th>
+<th>Sight</th>
+<th>Range</th>
+</tr>
+<tr>
+<td align="center">200</td>
+<td align="center">50</td>
+<td align="center">100</td>
+<td align="center">200</td>
+<td align="center">200</td>
+<td align="center">200</td>
+</tr>
+</tbody>
+</table>
+
+#### Skeleton
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Skeleton.jpg"  width="30"/></td>
+<th>Damage</th>
+<th>Resistance</th>
+<th>HP</th>
+<th>Speed</th>
+<th>Sight</th>
+<th>Range</th>
+</tr>
+<tr>
+<td align="center">200</td>
+<td align="center">50</td>
+<td align="center">100</td>
+<td align="center">200</td>
+<td align="center">200</td>
+<td align="center">200</td>
+</tr>
+</tbody>
+</table>
+
+#### Tonberry
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Tonberry.jpg"  width="30"/></td>
+<th>Damage</th>
+<th>Resistance</th>
+<th>HP</th>
+<th>Speed</th>
+<th>Sight</th>
+<th>Range</th>
+</tr>
+<tr>
+<td align="center">200</td>
+<td align="center">50</td>
+<td align="center">100</td>
+<td align="center">200</td>
+<td align="center">200</td>
+<td align="center">200</td>
+</tr>
+</tbody>
+</table>
+
+#### Werewolf
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Werewolf.jpg" width="30" /></td>
+<th>Damage</th>
+<th>Resistance</th>
+<th>HP</th>
+<th>Speed</th>
+<th>Sight</th>
+<th>Range</th>
+</tr>
+<tr>
+<td align="center">200</td>
+<td align="center">50</td>
+<td align="center">100</td>
+<td align="center">200</td>
+<td align="center">200</td>
+<td align="center">200</td>
+</tr>
+</tbody>
+</table>
+
 ### Bosses
 ## Items
 ## Balancing the game
