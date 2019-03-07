@@ -162,28 +162,33 @@ In order to have an organized and homogeneous code, we will follow these guideli
 ## Version list
 
         Version v0.1                           Version v0.2 
+        ------------                           ------------
         Level 1 scenery                        Black Mage 
         Camera movement                        Dragoon Knight
         Collision system                       2 Enemies      
 
         Version v0.3                           Version v0.4 
+        ------------                           ------------
         HUD                                    Minimap
-        Enemy drops                        Level 1 Boss
-        Judge                              Main menu
+        Enemy drops                            Level 1 Boss
+        Judge                                  Main menu
   
-        Version v0.5                       Version v0.6 
-        Level 2 scenery                    Level 2 Boss
-        Tank                               Level 3 scenery
-        Rogue                              Rest of the enemies
+        Version v0.5                           Version v0.6 
+        ------------                           ------------
+        Level 2 scenery                        Level 2 Boss
+        Tank                                   Level 3 scenery
+        Rogue                                  Rest of the enemies
 
-        Version v0.7                       Version v0.8 
-        Level 3 Boss                       Final Boss
-        Level 4 scenery                    Shop
+        Version v0.7                           Version v0.8 
+        ------------                           ------------
+        Level 3 Boss                           Final Boss
+        Level 4 scenery                        Shop
         Overworld (inter-level stage)
 
-        Version v0.9                       Version v1.0
-        Animated logo                      Game polishing
-                                           Bug fixing
+        Version v0.9                           Version v1.0
+        ------------                           ------------
+        Animated logo                          Game polishing
+                                               Bug fixing
 
 ## Build delivery method
 To deliver the builds we will use [AppVeyor](https://www.appveyor.com/). AppVeyor is an application which drafts a new release every time a member of the time makes a commit. Linking this app with the Development branch we are going to have a new release every time a feature is implemented.
