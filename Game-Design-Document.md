@@ -41,13 +41,43 @@ The player will have to do different strategies for every character he chooses, 
 - **Replayability:** even when the main plot is over, you can go back to the lower levels to complete quests and find hidden objects. Replaying the game will allow the player to upgrade the character beyond its' possibilities. 
 # Game flow
 ## Dungeon exploration
-<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Merveille.png" height="200" />
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Merveille.png" width="1000" /></td>
+  <td>
+    Every time a new dungeon floor is entered, the player appears in the floor starting room. From that room there will be some bridges that connect to other islands. Each island will contain different enemies, items and secrets. Once the island is clear, new bridges will spawn to take the player to another island. The player can choose between finding the right path to the boss room or exploring everything. Once the boss room is found, the next game step starts.
+  </td>
+</tr>
+</tbody>
+</table>
 
-Every time a new dungeon floor is entered, the player appears in the floor starting room. From that room there will be some bridges that connect to other islands. Each island will contain different enemies, items and secrets. Once the island is clear, new bridges will spawn to take the player to another island. The player can choose between finding the right path to the boss room or exploring everything. Once the boss room is found, the next game step starts.
 ## Boss fight
-The boss fight takes place in the boss room of the level. Before entering the room, a chest will spawn with a reward for completing the dungeon part of the level. Then, the boss will spawn and attack the player with different attack patterns. Once the boss is defeated, the player will regenerate to full health and a portal to the overworld will appear.
+
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/boss.jpg" width="760" /></td>
+  <td>
+   The boss fight takes place in the boss room of the level. Before entering the room, a chest will spawn with a reward for completing the dungeon part of the level. Then, the boss will spawn and attack the player with different attack patterns. Once the boss is defeated, the player will regenerate to full health and a portal to the overworld will appear.
+  </td>
+</tr>
+</tbody>
+</table>
+
 ## Outside the dungeon 
-Entering the portal at the boss fight will take the character to the general map, where the shop can be entered. Inside it, the player have the possibility of buying and selling items to upgrade itself. When the main story is over, this map will be used to select the dungeon floor that will be entered. Here will also appear the old man that gives you quests.
+
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/map.jpg" width="780" /></td>
+  <td>
+    Entering the portal at the boss fight will take the character to the general map, where the shop can be entered. Inside it, the player have the possibility of buying and selling items to upgrade itself. When the main story is over, this map will be used to select the dungeon floor that will be entered. Here will also appear the old man that gives you quests.
+  </td>
+</tr>
+</tbody>
+</table>
+
 # Gameplay
 ## Objectives
 The game main objective is to deliver the Royal Mamausa to the king of the Angelica, the Heavens' capital, to release the skies from the terrible curse that devastates it. To do so, you will have to carry it from the gates of heaven to the top and hand it over to the king. 
