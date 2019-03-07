@@ -63,10 +63,23 @@ Exploration is a main core of this game so it has to be really well designed to 
 # Elements and features
 ## Characters
 ### Playable characters
+#### asd
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
 ### NPCs
+
 ## Enemies
+
 ### Common enemies
+
 ### Bosses
+
 ## Items
 ## Balancing the game
 # Map
