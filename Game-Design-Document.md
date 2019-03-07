@@ -308,7 +308,7 @@ In addition, at the end of every level, there is a boss fight. Bosses have speci
 
 ### NPCs
 #### Judge
-![](https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Judge.png)
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Judge.png" height="30" />
 
 This Royal Knight will be the judge who will establish the rules before each battle that the player will face.
 
@@ -318,7 +318,7 @@ This Royal Knight will be the judge who will establish the rules before each bat
 This Old man will appear to the player and give him the main mission of returning the Royal Mamausa Jewel to the top of Angelica Reign.
 
 #### Seller
-![](https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Judge.png)
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Judge.png" height="30" />
 
 This Seller will be located in the shop and will sell the player items to upgrade his equipment, abilities and stats.
 
