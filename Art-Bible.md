@@ -180,6 +180,36 @@ The camera will be positioned isometrically and it will be fixed in every room.
 # Art Technology
 ## Art Tools
 
+
+<table>
+<tbody>
+<tr>
+<td>
+<h3>Photoshop</h3>
+</td>
+<td>
+<h3>Clip Studio Paint</h3>
+</td>
+<td>
+<h3>Tiled</h3>
+</td>
+<td>
+<h3>Aseprite</h3>
+</td>
+</tr>
+  <tr>
+<td>
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/raw/master/Images/Art%20Bible/Other/Photoshop.jpg" alt="" height="150" /></td>
+<td>
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/raw/master/Images/Art%20Bible/Other/ClipStudio.jpg" alt="" height="150" /></td>
+<td>
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/raw/master/Images/Art%20Bible/Other/Tiled.png" alt="" height="150" /></td>
+<td>
+<img src="https://github.com/GoldenRhinoStudio/CursedHeaven/raw/master/Images/Art%20Bible/Other/Aseprite.jpg" alt="" height="150" /></td>
+</tr>
+</tbody>
+</table>
+
 ### Photoshop
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Other/Photoshop.jpg" alt="PHOTOSHOP" width="100" height="100">
