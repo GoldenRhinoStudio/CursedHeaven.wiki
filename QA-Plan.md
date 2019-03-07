@@ -1,11 +1,20 @@
 In this section of Quality Assurance Plan, are explained the milestones QA protocols, the tools that will be used, the process to report correctly a bug and the workflow that will be used.
 
 # Content of the section
+* [Tools Used](#tools-used)
+* [Bug Report Process](#bug-report-process)
+* [Bug Report Parameters](#bug-report-parameters)
+    * [Template](#template)
+    * [Label Parameters](#label-parameters)
+* [Workflow Used](#workflow-used)
+* [Milestones](#milestones)
+    * [Internal Milestones](#internal-milestones)
+    * [Extrenal Milestones](#external-milestones)
 
 # Tools Used
 We will be working with **GitHub issues** in order to report the bugs. 
 
-## Bug Report Process
+# Bug Report Process
 Once found a new bug, the steps to follow are:
 
 * Go to the Issues section.
@@ -17,9 +26,9 @@ Once found a new bug, the steps to follow are:
 * Fill the provided template and add the corresponding label to the issue.
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/QA%20Plan/qa_step3.JPG" width = "700" align = "middle"/>
 
-## Bug Report Parameters
+# Bug Report Parameters
 
-### Template 
+## Template 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/QA%20Plan/issue_template.JPG" width = "600" align = "middle"/>
 
 * **Title:** few words to identify the bug.
@@ -39,14 +48,11 @@ Once found a new bug, the steps to follow are:
 * **Actual behavior:** brief description about what happened.
 * **Steps to follow:** necessary steps to reproduce the bug.
 
-### Label Parameters
+## Label Parameters
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/QA%20Plan/labels.JPG" align = "middle"/>
 
-### Workflow Used
-
-
+# Workflow Used
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/QA%20Plan/bug_workflow.jpg" align = "middle"/>
-
 
 # Milestones
 
