@@ -141,6 +141,8 @@ In order to have an organized and homogeneous code, we will follow these guideli
         (y >= 0 && y <= MAX_Y))
 
 ### Classes & structs
+* If it is going to contain a few variables and just a couple of functions we will make a `struct`. In any other case, it will be a `class`.
+* Data in classes will follow this order: a `public` section will contain the public functions of the class, then a `private` one will contain the private functions of the class, then another `public` section again will contain the public variables and to end another `private` one will contain the private variables.
 
 ### XML files
 * Booleans must be either `true` or `false` instead of using `1` and `0`.
@@ -183,12 +185,13 @@ In order to have an organized and homogeneous code, we will follow these guideli
         ------------                           ------------
         Level 3 Boss                           Final Boss
         Level 4 scenery                        Shop
-        Overworld (inter-level stage)
+        Overworld (inter-level stage)          In-game menu
 
         Version v0.9                           Version v1.0
         ------------                           ------------
-        Animated logo                          Game polishing
-                                               Bug fixing
+        Animated logo                          Final game polishing
+        Polish the UI                          Bug fixing
+        Polish the overworld and the shop
 
 ## Build delivery method
 To deliver the builds we will use [AppVeyor](https://www.appveyor.com/). AppVeyor is an application which drafts a new release every time a member of the time makes a commit. Linking this app with the Development branch we are going to have a new release every time a feature is implemented.
