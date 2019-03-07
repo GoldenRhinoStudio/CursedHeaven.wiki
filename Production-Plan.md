@@ -20,7 +20,7 @@ You can also see our calendar clicking [here](https://calendar.google.com/calend
 
 
 
-I have created a document of the non-available hours of the team. This schedule shows the free time of all the members during the week, so it will help me to assign the tasks and the deadlines taking into account their disponibility.
+I have created a document of the non-available hours of the team. This schedule shows the free time of all the members during the week, so it will help me to assign the tasks and the deadlines taking into account their availability.
 
 You can see the schedule clicking [here](https://drive.google.com/open?id=1w-qSl9tkimW7y411hh2QvfrtK26T4MoH).
 
@@ -68,12 +68,12 @@ Starting a project of this magnitude with a team who haven't worked together bef
 
 * 
 # Record of meetings and log of hours
-In order to track all the information about the weekly meeting
+It's important to evaluate each weekly sprint and identify the postmortems to see the development of our project. So, in order to track all the information about the weekly meetings, a sheet has been created to store the problems, opinions, evaluations of weekly sprints and their postmortems.
 
 You can see the full document clicking [here](https://docs.google.com/spreadsheets/d/1QPwQQdLMp2np4aBnv_xdDIKyT-ymRTDLJKuphTYTkgA/edit?usp=sharing).
 
 
-In order to calculate the deviation of time of the tasks done by each of our members
+In the future, be efficient will be an essential characteristic required to work in this industry. That's why we estimate the hours we think will take us to do a task and then log the real hours taken. This is a method that, at the end of the project, will show the efficiency of every member of the group by calculing the deviation of hours estimated and hours worked.
 
 You can see the full document clicking [here](https://docs.google.com/spreadsheets/d/17BQh-mORJVjEHHqzh4RKByNQ1_P1ZbTkqzVig0Kp-SI/edit?usp=sharing).
 
