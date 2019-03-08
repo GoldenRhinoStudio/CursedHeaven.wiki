@@ -1,3 +1,5 @@
+This document is the main guide to the art that we plan to use while making the game. This document may be subject to changes in the production of the game.
+
 # Art Bible Index
 * [References](#References)
 * [Game Style Concept](#Game-Style-Concept)
@@ -14,7 +16,7 @@
         * [Level 3](#level-3)
         * [Level Boss](#Boss-level)
     * [Camera](#Camera)
-* [Visual Heriarchy](#Visual-Heriarchy)
+* [Visual Hierarchy](#Visual-Heriarchy)
 * [Level of detail](#Level-of-detail)
     * [Character detail](#Character-detail)
     * [Map detail](#Map-detail)
@@ -23,16 +25,18 @@
     * [Art tools](#Art-tools)
 
 # References
+Our main references to the art of the game will be Final Fantasy Tactics, Transistor and the Binding of Isaac. This games represent what we want to achieve visually with our game, in this mood board we show the main ideas.
 ![Mood Board](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/MoodBoard.png)
-
+*Mood Board*
 # Game Style Concept
+Our characters and maps are those of the Final Fantasy series.
 ## Characters & Color Palettes
 ### Black Mage
 
 <table>
   <tr >
   <td colspan="2">
-The Black Mages are a wizard typing surrounded by shadow, they wear robes consisting of blue coat and pointy hats, usually yellow. Their faces are usually not visible and their faces are dark except for their bright yellow eyes. A Black Mage's primary ability is to cast Black Magic, which usually consists of attack spells, but also contains some effect spells.</strong>
+The Black Mages are a wizard typing surrounded by shadow, they wear robes consisting of a blue coat and pointy hats, usually yellow. Their faces are usually not visible and their faces are dark except for their bright yellow eyes. A Black Mage's primary ability is to cast Black Magic, which usually consists of attack spells, but also contains some effect spells.</strong>
 </td>
   </tr>
   <tr >
@@ -50,9 +54,9 @@ The Black Mages are a wizard typing surrounded by shadow, they wear robes consis
 <table>
   <tr >
   <td colspan="2">
-An agile warrior with powerfull skills with knives, daggers and fast dark magic to make quick work of enemies.
+An agile warrior with powerful skills with knives, daggers and fast dark magic to make quick work of enemies.
 
-Lurking in the shadows, adhering to no laws but his own, he punish the wicked, proudly living with the wealth he steals. Thought by many to be mere common criminals, some would say they play an unseen hand in society.</strong>
+Lurking in the shadows, adhering to no laws but his own, he punishes the wicked, proudly living with the wealth he steals. Thought by many to be mere common criminals, some would say they play an unseen hand in society.</strong>
 </td>
   </tr>
   <tr >
@@ -122,7 +126,7 @@ A misterious old man that follows you on your quest misteriously</strong>
 
 ## Scenarios
 ### Scale
-Character in a 4x4 grid of tiles for size comparison
+A character in a 4x4 grid of tiles for size comparison
 
 ![Size](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/Size.png)
 
@@ -183,13 +187,14 @@ Character in a 4x4 grid of tiles for size comparison
 </table>
 
 ## Camera
-The camera will be positioned isometrically and it will be fixed in every room.
+The camera will be positioned isometrically and it will be fixed in every room. When you change of room the camera will play a little camera animation.
+The shadows drawn of objects and character will be neutral like those of a cloudy day or noon.
 [Put an empty isometric map]
 
-## Visual Heriarchy
+## Visual Hierarchy
 We will use mostly saturated colors for the characters and less saturated ones for the scenarios as seen in the previous color palettes.
 
-![Heriarchy](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/Heri.jpg)
+![Hierarchy](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/Heri.jpg)
 
 *Color square of darkness and saturation*
 
