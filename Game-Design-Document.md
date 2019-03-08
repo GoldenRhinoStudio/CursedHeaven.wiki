@@ -100,7 +100,23 @@ Exploration is the main core of this game so it has to be really well designed t
 **Combat**
 
 Combat is the other main core of the game and is really attached to exploration. Almost every room, there will be a certain amount of enemies you will have to defeat using your normal attack and character abilities. If you get hit by an enemy attack or you touch it, the character will lose some HP (health points). If your HP reaches 0, you die and have to restart the level you were playing. If you hit an enemy with a basic attack, you inflict him some damage and also knockback him a little. Character abilities are helpful in different ways to beat combats easily.
-In addition, at the end of every level, there is a boss fight. Bosses have specific attack patterns and huge amounts of life, damage and resistance. If you defeat them, you will be fully healed and rewarded with a large sum of gold coins
+In addition, at the end of every level, there is a boss fight. Bosses have specific attack patterns and huge amounts of life, damage and resistance. If you defeat them, you will be fully healed and rewarded with a large sum of gold coins.
+
+**Law system**
+
+At de beginning of every level, the Law Master will appear and tell you a law to follow for that floor. If you break it, you will die, restarting the level. The law will be randomly choosen.In the tutorial floor, the law will be introduced in a more advanced stage of the level. The possible laws are:
+<table>
+<tbody>
+<tr>
+<th>Law 1</th>
+<th>You can't use the Q ability</th>
+</tr>
+<tr>
+<th>Law 2</th>
+<th>You can't use your E ability</th>
+</tr>
+</tbody>
+</table>
 
 # Elements and features
 ## Characters
@@ -455,6 +471,27 @@ This Seller will be located in the shop and will sell the player items to upgrad
 <td align="center">1750</td>
 <td align="center">50</td>
 <td align="center">100</td>
+</tr>
+</tbody>
+</table>
+
+#### **INSERT BOSS NAME HERE**
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" width="40" /></td>
+<th>Damage</th>
+<th>Resistance</th>
+<th>HP</th>
+<th>Speed</th>
+<th>Range</th>
+</tr>
+<tr>
+<td align="center">15</td>
+<td align="center">150</td>
+<td align="center">2000</td>
+<td align="center">25</td>
+<td align="center">200</td>
 </tr>
 </tbody>
 </table>
