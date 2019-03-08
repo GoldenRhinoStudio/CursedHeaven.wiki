@@ -102,7 +102,7 @@ In order to have an organized and homogeneous code, we will follow these guideli
         LEFT 
         };
 
-* Every tame an enum variable is created it must be called as the enum itself (with slight variations if there are more than one): `DIRECTIONS directions`.
+* Every time an enum variable is created it must be called as the enum itself (with slight variations if there are more than one): `DIRECTIONS directions`.
 * There will be used whitespaces between operators, outside parentheses and brackets and between names, signs, and initialization of variables: `return (a + b) * c` is a lot better than `return(a+b)*c`.
 * The star (`*`) of the pointers must be near the variable type instead of near the name: `float* var` rather than `float *var`.
 * Every time a class or a struct is created their name must start with capital letter: `class Enemy`. 
