@@ -573,7 +573,7 @@ There will be 7 different items to buy and collect that upgrade the character st
 </tbody>
 </table>
 
-#### Utility boots
+#### Healing potion
 <table>
 <tbody>
 <tr>
