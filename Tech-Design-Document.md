@@ -213,7 +213,7 @@ The following list is what we have planned to have for each game release. It wil
 ## Build delivery method
 To deliver the builds we will use [AppVeyor](https://www.appveyor.com/). AppVeyor is an application which drafts a new release every time a member of the time makes a commit. Linking this app with the Development branch we are going to have a new release every time a feature is implemented.
 
-As it is specified in the Production Plan document, we are going to make a release each week on Sundays. This release will be delivered by our member in charge of the QA, Òscar Faura. 
+As it is specified in the Production Plan document, we are going to make a release each week on Saturdays. This release will be delivered by our member in charge of the QA, Òscar Faura. 
 
 ## External libraries
 To develop our project we will use the SDL and STL libraries.
