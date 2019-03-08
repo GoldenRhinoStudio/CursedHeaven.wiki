@@ -14,9 +14,10 @@
         * [Level 3](#level-3)
         * [Level Boss](#Boss-level)
     * [Camera](#Camera)
-    * [Level of detail](#Level-of-detail)
-        * [Character detail](#Character-detail)
-        * [Map detail](#Map-detail)
+* [Visual Heriarchy](#Visual-Heriarchy)
+* [Level of detail](#Level-of-detail)
+    * [Character detail](#Character-detail)
+    * [Map detail](#Map-detail)
 * [UI Graphics](#UI-Graphics)
 * [Art Technology](#Art-Technology)
     * [Art tools](#Art-tools)
@@ -181,14 +182,16 @@ Character in a 4x4 grid of tiles for size comparison
 
 </table>
 
-## Visual Heriarchy
-We will use mostly saturated colors for the characters and less saturated ones for the scenarios as seen in the previous color palettes.
-![Heriarchy](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/Heri.jpg)
-*Color square of darkness and saturation*
-
 ## Camera
 The camera will be positioned isometrically and it will be fixed in every room.
 [Put an empty isometric map]
+
+## Visual Heriarchy
+We will use mostly saturated colors for the characters and less saturated ones for the scenarios as seen in the previous color palettes.
+
+![Heriarchy](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/Heri.jpg)
+
+*Color square of darkness and saturation*
 
 ## Level of detail
 ### Character detail
