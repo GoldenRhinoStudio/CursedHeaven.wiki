@@ -2,7 +2,6 @@ The Technical Design Document is a scheme for all the technical aspects of the f
 
 # Content of the section
 * [Working guidelines](#working-guidelines)
-    * [List of the GDD features](#list-of-the-GDD-features)
     * [Performance budgets](#performance-budgets)
     * [Technical goals](#technical-goals) 
     * [Technical risks](#technical-risks)
@@ -13,33 +12,37 @@ The Technical Design Document is a scheme for all the technical aspects of the f
         * [Conditionals](#conditionals)
         * [Classes and structs](#classes-and-structs)
         * [XML files](#XML-files)
-    * [UML](#uml)
+    * [Code organization overview](#uml)
     * [Branching policy](#branching-policy)
+    * [Game logic & AI](#game-logic-and-artificial-intelligence)
+* [Builds and files](#builds)
     * [Version list](#version-list)
     * [Build delivery method](#build-delivery-method)
-    * [Game logic & AI](#game-logic-and-artificial-intelligence)
-* [Tool usage](#tool-usage)
     * [External libraries](#external-libraries)
+    * [Data layout](#data-layout)
 * [Delivery platform](#delivery-platform)
     * [Target hardware](#target-hardware)
     * [Target software](#target-software)
 
 # Working guidelines
+We will use Visual Studio Community 2017 `v15.9.7` to develop our game and Tiled to create all the maps of the levels. Besides, we will use Brofiler to check the performance of each code section of our game.
 
-## List of the GDD features
+## Performance Budgets
+Our game will run at 60 frames per second.
 
 ## Technical goals
 * Dungeon exploration.
 * Movement in eight directions.
 * Possibility to choose between four totally different characters.
 * Four unique boss combats.
-
-## Performance Budgets
-Our game will run at 60 frames per second.
+* Fast and fluid combat.
 
 ## Technical risks
 Since the game we are aiming to make does not use a lot of heavy features we do not expect a lot of technical risks to appear. Nevertheless, there are a few of them we must take into account:
 * The game may not be able to run at 60 frames per second.
+* The combat may be slow, and as a consequence, boring.
+
+In order to avoid those risks, we will try to optimize the code the best we can.
 
 ## Code style guidelines
 In order to have an organized and homogeneous code, we will follow these guidelines when we are coding our game.
@@ -161,6 +164,10 @@ In order to have an organized and homogeneous code, we will follow these guideli
 
 ## Branching policy
 
+## Game logic and artificial intelligence
+
+# Builds and files
+
 ## Version list
 The following list is what we have planned to have for each game release. It will serve us as a guideline to follow and to keep us on track in which phase of the development are we.
 
@@ -199,13 +206,10 @@ To deliver the builds we will use [AppVeyor](https://www.appveyor.com/). AppVeyo
 
 As it is specified in the Production Plan document, we are going to make a release each week on Sundays. This release will be delivered by our member in charge of the QA, Òscar Faura. 
 
-# Tool usage
-We will use Visual Studio Community 2017 `v15.9.7` to develop our game and Tiled to create all the maps of the levels. Besides, we will use Brofiler to check the performance of each code section of our game.
-
 ## External libraries
 To develop our project we will use the SDL and STL libraries.
 
-## Game logic and artificial intelligence
+## Data layout
 
 # Delivery platform
 The platforms for which the game will be delivered will be the computers of the UPC's CITM Campus.
