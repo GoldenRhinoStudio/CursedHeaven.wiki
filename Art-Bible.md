@@ -213,6 +213,39 @@ The tiles will have a height of 26 pixels and a width of 46 pixels average.
 *Base tile sprite with size reference*
 
 # UI graphics
+The objective of the visuals of the UI will be to make it clear and eye-catching basing ourselves in Final Fantasy Tactics.
+![Shop](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/SHOP.png)
+*UI example dialog & action menu*
+
+This will be the color palette used in the game UI, used for dialog bubbles and buttons.
+![UIPAL](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/UIPal.png)
+*Base color palette of the UI*
+## Main Menu
+
+The main menu will consist of an animated background, the game title in the center and below on the center the buttons to acces the game.
+
+
+*Main menu concept*
+
+Also the design of the character selection screen
+
+![Choose Character Initial](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/Choose%20Character.gif)
+
+*Characetr selection concept*
+
+## In game Menu
+
+This will be the layout of the ingame menus and we will use the previously said color palette
+
+![Technical sheet](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/GAME%20HUD_Pclicked.png)
+
+*Character Menu*
+
+![In-Game Menu's Display](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/IN-GAME%20MENU_img.png)
+
+*Pause menu*
+
+For more information see [UI document](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/UI-Document)
 
 # Art Technology
 All the information for the software that will be used in the project and the technical use of the files
