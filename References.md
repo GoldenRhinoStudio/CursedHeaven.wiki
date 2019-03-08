@@ -26,6 +26,10 @@ In this section we have put all the reference links to the pages we have checked
 * [Computer Games MMU's TDD](https://computergamesmmu.files.wordpress.com/2012/10/technical-design-document-final.pdf)
 * [TDD research](https://dlorenzolaguno17.github.io/TDD)
 
+### QA Plan
+* [DevCrumbs' QA Plan](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan)
+* [Quality Assurance in Game Development](https://is.muni.cz/th/tlkuv/Quality_Assurance_in_Game_Development_-_Matej_Komar)
+
 ### Production Plan
 * [Sprints](https://searchsoftwarequality.techtarget.com/definition/Scrum-sprint)
 * [Gantt Chart Information](https://www.teamgantt.com/blog/gantt-chart-example)
