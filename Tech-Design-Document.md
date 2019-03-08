@@ -63,7 +63,7 @@ In order to have an organized and homogeneous code, we will follow these guideli
 * Use the comments (`//`) as titles that explain what each function or code block does. If a function has several code lines use the comments to explain what each part of the function does:
 
         // Limit X camera position
-	if (App->render->camera.x > 0)
+	 if (App->render->camera.x > 0)
 		App->render->camera.x = 0;
 
 * If the code file is very extensive we will divide it into visible sections with uppercase big titles. In order to differentiate those from the comments titles they will be written as the following:
@@ -73,7 +73,7 @@ In order to have an organized and homogeneous code, we will follow these guideli
         // ----------------------------------------------------------------------
 
         // Limit X camera position
-	if (App->render->camera.x > 0)
+	 if (App->render->camera.x > 0)
 		App->render->camera.x = 0;
 
 * Use the comments (`/**/`) to comment a whole function. That will mean that section is not being used at the moment but that it might be in the future:
