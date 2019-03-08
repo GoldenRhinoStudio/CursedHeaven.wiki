@@ -1,7 +1,7 @@
 # Content of the section
 * [Overview](#overview)
 * [Plot](#plot)
-* [Game pilars](#game-pillars)
+* [Game pillars](#game-pillars)
 * [Game flow](#game-flow)
     * [Dungeon exploration](#target-hardware)
     * [Boss fight](#target-software)
@@ -110,7 +110,7 @@ In addition, at the end of every level, there is a boss fight. Bosses have speci
 
 **Law system**
 
-At de beginning of every level, the Law Master will appear and tell you a law to follow for that floor. If you break it, you will die, restarting the level. The law will be randomly choosen.In the tutorial floor, the law will be introduced in a more advanced stage of the level. The possible laws are:
+At de beginning of every level, the Law Master will appear and tell you a law to follow for that floor. If you break it, you will die, restarting the level. The law will be randomly choosen. In the tutorial floor, the law will be introduced in a more advanced stage of the level. The possible laws are:
 <table>
 <tbody>
 <tr>
@@ -666,7 +666,7 @@ The game tutorial will take place in the first level map, after the conversation
 # Controls
 Controls below are default, the player will have the option to reasign them the way he wants.
 
-**Keyoboard**
+**Keyboard**
 
 - **W , A , S , D** for movement
 
