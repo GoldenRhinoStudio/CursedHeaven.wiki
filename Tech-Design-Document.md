@@ -48,7 +48,7 @@ In order to have an organized and homogeneous code, we will follow these guideli
 
 ### Naming
 * All the code must be in English.
-* After a semicolon (`;`) we go to the next line.
+* After a semicolon (`;`) we will continue in the next line.
 * The list of includes must start with the ones from C/C++ libraries, then from external libraries and then from game files. There must be a blank line between each `#include`block:
 
         #include <iostream>
