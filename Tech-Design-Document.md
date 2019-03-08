@@ -113,8 +113,10 @@ In order to have an organized and homogeneous code, we will follow these guideli
 * Floats must be initialized to `0.0f`: `float speed = 0.0f`.
 * Integers must be initialized to `0`: `int = 0`.
 * Bools must be initialized to `true`or `false`: `bool isAlive = true`.
-* When we declare various variables of the same type they will be declared in the same line: `int time, damage = 20, resistance = 100`.
+* When we declare various variables of the same type they will be declared in the same line: `int time, resistance`.
 * When making operations, it is preferred to use the short version of the operation: `y += x` rather than `y = y + x`.
+* Any variable that is going to be always constant must have the keyword `const`: `const int damage`.
+* If a variable has to keep a value which is already in memory, it must be a pointer.
 
 ### Loops
 * We will not use `do-while` loops.
@@ -174,6 +176,7 @@ In order to have an organized and homogeneous code, we will follow these guideli
 ## UML
 
 ## Branching policy
+We will use the GitFlow strategy.
 
 # Builds and files
 
