@@ -35,6 +35,12 @@ Cursed Heaven is an isometric dungeon crawler game that uses the Final Fantasy a
 
 The player will have to do different strategies for every character he chooses, think new strategies every time and adapt to the environment. When the main story is over, the player will be able to replay the maps to complete secondary quests and upgrade its' character.
 # Plot
+Our hero, Uriel, story takes place in the remote kingdom of Bishopcastle. He is a subordinate of the kingdom army captain. He fought and won many battles. But one year, the blue bane appeared, a strange disease that killed almost everybody. Uriel was one of the fallen. But, luckily, Bishopcastle people don't stop existing when they die. Their energy materializes in Angelica, the Heaven Reign.
+
+When Uriel enters the lower level of Angelica, a strange old man approaches him and hands him a red stone surrounded by fire. He tells him that this stone is the heart of the Heaven reign and the fact that it's missing is causing trouble in Bishopcastle and in Angelica. The only option to save the world is to place the stone in the city king throne. The old man complains that he is to old to take care of that mission so Uriel accepts it.
+
+With that, a journey to the capital city of Angelica begins. The dead hero has to face numberless monsters and demons while he ascends but finally he gets to his goal. When he enters the throne room, he sees a familiar silhouette, the old man who entrusted him the mission of saving the world. When he removes his hood and reveals his face, Uriel realizes who that man is. He is Exodus, the demon king, who for centuries has been trying to conquer Heaven. To do so, he needed to destroy the Heart of the Realm that his minions had stolen for him in the throne room. But he couldn't get it there himself so he tricked Uriel to do so. When the hero finds out, a fierce combat starts and Uriel is victorious, saving the destiny of the world. But there still are some monsters around Heaven so he is sent by the King to kill them all.
+
 # Game pillars
 - **Dungeon exploration:** the main pillar of the game is dungeon exploration, finding items, defeating enemies, completing quests...
 - **Real-time combat:** in this game, we have a fast, frenetic combat. It is really important to dodge projectiles, move around enemies, using abilities, managing your mana resources...
