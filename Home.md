@@ -1,3 +1,7 @@
+Welcome to our wiki!
+
+Here you will find all the information related to Cursed Heaven.
+
 # Content of the section
 * [The Game](#cursed-heaven)
 * [The Team](#golden-rhino-studios)
