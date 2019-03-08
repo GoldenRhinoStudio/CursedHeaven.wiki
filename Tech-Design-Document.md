@@ -14,7 +14,6 @@ The Technical Design Document is a scheme for all the technical aspects of the f
         * [XML files](#XML-files)
     * [Code organization overview](#uml)
     * [Branching policy](#branching-policy)
-    * [Game logic & AI](#game-logic-and-artificial-intelligence)
 * [Builds and files](#builds)
     * [Version list](#version-list)
     * [Build delivery method](#build-delivery-method)
@@ -82,13 +81,13 @@ In order to have an organized and homogeneous code, we will follow these guideli
         /*if (App->render->camera.x > 0)
 		App->render->camera.x = 0;*/
 
-* Function names will be compound and as most self-explanatory and short as possible. The first letter of each word will be a capital letter:
+* Function names will be compound and as most self explanatory and short as possible. The first letter of each word will be a capital letter:
 
         moveThePositionOfThePlayer()       <-- Bad function name
         UpdatePlayerPosition()             <-- Good function name
 
 * Temporary variables must have very short names: `int temp`.
-* The other variables must be self-explanatory. In the case they have compound names they will follow the same uppercase and lowercase rule as the functions: `float playerSpeed`.
+* The other variables must be self explanatory. In the case they have compound names they will follow the same uppercase and lowercase rule as the functions: `float playerSpeed`.
 * In the case there are two variables with almost the same name it will be used underscore `_` to highlight the difference between them: 
 
         int playerPosition_Y
@@ -114,6 +113,7 @@ In order to have an organized and homogeneous code, we will follow these guideli
 * Floats must be initialized to `0.0f`: `float speed = 0.0f`.
 * Integers must be initialized to `0`: `int = 0`.
 * Bools must be initialized to `true`or `false`: `bool isAlive = true`.
+* When we declare various variables of the same type they will be declared in the same line: `int time, damage = 20, resistance = 100`.
 * When making operations, it is preferred to use the short version of the operation: `y += x` rather than `y = y + x`.
 
 ### Loops
@@ -175,8 +175,6 @@ In order to have an organized and homogeneous code, we will follow these guideli
 
 ## Branching policy
 
-## Game logic and artificial intelligence
-
 # Builds and files
 
 ## Version list
@@ -222,6 +220,8 @@ To develop our project we will use the SDL and STL libraries.
 
 ## Data layout
 We will have all the files inside the game repository. In it, we will have the Visual Studio solution and two files. One of them will be the Game folder. It will contain the `.dll` of the libraries, the XML files and all the assets for our game: fonts, GUI, maps, textures, and audio, with music and audio Fx. The other folder inside de repository will be the Motor 2D file, that will contain all the libraries of our game and the `.cpp` and `.h` files.
+
+All textures will be `.png`, the audio Fx will be `.wav`, music `.ogg`, maps `.tmx` and the fonts `.tff`. The names will be of two words -separated by an underscore- at maximum and the most self-explanatory as possible: `player_jump.wav`.
 
 # Delivery platform
 The platforms for which the game will be delivered will be the computers of the UPC's CITM Campus.
