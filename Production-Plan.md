@@ -30,6 +30,11 @@ You can see the schedule clicking [here](https://drive.google.com/open?id=1w-qSl
 ## Sprints
 
 ## Milestones
+
+Milestones are a way to know how a project is advancing symbolizing an achievement or a point of time. They represent a clear sequence of events that incrementally build up until your project is complete.
+
+Milestones are thoroughly thought in order to be as more balanced as posible. However, if the weekly sprints are completed as are planned, the milestones will be achieved without any problem.
+
 ### Concept Discovery
 
 * Welcome Page
