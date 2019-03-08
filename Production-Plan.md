@@ -2,6 +2,7 @@ The production planning is the process that takes place within a business and wh
 
 # Content of the section
 * [General Team Calendar](#general-team-calendar)
+* [Gantt Chart](#gantt-chart)
 * [Risk and Contingency List](#risk-and-contingency-list)
 * [Record of meetings and log of hours](#record-of-meetings-and-log-of-hours)
 
@@ -105,6 +106,10 @@ _Delivery date: 19th May_
 |      v0.9, v1.0       |
 
 _Delivery date: 2nd June_
+
+
+# Gantt Chart
+
 
 
 # Risk and Contingency List
