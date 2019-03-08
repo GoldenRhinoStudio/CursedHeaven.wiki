@@ -44,7 +44,7 @@ During the week every member of the team will have tasks assigned that will be p
 
 Milestones are a way to know how a project is advancing symbolizing an achievement or a point of time. They represent a clear sequence of events that incrementally build up until your project is complete.
 
-Our 4 milestones are thoroughly thought in order to be as more balanced as posible. However, if the weekly sprints are completed as are planned, the milestones will be achieved without any problem.
+Our 4 milestones are thoroughly thought in order to be as more balanced as possible. However, if the weekly sprints are completed as are planned, the milestones will be achieved without any problem.
 
 ### Concept Discovery
 
@@ -114,7 +114,14 @@ Starting a project of this magnitude with a team who haven't worked together bef
 
 * **If a member of the group doesn't do his tasks:** The leader will ask him what's happening, then his tasks will be distributed to every member of the group to be completed. If that person continues the same way, the leader will speak with the teacher.
 
-* 
+* **If some feature is harder than expected and it takes a lot of time:** We will discuss the issue with the team and get a solution quickly to keep on working on the game.
+
+* **While testing the game we realize that it's not as fun as we thought:** We will evaluate why isn't funny and try to change some mechanic to solve the problem.
+
+* **If there's an error in a commit or an unwanted merge:** The code before the error will be downloaded and pushed again. To avoid these kind of problem we will use our platforms of communication (_HacknPlan_, _Discord channel_) to know what is exactly doing each member.
+
+* **If in a milestone is not achieved what is expected:** Some days before the delivery we will realize that we are late, so will have to strive as much as possible to have the work planned finished and deliver it complete.
+
 # Record of meetings and log of hours
 It's important to evaluate each weekly sprint and identify the postmortems to see the development of our project. So, in order to track all the information about the weekly meetings, a sheet has been created to store the problems, opinions, evaluations of weekly sprints and their postmortems.
 
