@@ -1,7 +1,7 @@
 In this section we have put all the reference links to the pages we have checked for information or used as a guideline during the development of our Concept Discovery:
 * [DevCrumbs' Concept Discovery](https://github.com/DevCrumbs/Warcraft-II/wiki)
 * [Computer Games MMU's TDD](https://computergamesmmu.files.wordpress.com/2012/10/technical-design-document-final.pdf)
-* [Gantt Chart Information](https://www.teamgantt.com/blog/gantt-chart-example)
+
 
 ### General Analysis
 * [Tactical RPG](https://en.wikipedia.org/wiki/Tactical_role-playing_game)
@@ -19,5 +19,9 @@ In this section we have put all the reference links to the pages we have checked
 * [Final Fantasy hacktics sprites](http://ffhacktics.com/)
 * [Final Fantasy wiki](https://finalfantasy.fandom.com/wiki/Final_Fantasy_Wiki)
 
+### Production Plan
+* [Sprints](https://searchsoftwarequality.techtarget.com/definition/Scrum-sprint)
+* [Gantt Chart Information](https://www.teamgantt.com/blog/gantt-chart-example)
+* [Milestone](https://www.clarizen.com/what-are-project-milestones/)
 
 <div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Production-Plan" alt="< Previous")> < Previous</a> | <a href="#content-of-the-section" alt="Top")> Top</a> 
