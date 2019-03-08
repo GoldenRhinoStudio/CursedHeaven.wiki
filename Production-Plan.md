@@ -39,6 +39,7 @@ Communication is very important to know how is going on the sprint and if someon
 
 During the week every member of the team will have tasks assigned that will be posted on our HacknPlan board, the tasks will have its deadline and the importance of it. We will also try to program while we talk via Discord or Slack in order to not have error on commits and to solve doubts if someone needs them.
 
+
 ## Milestones
 
 Milestones are a way to know how a project is advancing symbolizing an achievement or a point of time. They represent a clear sequence of events that incrementally build up until your project is complete.
