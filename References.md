@@ -14,6 +14,10 @@ In this section we have put all the reference links to the pages we have checked
 * [Vandal Hearts](https://en.wikipedia.org/wiki/Vandal_Hearts)
 * [Game Boy Advance](https://en.wikipedia.org/wiki/Game_Boy_Advance#Game_Boy_Advance)
 
+### UI Document
+*[Icons](https://emojiterra.com/)
+*[Fonts](https://www.dafont.com/es/)
+
 ### Art Bible 
 * [Final Fantasy sprites](https://www.spriters-resource.com/game_boy_advance/fftacticsadv/)
 * [Final Fantasy hacktics sprites](http://ffhacktics.com/)
