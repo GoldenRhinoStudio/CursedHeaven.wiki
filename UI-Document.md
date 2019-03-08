@@ -3,7 +3,7 @@ In this section is explained the way in which the user interface will be display
 
 * [Main Menu](#main-menu)
 * [Choose Character](#choose-character)
-* [Overworld](#overworld)
+* [Shop](#shop)
 * [Game HUD](#game-hud)
 * [Middle-Game Menu](#middle-game-menu)
 
@@ -11,7 +11,7 @@ In this section is explained the way in which the user interface will be display
 
 The main menu will be the first screen containing some user interface elements in the game. 
 
-Here we are showing a concept display of the main menu's interface, the background, fonts and images are not the definitive ones, this is just a sketch of the disposition of the elements.
+Here we are showing a concept display of the main menu's interface, the background, fonts, and images are not the definitive ones, this is just a sketch of the disposition of the elements.
 
 ![Main Menu](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/MAIN%20MENU_img.png)
 *Display of the main menu*
@@ -28,7 +28,7 @@ In this menu, the player will have five different buttons:
 
 ## Choose Character
 
-When the "Play" button is clicked, the player will be sent to this screen, where he will have to choose between 4 different characters: Black Mage, Dragoon Knight, Rogue and Tank.
+When the "Play" button is clicked, the player will be sent to this screen, where he will have to choose between 4 different characters: Black Mage, Dragoon Knight, Rogue, and Tank.
 
 ![Choose Character Initial](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/Choose%20Character.gif)
 
@@ -36,9 +36,23 @@ When the "Play" button is clicked, the player will be sent to this screen, where
 
 If the mouse is hovering one character, this will stand out as shown in the animation above. If one of them is clicked, the game will start with the player being this character.
 
-## Overworld
+## Shop
 
-The overworld is the scenes they happen between the levels. There we find the map and the store of the game.
+When the player is in the overworld (see [GDD](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Game-Design-Document#outside-the-dungeon)), he has the option to go inside the shop, where he will be able to upgrade his abilities.
+
+![Shop](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/SHOP.png)
+*Screenshot of the inside of a shop*
+
+When you enter the shop, the owner will give you two options, "Buy" or "Leave". If you pick the "Buy" option, you will be sent to a new big menu:
+
+![Menu inside shop](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/BUY.png)
+*Screenshot of the original game's buying options*
+
+This menu is exactly the same as the original game's one, but here we will explain the modifications it will suffer in our game:
+
+The structure will remain the same, as we will also have the abilities' improvement on the top and the actual stats of your skills below it. The only difference we will have is that the bar on the top, which served to switch between the skills you want to improve, will be removed, as we will have all the abilities in the same screen, with a similar structure as you will see in the [Game HUD](#game-hud).
+
+On the other hand, if you pick the "Leave" option, you will be sent another time to the map, to the overworld, where you will be able to return to the shop, main menu or to play one available level.
 
 ## Game HUD
 
