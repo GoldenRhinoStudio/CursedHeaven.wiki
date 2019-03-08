@@ -109,11 +109,19 @@ At de beginning of every level, the Law Master will appear and tell you a law to
 <tbody>
 <tr>
 <th>Law 1</th>
-<th>You can't use the Q ability</th>
+<th align="left">You can't use the Q ability</th>
 </tr>
 <tr>
 <th>Law 2</th>
-<th>You can't use your E ability</th>
+<th align="left">You can't use your E ability</th>
+</tr>
+<tr>
+<th>Law 3</th>
+<th align="left">You must have been in every room before entering the boss fight</th>
+</tr>
+<tr>
+<th>Law 4</th>
+<th align="left">You can't lose more than 50% health per room</th>
 </tr>
 </tbody>
 </table>
