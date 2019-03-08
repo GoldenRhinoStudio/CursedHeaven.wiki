@@ -29,11 +29,13 @@ You can see the schedule clicking [here](https://drive.google.com/open?id=1w-qSl
 
 ## Sprints
 
+Weekly sprints where there is a release on Saturday with the features stated on the version list you can check [here](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Tech-Design-Document#version-list)
+
 ## Milestones
 
 Milestones are a way to know how a project is advancing symbolizing an achievement or a point of time. They represent a clear sequence of events that incrementally build up until your project is complete.
 
-Milestones are thoroughly thought in order to be as more balanced as posible. However, if the weekly sprints are completed as are planned, the milestones will be achieved without any problem.
+Our 4 milestones are thoroughly thought in order to be as more balanced as posible. However, if the weekly sprints are completed as are planned, the milestones will be achieved without any problem.
 
 ### Concept Discovery
 
@@ -62,7 +64,7 @@ _Delivery date: 10th March_
 
 | Versions released in this milestone|
 | -----------------------------------|
-| v.01, v.02, v.03, v.04 |
+|      v0.1, v0.2, v0.3, v0.4        |
 
 _Delivery date: 22nd April_
 ### Alpha
@@ -75,6 +77,10 @@ _Delivery date: 22nd April_
 * Complete the UI
 * 3 types of drops
 
+| Versions released in this milestone|
+| -----------------------------------|
+|      v0.5, v0.6, v0.7, v0.8        |
+
 _Delivery date: 19th May_
 ### Gold
 
@@ -84,6 +90,10 @@ _Delivery date: 19th May_
 * Gameplay
 * Website
 * Other pending tasks (if it's necessary)
+
+| Versions released in this milestone|
+| -----------------------------------|
+|      v0.9, v1.0       |
 
 _Delivery date: 2nd June_
 
