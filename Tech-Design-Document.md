@@ -176,7 +176,16 @@ In order to have an organized and homogeneous code, we will follow these guideli
 ## UML
 
 ## Branching policy
-We will use the GitFlow strategy.
+We will use the GitFlow strategy. GitFlow relies on two long-lived branches and some short-lived ones. The permanent ones are `master` and `development`. The state of `master` branch should always be clean: it reflects the last stable version of the project. On the other hand, the `development` branch will be most of the time potentially unstable. This will be the main branch, the one which handles all the -you will forgive the repetition- development of the game. That happens by the use of the supporting branches: `feature`, `release` and `hotfix`.
+
+* Feature branches are the ones developers create to work on new features. They should always branch off `develop`. After the feature is complete, the developer should merge the feature back to master. They must have a descriptive name and will be erased once the feature is implemented to `development` branch.
+
+* These branches allow for preparation of a new release. Since this work is being done in a separate branch, the `development` branch is free to receive new other features. When the release branch gets stable enough to become a release, it should be merged into master. Then, the commit on master should be tagged, with the correct version numbers, so it can be easily accessed in the future.
+
+
+![GitFlow](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/branches.png?raw=true)
+
+* Hotfix branches are also meant to prepare for a release in production. The difference, though, is that this time the release wasn’t planned: a critical bug in production that must be dealt quickly. With that, the team can continue working on new features as usual at the same time someone is preparing a fix for the critical production problem. Hotfix branches should be created from `master` since it reflects the last "good" state of the game. When the bug is fixed the `release` branch should be merged to `master`. Besides, it must also be merged to `develop` since the feature releases will need those corrections too.
 
 # Builds and files
 
