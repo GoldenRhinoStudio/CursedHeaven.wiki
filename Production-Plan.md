@@ -29,7 +29,9 @@ You can see the schedule clicking [here](https://drive.google.com/open?id=1w-qSl
 
 ## Sprints
 
-Weekly sprints where there is a release on Saturday with the features stated on the version list you can check [here](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Tech-Design-Document#version-list)
+A sprint is a set period of time during which specific work has to be completed and made ready for review.
+
+where there is a release on Saturday with the features stated on the version list you can check [here](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Tech-Design-Document#version-list)
 
 ## Milestones
 
@@ -114,7 +116,7 @@ It's important to evaluate each weekly sprint and identify the postmortems to se
 You can see the full document clicking [here](https://docs.google.com/spreadsheets/d/1QPwQQdLMp2np4aBnv_xdDIKyT-ymRTDLJKuphTYTkgA/edit?usp=sharing).
 
 
-In the future, be efficient will be an essential characteristic required to work in this industry. That's why we estimate the hours we think will take us to do a task and then log the real hours taken. This is a method that, at the end of the project, will show the efficiency of every member of the group by calculing the deviation of hours estimated and hours worked.
+In the future, be efficient will be an essential characteristic required to work in this industry. That's why we estimate the hours we think will take us to do a task and then log the real hours taken. This is a method that, at the end of the project, will show the efficiency of every member of the group by calculing the deviation of hours estimated and hours worked for each task.
 
 [[https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/PlanProduction/hours_log.PNG]]
 
