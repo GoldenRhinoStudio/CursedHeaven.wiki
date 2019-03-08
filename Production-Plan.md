@@ -25,7 +25,7 @@ You can also see our calendar clicking [here](https://calendar.google.com/calend
 
 A document of the non-available hours of the team has been created. This schedule shows the free time of all the members during the week, so it will help me to assign the tasks and the deadlines taking into account their availability.
 
-You can see the schedule clicking [here](https://drive.google.com/open?id=1w-qSl9tkimW7y411hh2QvfrtK26T4MoH).
+You can see the schedule clicking [here](https://docs.google.com/spreadsheets/d/1a-5VY-UwrQ8IPkY24bGf-NOQwtIHmEOjUkWZLO2hxDM/edit?usp=sharing).
 
 
 ## Sprints
