@@ -82,6 +82,8 @@ All the elements shown above are the tools used by the player while playing, exp
 
 When the player presses the P button, it will be opened this interface, showing the actual stats of the skills which the player has, with its improvements.
 
+The skills shown are (in order): Health, Attack, Defense, Velocity, Cooldown of the first ability, and Cooldown of the second ability.
+
 ## Middle-Game Menu
 
 While playing the game, the player will have the option of opening this menu by clicking on the Escape button. When this menu is opened, the game will automatically stop and the player will have several buttons indicating some options he has at the moment:
