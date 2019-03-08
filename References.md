@@ -25,6 +25,7 @@ In this section we have put all the reference links to the pages we have checked
 * [DevCrumbs' Concept Discovery](https://github.com/DevCrumbs/Warcraft-II/wiki)
 * [Computer Games MMU's TDD](https://computergamesmmu.files.wordpress.com/2012/10/technical-design-document-final.pdf)
 * [TDD research](https://dlorenzolaguno17.github.io/TDD)
+* [What is a branching strategy?](https://rollout.io/blog/branching-strategy/)
 
 ### QA Plan
 * [DevCrumbs' QA Plan](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan)
