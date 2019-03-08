@@ -110,6 +110,7 @@ _Delivery date: 2nd June_
 
 # Gantt Chart
 
+A gantt chart is a timeline view of your project. It’s a tool that helps you manage all of the different resources, people, and tasks along the way to accomplishing the goal of your project.
 
 
 # Risk and Contingency List
