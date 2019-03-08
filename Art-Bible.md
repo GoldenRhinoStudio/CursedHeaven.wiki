@@ -222,8 +222,8 @@ This will be the color palette used in the game UI, used for dialog bubbles and 
 *Base color palette of the UI*
 ## Main Menu
 
-The main menu will consist of an animated background, the game title in the center and below on the center the buttons to acces the game.
-
+The main menu will consist of an animated background, the game title in the center and below on the center the buttons to access the game.
+![Choose Character Initial](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/MainMenuC.png)
 
 *Main menu concept*
 
@@ -231,11 +231,11 @@ Also the design of the character selection screen
 
 ![Choose Character Initial](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/Choose%20Character.gif)
 
-*Characetr selection concept*
+*Character selection concept*
 
-## In game Menu
+## In-game Menu
 
-This will be the layout of the ingame menus and we will use the previously said color palette
+This will be the layout of the in-game menus in which we will use the previously said color palette
 
 ![Technical sheet](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/GAME%20HUD_Pclicked.png)
 
