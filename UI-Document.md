@@ -84,18 +84,16 @@ When the player presses the P button, it will be opened this interface, showing 
 
 ## Middle-Game Menu
 
-While playing the game, the player will have the option of opening this menu by clicking on the Escape button or by pressing the Gear button shown before. When this menu is opened, the game will automatically stop and the player will have several buttons indicating some options he has at the moment:
+While playing the game, the player will have the option of opening this menu by clicking on the Escape button. When this menu is opened, the game will automatically stop and the player will have several buttons indicating some options he has at the moment:
 
 ![In-Game Menu's Display](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/IN-GAME%20MENU_img.png)
 *Display of the in-game menu*
 
 The buttons options will follow these rules: 
 
-1. The "**Continue**" button will close this menu and resume the game.
-2. The "**Save**" option will save the actual state of the game.
-3. The "**Settings**" button will open a little menu which will give him the same three options given in the main menu's settings: volume, frame rate cap and fullscreen.
-4. The "**Main Menu**" option will send the player directly to the main menu.
-5. The "**Exit**" button will close the game.
+1. The "**Resume**" button will close this menu and resume the game.
+2. The "**Settings**" button will open a little menu which will give him the same three options given in the main menu's settings: volume, frame rate cap and fullscreen.
+3. The "**Main Menu**" option will send the player directly to the main menu.
 
 ![In-Game Menu's Diagram](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/IN-GAME%20MENU.png)
 *Diagram showing where each in-game menu's button brings you to*
