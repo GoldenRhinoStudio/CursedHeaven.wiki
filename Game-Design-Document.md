@@ -337,12 +337,12 @@ This Seller will be located in the shop and will sell the player items to upgrad
 <th>Range</th>
 </tr>
 <tr>
-<td align="center">200</td>
+<td align="center">5</td>
 <td align="center">50</td>
-<td align="center">100</td>
-<td align="center">200</td>
-<td align="center">200</td>
-<td align="center">200</td>
+<td align="center">1000</td>
+<td align="center">50</td>
+<td align="center">300</td>
+<td align="center">50</td>
 </tr>
 </tbody>
 </table>
@@ -360,12 +360,12 @@ This Seller will be located in the shop and will sell the player items to upgrad
 <th>Range</th>
 </tr>
 <tr>
-<td align="center">200</td>
-<td align="center">50</td>
+<td align="center">15</td>
+<td align="center">150</td>
+<td align="center">500</td>
+<td align="center">150</td>
 <td align="center">100</td>
-<td align="center">200</td>
-<td align="center">200</td>
-<td align="center">200</td>
+<td align="center">400</td>
 </tr>
 </tbody>
 </table>
@@ -383,11 +383,11 @@ This Seller will be located in the shop and will sell the player items to upgrad
 <th>Range</th>
 </tr>
 <tr>
-<td align="center">200</td>
-<td align="center">50</td>
+<td align="center">10</td>
 <td align="center">100</td>
-<td align="center">200</td>
-<td align="center">200</td>
+<td align="center">900</td>
+<td align="center">100</td>
+<td align="center">500</td>
 <td align="center">200</td>
 </tr>
 </tbody>
@@ -406,12 +406,12 @@ This Seller will be located in the shop and will sell the player items to upgrad
 <th>Range</th>
 </tr>
 <tr>
+<td align="center">20</td>
 <td align="center">200</td>
-<td align="center">50</td>
+<td align="center">300</td>
+<td align="center">200</td>
+<td align="center">1000</td>
 <td align="center">100</td>
-<td align="center">200</td>
-<td align="center">200</td>
-<td align="center">200</td>
 </tr>
 </tbody>
 </table>
@@ -429,11 +429,11 @@ This Seller will be located in the shop and will sell the player items to upgrad
 <th>Range</th>
 </tr>
 <tr>
-<td align="center">200</td>
-<td align="center">50</td>
+<td align="center">25</td>
 <td align="center">100</td>
-<td align="center">200</td>
-<td align="center">200</td>
+<td align="center">1500</td>
+<td align="center">25</td>
+<td align="center">50</td>
 </tr>
 </tbody>
 </table>
@@ -450,11 +450,11 @@ This Seller will be located in the shop and will sell the player items to upgrad
 <th>Range</th>
 </tr>
 <tr>
-<td align="center">200</td>
+<td align="center">20</td>
+<td align="center">100</td>
+<td align="center">1750</td>
 <td align="center">50</td>
 <td align="center">100</td>
-<td align="center">200</td>
-<td align="center">200</td>
 </tr>
 </tbody>
 </table>
@@ -471,11 +471,11 @@ This Seller will be located in the shop and will sell the player items to upgrad
 <th>Range</th>
 </tr>
 <tr>
-<td align="center">200</td>
-<td align="center">50</td>
-<td align="center">100</td>
-<td align="center">200</td>
-<td align="center">200</td>
+<td align="center">40</td>
+<td align="center">150</td>
+<td align="center">4000</td>
+<td align="center">0</td>
+<td align="center">300</td>
 </tr>
 </tbody>
 </table>
@@ -487,9 +487,21 @@ As there are a lot of character, enemies, stats, items... We need a really good 
 # Map
 ## Levels
 ### Open Land
+![](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/GDD/Basicmap_1.jpg)
+
+First level general concept map, also used as a tutorial.
 ### Greenmount
+![](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/GDD/Basicmap_2.jpg)
+
+Second level map, more elaborated. Higher exploration possibilities and harder enemies.
 ### Skycrown
+![](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/GDD/Basicmap_3.jpg)
+
+Last full playable map, much harder enemies but higher rewards.
 ### Angelica
+![](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/GDD/Basicmap_4.jpg)
+
+Final boss map. Only the last fight room.
 # Tutorial
 # Controls
 
