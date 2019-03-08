@@ -112,7 +112,7 @@ _Delivery date: 2nd June_
 
 A gantt chart is a timeline view of your project. It’s a tool that helps you manage all of the different resources, people, and tasks along the way to accomplishing the goal of your project.
 
-[[]]
+[[https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/PlanProduction/ganttchart.PNG]]
 
 You can see the full chart clicking [here](https://docs.google.com/spreadsheets/d/1fjJpBFd5DcGW2DSqctKqafT5_ZTc96hZXymNFx7uC1c/edit?usp=sharing).
 
