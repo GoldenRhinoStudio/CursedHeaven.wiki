@@ -6,7 +6,7 @@
 
 # Cursed Heaven
 
-![Golden Rhino Studio logo](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/fftactics.jpg)
+![Final Fantasy Tactics concept art](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/fftactics.jpg)
 *Final Fantasy Tactics concept art*
 
 Cursed Heaven is a dungeon crawler game based in the Game Boy Advance version of Final Fantasy Tactics. 
