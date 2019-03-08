@@ -481,6 +481,113 @@ This Seller will be located in the shop and will sell the player items to upgrad
 </table>
 
 ## Items
+There will be 7 different items to buy and collect that upgrade the character stats. They will have rarity tiers that make them more powerful.
+
+#### Utility boots
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg"  width="30"/></td>
+<th>Cost</th>
+<th>Stats</th>
+</tr>
+<tr>
+<td align="center">100 gold</td>
+<td align="center">+25% speed</td>
+</tr>
+</tbody>
+</table>
+
+#### Iron Sword
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg"  width="30"/></td>
+<th>Cost</th>
+<th>Stats</th>
+</tr>
+<tr>
+<td align="center">300 gold</td>
+<td align="center">+10% basic damage</td>
+</tr>
+</tbody>
+</table>
+
+#### Sacred Heart
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg"  width="30"/></td>
+<th>Cost</th>
+<th>Stats</th>
+</tr>
+<tr>
+<td align="center">200 gold</td>
+<td align="center">+25 HP</td>
+</tr>
+</tbody>
+</table>
+
+#### Light armor
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg"  width="30"/></td>
+<th>Cost</th>
+<th>Stats</th>
+</tr>
+<tr>
+<td align="center">500 gold</td>
+<td align="center">+25 resistance</td>
+</tr>
+</tbody>
+</table>
+
+#### Hourglass
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg"  width="30"/></td>
+<th>Cost</th>
+<th>Stats</th>
+</tr>
+<tr>
+<td align="center">1000 gold</td>
+<td align="center">+20% cooldown reduction</td>
+</tr>
+</tbody>
+</table>
+
+#### Wisdom book
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg"  width="30"/></td>
+<th>Cost</th>
+<th>Stats</th>
+</tr>
+<tr>
+<td align="center">1500</td>
+<td align="center">increases ability power (effect depends on ability)</td>
+</tr>
+</tbody>
+</table>
+
+#### Utility boots
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg"  width="30"/></td>
+<th>Cost</th>
+<th>Stats</th>
+</tr>
+<tr>
+<td align="center">100</td>
+<td align="center">heals 25% of total HP (1 use)</td>
+</tr>
+</tbody>
+</table>
+
 ## Balancing the game
 As there are a lot of character, enemies, stats, items... We need a really good game balancing to make it fair and challenging. To do so, every time one of the listed things above is implemented, we will test it in every possible situation. Then we will adjust the numbers to make it as we want them to be. When the final result pleases us, we will include it to the game.
 
