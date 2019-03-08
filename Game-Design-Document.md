@@ -503,7 +503,35 @@ Last full playable map, much harder enemies but higher rewards.
 
 Final boss map. Only the last fight room.
 # Tutorial
+The game tutorial will take place in the first level map, after the conversation with the mysterious old man. There are three lineal rooms that will teach the player the main mechanics to play the game properly. The first room to learn movement mechanics, the second one for combat and abilities and the third one to introduce the dungeon exploration mechanic.
+
 # Controls
+Controls below are default, the player will have the option to reasign them the way he wants.
+
+**Keyoboard**
+
+- **W , A , S , D** for movement
+
+- **Spacebar** for basic attacks/select menu options
+
+- **Q , E** for character abilities
+
+- **1** for active items
+
+- **Esc** for menus
+
+**Controller**
+
+- **Joystick** for movement
+
+- **A** for basic attacks/select menu options
+
+- **X , B** for character abilities
+
+- **Y** for active items
+
+- **Start** for menus
+
 
 
 
