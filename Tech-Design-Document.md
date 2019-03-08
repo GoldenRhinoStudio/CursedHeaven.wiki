@@ -210,6 +210,7 @@ As it is specified in the Production Plan document, we are going to make a relea
 To develop our project we will use the SDL and STL libraries.
 
 ## Data layout
+We will have all the files inside the game repository. In it, we will have the Visual Studio solution and two files. One of them will be the Game folder. It will contain the `.dll` of the libraries, the XML files and all the assets for our game: fonts, GUI, maps, textures, and audio, with music and audio Fx. The other folder inside de repository will be the Motor 2D file, that will contain all the libraries of our game and the `.cpp` and `.h` files.
 
 # Delivery platform
 The platforms for which the game will be delivered will be the computers of the UPC's CITM Campus.
