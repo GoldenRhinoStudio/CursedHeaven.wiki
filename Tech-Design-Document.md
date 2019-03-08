@@ -49,6 +49,7 @@ In order to have an organized and homogeneous code, we will follow these guideli
 
 ### Naming
 * All the code must be in English.
+* After a semicolon (`;`) we go to the next line.
 * The list of includes must start with the ones from C/C++ libraries, then from external libraries and then from game files. There must be a blank line between each `#include`block:
 
         #include <iostream>
@@ -83,8 +84,8 @@ In order to have an organized and homogeneous code, we will follow these guideli
 
 * Function names will be compound and as most self-explanatory and short as possible. The first letter of each word will be a capital letter:
 
-        moveThePositionOfThePlayer()  <-- Bad function name
-        UpdatePlayerPosition()        <-- Good function name
+        moveThePositionOfThePlayer()       <-- Bad function name
+        UpdatePlayerPosition()             <-- Good function name
 
 * Temporary variables must have very short names: `int temp`.
 * The other variables must be self-explanatory. In the case they have compound names they will follow the same uppercase and lowercase rule as the functions: `float playerSpeed`.
@@ -143,10 +144,10 @@ In order to have an organized and homogeneous code, we will follow these guideli
 
 * The conditional and the code inside it will be in different lines unless it is a very simple function:
 
-        if(condition) doSomething();   <-- Not easy to read
+        if(condition) doSomething();      <-- Not easy to read
         
         if(condition)
-            doSomething();             <-- Easy to read
+            doSomething();                <-- Easy to read
 
 * If there are a lot conditions inside a conditional they will be divided in different lines by intuitive blocks that facilitate their readability:
 
@@ -187,7 +188,7 @@ The following list is what we have planned to have for each game release. It wil
         Camera movement                        Dragoon Knight
         Collision system                       2 Enemies      
 
-        Version v0.3                           Version v0.4 
+        Version v0.3                           Version v0.4 (Vertical Slice)
         ------------                           ------------
         HUD                                    Minimap
         Enemy drops                            Level 1 Boss
@@ -199,13 +200,13 @@ The following list is what we have planned to have for each game release. It wil
         Tank                                   Level 3 scenery
         Rogue                                  Rest of the enemies
 
-        Version v0.7                           Version v0.8 
+        Version v0.7                           Version v0.8 (Alpha)
         ------------                           ------------
         Level 3 Boss                           Final Boss
         Level 4 scenery                        Shop
         Overworld (inter-level stage)          In-game menu
 
-        Version v0.9                           Version v1.0
+        Version v0.9                           Version v1.0 (Gold)
         ------------                           ------------
         Secondary quests                       Final game polishing
         Polish the UI                          Bug fixing
