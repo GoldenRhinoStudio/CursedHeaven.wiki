@@ -30,11 +30,14 @@ You can see the schedule clicking [here](https://drive.google.com/open?id=1w-qSl
 ## Sprints
 
 A sprint is a set period of time during which specific work has to be completed and made ready for review.
-
 ### Every week
 * **On Thursday** at 12:30 we will **meet all the team** in order to evaluate, inform and discuss about how is going on the current sprint.
 * **On Saturday** we will **build a release** with the corresponding features of that version (you can check the version list clicking [here](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Tech-Design-Document#version-list)
 * **On Sunday** the release of the previous day will be tested to avoid bugs, test the playability and check if it's fun.
+
+Communication is very important to know how is going on the sprint and if someone has any problem with his work.
+
+During the week every member of the team will have tasks assigned that will be posted on our HacknPlan board, the tasks will have its deadline and the importance of it. We will also try to program while we talk via Discord or Slack in order to not have error on commits and to solve doubts if someone needs them.
 
 ## Milestones
 
