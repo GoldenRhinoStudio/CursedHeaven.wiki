@@ -60,6 +60,10 @@ _Delivery date: 10th March_
 * Basic UI
 * 2 types of drops
 
+| Versions released in this milestone|
+| -----------------------------------|
+| v.01, v.02, v.03, v.04 |
+
 _Delivery date: 22nd April_
 ### Alpha
 
