@@ -15,7 +15,8 @@ In this section we have put all the reference links to the pages we have checked
 * [Game Boy Advance](https://en.wikipedia.org/wiki/Game_Boy_Advance#Game_Boy_Advance)
 
 ### UI Document
-* [Icons](https://emojiterra.com/)
+* [Icons (1/2)](https://emojiterra.com/)
+* [Icons (2/2)](https://icons8.com/)
 * [Fonts](https://www.dafont.com/es/)
 
 ### Art Bible 
