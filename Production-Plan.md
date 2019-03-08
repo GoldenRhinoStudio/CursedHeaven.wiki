@@ -37,7 +37,7 @@ A sprint is a set period of time during which specific work has to be completed 
 
 Communication is very important to know how is going on the sprint and if someone has any problem with his work.
 
-During the week every member of the team will have tasks assigned that will be posted on our HacknPlan board, the tasks will have its deadline and the importance of it. We will also try to program while we talk via Discord or Slack in order to not have error on commits and to solve doubts if someone needs them.
+During the week every member of the team will have tasks assigned that will be posted on our _HacknPlan board_, the tasks will have its deadline and the importance of it. We will also try to program while we talk via _Discord_ or _Slack_ in order to not have error on commits and to solve doubts if someone needs them.
 
 
 ## Milestones
