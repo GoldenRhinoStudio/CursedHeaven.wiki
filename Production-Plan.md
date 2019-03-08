@@ -112,6 +112,9 @@ _Delivery date: 2nd June_
 
 A gantt chart is a timeline view of your project. It’s a tool that helps you manage all of the different resources, people, and tasks along the way to accomplishing the goal of your project.
 
+[[]]
+
+You can see the full chart clicking [here](https://docs.google.com/spreadsheets/d/1fjJpBFd5DcGW2DSqctKqafT5_ZTc96hZXymNFx7uC1c/edit?usp=sharing).
 
 # Risk and Contingency List
 Starting a project of this magnitude with a team who haven't worked together before is quite risky. So, that's why is important to make a list in order to evaluate possible problems that could happen during the project in order to avoid them.
