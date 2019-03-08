@@ -1,4 +1,6 @@
-In this section is explained the way in which the user interface will be displayed in our game. To make it clearer, we will complement all the explanation with some images showing a concept display of each of the different exposed menus and hud. You will also find the diagrams which will reveal all the possible ways which the player can follow through each of them.
+In this section is explained the way in which the user interface will be displayed in our game. To make it clearer, we will complement all the explanation with some images showing a concept display of each of the different exposed menus and hud. You will also find the diagrams which will reveal all the possible ways which the player can follow through each of them. 
+
+IMPORTANT: *The art used in all the examples of displays is not the one we will use in the game, it's just to show how UI elements will be distributed through the screen.*
 # Content of the section
 
 * [Main Menu](#main-menu)
@@ -64,14 +66,21 @@ The image below is just showing the display of the user interface elements in th
 *Display of the UI during the gameplay*
 
 All the elements shown above are the tools used by the player while playing, explained from left to right:
-* On the top left of the screen, we see a blue circle and two bars:
+* On the top left of the screen, we see:
   * The **blue circle** will show you the character you are, which you chose in the Choosing Character menu.
+  * The **P** letter is indicating to the player that, if he presses the P button, it will be displayed a new menu showing the technical card of the player.
   * The **green and red bar** is the life bar, it will show the health points that the player has.
-  * The **green thin bar** will show the stamina of the player, meaning he will be able to use special attacks.
-* Below this, we find the **five boxes**. Each of them can contain a special ability of the player or an object which you can find through the map in order to use it. The **numbers** next to each of them are the button you'll have to press in order to activate its functionality.
+  * The **yellow bar** it's clearly indicating the number of coins you have.
+* Below this, we find:
+  * The **five boxes**, which each one can contain an object which you can find through the map in order to use it. The **numbers** next to each of them are the button you'll have to press in order to activate its functionality.
+  * The **two big boxes** are the special abilities that the player can use. If the ability it's available to use, it will appear colored, otherwise, when used, it will turn darker and start a cooldown.
 * In the middle of the screen, we can see a **yellow arrow**, this will be pointing to your character, in order for the player to be able to see easily where is he at every moment.
-* In the top-right of the screen, we see the **gear button**, this will open the [middle-game menu](#middle-game-menu) which will be explained in the next section.
 * The last element, in the bottom-right of the screen, we have the **minimap**, which will show a remote view of the map.
+
+![Technical sheet](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/GAME%20HUD_Pclicked.png)
+*Technical sheet of the player*
+
+When the player presses the P button, it will be opened this interface, showing the actual stats of the skills which the player has, with its improvements.
 
 ## Middle-Game Menu
 
