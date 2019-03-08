@@ -33,7 +33,7 @@ A sprint is a set period of time during which specific work has to be completed 
 ### Every week
 * **On Thursday** at 12:30 we will **meet all the team** in order to evaluate, inform and discuss about how is going on the current sprint.
 * **On Saturday** we will **build a release** with the corresponding features of that version (you can check the version list clicking [here](https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Tech-Design-Document#version-list)
-* **On Sunday** the release of the previous day will be tested to avoid bugs, test the playability and check if it's fun.
+* **On Sunday** the **release of the previous day will be tested** to avoid bugs, test the playability and check if it's fun.
 
 Communication is very important to know how is going on the sprint and if someone has any problem with his work.
 
