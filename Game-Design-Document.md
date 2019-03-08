@@ -82,9 +82,9 @@ The player will have to do different strategies for every character he chooses, 
 ## Objectives
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/royal_mamausa.jpg" width="200" />
 
-_Royal Mamausa Jewel_
+_Fire Life Stone_
 
-The game main objective is to deliver the Royal Mamausa to the king of the Angelica, the Heavens' capital, to release the skies from the terrible curse that devastates it. To do so, you will have to carry it from the gates of heaven to the top and hand it over to the king. 
+The game main objective is to deliver the Fire Life Stone to the king of the Angelica, the Heavens' capital, to release the skies from the terrible curse that devastates it. To do so, you will have to carry it from the gates of heaven to the top and hand it over to the king. 
 There are also minor objectives presented in the quest form. This will be randomly chosen from a quest pool and given to the player by an old mystery man.
 ## Win/Loss conditions
 To win the game, you must defeat the final boss in Angelica. Even though it is a win, the player can keep playing the dungeon to complete secondary side quests.
@@ -315,7 +315,7 @@ This Royal Knight will be the judge who will establish the rules before each bat
 #### Old man
 ![](https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/Art%20Bible/Sprites/Characters/DogaB.png)
 
-This Old man will appear to the player and give him the main mission of returning the Royal Mamausa Jewel to the top of Angelica Reign.
+This Old man will appear to the player and give him the main mission of returning the Fire Life Stone to the top of Angelica Reign.
 
 #### Seller
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GDD/Judge.png" height="30" />
