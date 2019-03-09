@@ -1,4 +1,4 @@
-*The assets of this document are not final*
+*IMPORTANT: The art used in all the examples of displays is not the one we will use in the game*
 # Content of the section
 * [Overview](#overview)
 * [Plot](#plot)
