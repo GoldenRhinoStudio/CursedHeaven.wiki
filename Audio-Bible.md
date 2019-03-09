@@ -9,7 +9,9 @@ The type of the song will vary each level and the different effects will be assi
 Because this is a non-profit videogame all the rights are reserved to the main authors and company Square Enix.
 
 ## Music
-_**Style**_: As said before the style of the music is fantasy and medieval. We will use a different song on every screen that the player is. For example, in the main menu, overworld, shop and dungeons the style of the music will change.
+_**Style**_: As said before the style of the music is fantasy and medieval. 
+
+_**Implementation**_: We will use a different song on every screen that the player is. For example, in the main menu, overworld, shop and dungeons the style of the music will change.
 
 _**Goal**_: The goal of the music is to make the player be aware of the danger by the music that would be played on each level. On the first levels the music will be more happy and innocent, but every time that he faces a boss the style of the music will be more aggressive and furious. Also, while the player advances through the levels the music will change to one more dark.
 
