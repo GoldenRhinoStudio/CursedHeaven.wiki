@@ -1,6 +1,6 @@
 Welcome to our wiki!
 
-Here you will find all the information related to Cursed Heaven.
+Here you will find all the information related to Cursed Heaven. Take a look, we hope you enjoy our game idea!
 
 # Content of the section
 * [The Game](#cursed-heaven)
