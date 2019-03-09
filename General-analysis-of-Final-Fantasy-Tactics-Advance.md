@@ -1,3 +1,5 @@
+In this section, we will expose the Original game of Final Fantasy Tactics Advance with all the story, mechanics, elements and characters, and compare it with all the games similar to this game by its genre and mechanics. Also, describe the platform in wich it was released and the good receiveing of the game by the players and the market.
+
 # Content of the section
 * [Tactical RPG Genre](#tactical-rpg-genre)
 * [History of Final Fantasy Tactics Advance](#history-of-final-fantasy-tactics-advance)
