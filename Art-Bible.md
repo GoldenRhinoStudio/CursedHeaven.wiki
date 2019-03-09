@@ -213,7 +213,8 @@ The tiles will have a height of 26 pixels and a width of 46 pixels average.
 *Base tile sprite with size reference*
 
 # UI graphics
-The objective of the visuals of the UI will be to make it clear and eye-catching basing ourselves in Final Fantasy Tactics.
+The objective of the visuals of the UI will be to make it clear and eye-catching basing ourselves in Final Fantasy Tactics. The font of our UI will be the same that in the original game
+
 ![Shop](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/UI/SHOP.png)
 *UI example dialog & action menu*
 
