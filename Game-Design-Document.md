@@ -165,21 +165,21 @@ At de beginning of every level, the Law Master will appear and tell you a law to
 </tr>
 <tr>
 <td align="center">Fire Ball</td>
-<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/FireB.jpg" height="50" /></td>
 <td align="center">0</td>
 <td align="center">200 DMG</td>
 <td colspan="3" width="400">The player basic attack that summons a fire ball.</td>
 </tr>
 <tr>
 <td align="center">Fire Area</td>
-<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/FireA.png" height="50" /></td>
 <td align="center">10s</td>
 <td align="center">100 DMG</td>
 <td colspan="3" width="400">The player summons an attack of fire from the ground.</td>
 </tr>
 <tr>
 <td align="center">Speed+</td>
-<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/SpeedU.png" height="50" /></td>
 <td align="center">15s</td>
 <td align="center">+200% Speed</td>
 <td colspan="3" width="400">The player has 5s of extra movement speed.</td>
@@ -215,21 +215,21 @@ At de beginning of every level, the Law Master will appear and tell you a law to
 </tr>
 <tr>
 <td align="center">Color Fist</td>
-<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/Punch.jpg" height="50" /></td>
 <td align="center">0</td>
 <td align="center">200 DMG</td>
 <td colspan="3" width="400">The player basic attack that punches the enemies.</td>
 </tr>
 <tr>
 <td align="center">Atk Speed+</td>
-<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/hand1.jpg" height="50" /></td>
 <td align="center">15s</td>
 <td align="center">+150% DMG</td>
 <td colspan="3" width="400">The speed of the basic attack increases during 5s.</td>
 </tr>
 <tr>
 <td align="center">Life Steal</td>
-<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/lifes.png" height="50" /></td>
 <td align="center">25s</td>
 <td align="center">+5HP/ Unit</td>
 <td colspan="3" width="400">The player steals 5HP for every Unit it hits during 5s.</td>
@@ -265,21 +265,21 @@ At de beginning of every level, the Law Master will appear and tell you a law to
 </tr>
 <tr>
 <td align="center">Sword</td>
-<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/sword.png" height="50" /></td>
 <td align="center">0s</td>
 <td align="center">150 DMG</td>
 <td colspan="3" width="400">The player basic attack is to&nbsp;slash with his sword.</td>
 </tr>
 <tr>
 <td align="center">Dash</td>
-<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/dash.png" height="50" /></td>
 <td align="center">5s</td>
 <td align="center">0</td>
 <td colspan="3" width="400">The player dashes a short distance.</td>
 </tr>
 <tr>
 <td align="center">Rage</td>
-<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/rage.png" height="50" /></td>
 <td align="center">25s</td>
 <td align="center">+100 DMG</td>
 <td colspan="3" width="400">The player increases his damage during 5s.</td>
@@ -315,21 +315,21 @@ At de beginning of every level, the Law Master will appear and tell you a law to
 </tr>
 <tr>
 <td align="center">Fist</td>
-<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/Punch.jpg" height="50" /></td>
 <td align="center">0s</td>
 <td align="center">100 DMG</td>
 <td colspan="3" width="400">The player basic attack is to&nbsp;slash with his sword.</td>
 </tr>
 <tr>
 <td align="center">Smash</td>
-<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/rock.png" height="50" /></td>
 <td align="center">15s</td>
 <td align="center">1500 DMG</td>
 <td colspan="3" width="400">The player smashes the ground in the character area.</td>
 </tr>
 <tr>
 <td align="center">Resistance</td>
-<td align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" height="50" /></td>
+<td align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/res.png" height="50" /></td>
 <td align="center">20s</td>
 <td align="center">+100 RES</td>
 <td colspan="3" width="400">The player increases his resistance during 5s.</td>
@@ -535,11 +535,11 @@ This Seller will be located in the shop and will sell the player items to upgrad
 ## Items
 There will be 7 different items to buy and collect that upgrade the character stats. They will have rarity tiers that make them more powerful.
 
-#### Utility boots
+#### Boots of Utility
 <table>
 <tbody>
 <tr>
-<td rowspan="2" align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg"  width="30"/></td>
+<td rowspan="2" align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/boots.jpg"  width="50"/></td>
 <th>Cost</th>
 <th>Stats</th>
 </tr>
@@ -554,7 +554,7 @@ There will be 7 different items to buy and collect that upgrade the character st
 <table>
 <tbody>
 <tr>
-<td rowspan="2" align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg"  width="30"/></td>
+<td rowspan="2" align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/sword.png"  width="30"/></td>
 <th>Cost</th>
 <th>Stats</th>
 </tr>
@@ -569,7 +569,7 @@ There will be 7 different items to buy and collect that upgrade the character st
 <table>
 <tbody>
 <tr>
-<td rowspan="2" align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg"  width="30"/></td>
+<td rowspan="2" align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/heart.png"  width="30"/></td>
 <th>Cost</th>
 <th>Stats</th>
 </tr>
@@ -584,7 +584,7 @@ There will be 7 different items to buy and collect that upgrade the character st
 <table>
 <tbody>
 <tr>
-<td rowspan="2" align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg"  width="30"/></td>
+<td rowspan="2" align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/chest.png"  width="50"/></td>
 <th>Cost</th>
 <th>Stats</th>
 </tr>
@@ -599,7 +599,7 @@ There will be 7 different items to buy and collect that upgrade the character st
 <table>
 <tbody>
 <tr>
-<td rowspan="2" align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg"  width="30"/></td>
+<td rowspan="2" align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/hour.png"  width="30"/></td>
 <th>Cost</th>
 <th>Stats</th>
 </tr>
@@ -614,7 +614,7 @@ There will be 7 different items to buy and collect that upgrade the character st
 <table>
 <tbody>
 <tr>
-<td rowspan="2" align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg"  width="30"/></td>
+<td rowspan="2" align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/book.png"  width="50"/></td>
 <th>Cost</th>
 <th>Stats</th>
 </tr>
@@ -629,7 +629,7 @@ There will be 7 different items to buy and collect that upgrade the character st
 <table>
 <tbody>
 <tr>
-<td rowspan="2" align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg"  width="30"/></td>
+<td rowspan="2" align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/potion.png"  width="30"/></td>
 <th>Cost</th>
 <th>Stats</th>
 </tr>
@@ -662,10 +662,10 @@ Last full playable map, much harder enemies but higher rewards.
 
 Final boss map. Only the last fight room.
 # Tutorial
-The game tutorial will take place in the first level map, after the conversation with the mysterious old man. There are three lineal rooms that will teach the player the main mechanics to play the game properly. The first room to learn movement mechanics, the second one for combat and abilities and the third one to introduce the dungeon exploration mechanic.
+The game tutorial will take place in the first level map, after the conversation with the mysterious old man. There are three linear rooms that will teach the player the main mechanics to play the game properly. The first room to learn movement mechanics, the second one for combat and abilities and the third one to introduce the dungeon exploration mechanic.
 
 # Controls
-Controls below are default, the player will have the option to reasign them the way he wants.
+Controls below are default, the player will have the option to reassign them the way he wants.
 
 **Keyboard**
 
