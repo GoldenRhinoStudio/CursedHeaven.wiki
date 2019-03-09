@@ -349,7 +349,7 @@ This Royal Knight will be the judge who will establish the rules before each bat
 This Old man will appear to the player and give him the main mission of returning the Fire Life Stone to the top of Angelica Reign.
 
 #### Seller
-<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/Art%20Bible/Sprites/Characters/ShopkS.png" height="30" />
+<img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/Art%20Bible/Sprites/Characters/ShopkS.png" height="40" />
 
 This Seller will be located in the shop and will sell the player items to upgrade his equipment, abilities and stats.
 
