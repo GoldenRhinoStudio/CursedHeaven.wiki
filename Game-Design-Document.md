@@ -93,7 +93,7 @@ _Fire Life Stone_
 The game main objective is to deliver the Fire Life Stone to the king of the Angelica, the Heavens' capital, to release the skies from the terrible curse that devastates it. To do so, you will have to carry it from the gates of heaven to the top and hand it over to the king. 
 There are also minor objectives presented in the quest form. This will be randomly chosen from a quest pool and given to the player by an old mystery man.
 ## Win/Loss conditions
-To win the game, you must defeat the final boss in Angelica. Even though it is a win, the player can keep playing the dungeon to complete secondary side quests.
+The player will have to defeat the final boss of that dungeon, having the main goal to pass through all dungeons until he reaches the final boss in Angelica. Even though the player has completed a dungeon, the player can keep playing the dungeon to complete secondary side quests.
 
 If the character life points get to 0, he will die and be teleported to the beginning of that level.
 ## Gameplay systems
