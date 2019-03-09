@@ -1,4 +1,4 @@
-In this section, we will expose the Original game of Final Fantasy Tactics Advance with all the story, mechanics, elements and characters, and compare it with all the games similar to this game by its genre and mechanics. Also, describe the platform in wich it was released and the good receiveing of the game by the players and the market.
+In this section, because we are doing a game looking like the Final Fantasy Tactics Advance, we will expose the Original game story, mechanics, elements and characters, and compare it with all the games similar to that game by its genre and mechanics. Also, we will describe the platform in which it was released and the good receiving of the game by the players and the market.
 
 # Content of the section
 * [Tactical RPG Genre](#tactical-rpg-genre)
@@ -39,7 +39,7 @@ In Final Fantasy Tactics, the battles normally have some specific winning condit
 
 _Cover of Final Fantasy Tactics Advance_
 
-Final Fantasy Tactics Advance is a Tactical RPG game developed and distributed by SquareSoft on 2003 for Nintendo Game Boy Advance. This game forms part of the series of games Final Fantasy, although there is a game named Final Fantasy Tactics and is very similar to this game, this game is not considered a direct sequel of that game. On this game the player creates a clan with some characters, being able to control their actions over a grid-like battlefield. The player is free to choose the classes, abilities and all the statistics of their characters. Years later of the release the game had a sequel for the Nintendo DS console named Final Fantasy Tactics A2: Grimoire of the Rift on 2007 and a re-release for the Nintendo Wii U Console on 2016.
+Final Fantasy Tactics Advance is a Tactical RPG game developed and distributed by Square Enix on 2003 for Nintendo Game Boy Advance. This game forms part of the series of games Final Fantasy, although there is a game named Final Fantasy Tactics and is very similar to this game, this game is not considered a direct sequel of that game. On this game the player creates a clan with some characters, being able to control their actions over a grid-like battlefield. The player is free to choose the classes, abilities and all the statistics of their characters. Years later of the release the game had a sequel for the Nintendo DS console named Final Fantasy Tactics A2: Grimoire of the Rift on 2007 and a re-release for the Nintendo Wii U Console on 2016.
 
 <table>
 <tbody>
@@ -241,7 +241,7 @@ _Information about Final Fantasy Tactics Advance_
 
 ## Gameplay
 
-In Final Fantasy Tactics Advance, turn-based tactical battles take place on a three-dimensional isometric field. The player takes the role of Marche, a clan leader; he must organize the clan's members and advance their status through missions that are offered in pubs.
+In Final Fantasy Tactics Advance, turn-based tactical battles take place on a three-dimensional isometric field. The player takes the role of Marche, a clan leader; he must organize the clan's members and advance their status through missions that are offered in pubs.
 
 <img src="https://raw.githubusercontent.com/GoldenRhinoStudio/CursedHeaven/master/Images/GameAnalysis/battle.png" height="200"/>
 
@@ -249,7 +249,7 @@ _Battle Footage_
 
 There are four types of missions: regular, encounter, dispatch, and area:
 
-* In **regular missions**, Marche's entire party ventures to a particular location to battle to advance into the story. 
+* In **regular missions**, Marche's entire party ventures to a particular location to battle to advance into the story. 
 * In **encounter missions**, Marche's group battles a rival mercenary clan by purchasing a mission or meeting them on the map.
 * In **dispatch missions**, which do not involve battle, Marche temporarily sends away one member from his party to complete a mission alone, and returns in time.
 * **Area missions** are usually a dispatch mission where Marche's clan can liberate certain regions to obtain bonuses and discounts at shops.
@@ -307,7 +307,7 @@ Judge Points can be used for two purposes:
 
 ### Tokens
 The world map is initially empty except for the starting location; it is customized as the player wins location "tokens" after certain missions. These tokens represent different terrains and settlements, such as plains, mountains, deserts, forests, and towns, that can be placed in slots on the world map.
-Items are rewarded to the player depending on the placement of the tokens. 
+Items are rewarded to the player depending on the placement of the tokens. 
 
 ### Job System
 There are 25 Jobs in the game that set different character's stats, equipment, and abilities.
@@ -325,7 +325,7 @@ Mastery of abilities in different jobs will eventually allow the character acces
 _Abilities Menu_
 
 ### Multiplayer Functionality
-Tactics Advance also offers the multiplayer capability for two players. Players may cooperate or compete using a link-cable peripheral, and also trade items and party members. Additional missions and items are also offered when players link.
+Tactics Advance also offers the multiplayer capability for two players. Players may cooperate or compete using a link-cable peripheral, and also trade items and party members. Additional missions and items are also offered when players link.
 
 # Similar Games
 Some of the first RPGs used a tactical form of combat such as "Tunnels of Doom"(1982), The Dragon and  Princess (1982) and Ultima III: Exodus(1983). Those games used the principle idea of tabletop role-playing games, such as Dungeons & Dragons evolving to the TRPG that is known today.
@@ -336,7 +336,7 @@ Some of the first RPGs used a tactical form of combat such as "Tunnels of Doom"(
 
 _Fire Emblem cover and in-game footage_ 
 
-Developed by Intelligent Systems and distributed by Nintendo and released on 1990.
+Developed by Intelligent Systems and distributed by Nintendo and released in 1990.
 
 This game is considered among the firsts, if not the first Tactic RPG game. This game is the first of a series of 15 games, all of them let the player control a group of characters traveling through the world to complete their main mission. Also, this game contains some basic aspects of traditional RPGs to customize all characters equipment, abilities and more.
 
@@ -358,7 +358,7 @@ height="200"/>
 
 _Front Mission cover and in-game footage_
 
-Developed by G-Craft and distributed by SquareSoft and released in 1995.
+Developed by G-Craft and distributed by Squaresoft and released in 1995.
 
 This was one game in a series of Front Mission games, having the genre of Tactic RPG, most important thing of this game was his storytelling. The player's main goal is to destroy other enemies units, having to control a mecha and use the different weapons without being destroyed.
 
