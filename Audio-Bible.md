@@ -28,6 +28,7 @@ All the effects used for this game can be checked by using [this link](https://g
 
 ## Audio Formats
 The audio will be separated into two different formats: 
+
 **Effects**: we will use .wav format by its high quality of sound and low compression. 
 
 **Music**: files we will use .ogg format for its high-quality sound and compression, allowing us to have audio files of good quality without occupying too much size.
