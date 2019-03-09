@@ -17,7 +17,7 @@ Cursed Heaven is a dungeon crawler game based in the Game Boy Advance version of
 The game is set in an alternative timeline inside the FF universe, in which our brave hero must climb to the top of the floating islands. There, he will be able to place the Legendary Stone of the Sky in order to release Heaven from its' deadly curse.
 
 The player will be able to choose between two different character classes to face this challenging adventure around the realm of the floating islands. Exploring, fighting, collecting items, building your character... There's a lot to do in Cursed Heaven!
-# Golden Rhino Studios
+# Golden Rhino Studio
 ![Golden Rhino Studio logo](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/banner.jpeg?raw=true)
 *Golden Rhino Studio, Genuine Gold Games*
 
