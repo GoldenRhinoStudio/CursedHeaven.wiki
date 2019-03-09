@@ -15,7 +15,7 @@ Because this is a non-profit videogame all the rights are reserved to the main a
 
 **Transition**: Every time that the player changes the screen or advances on the battle, it will fade to the new one in a smooth way.
 
-**Goal**: The goal of the music is to make the player be aware of the danger by the music that would be played on each level. On the first levels, the music will be more happy and innocent, but every time that he faces a boss the style of the music will be more aggressive and furious. Also, while the player advances through the levels the music will change to one more dark.
+**Goal**: The goal of the music is to make the player be aware of the danger by the music that will be played on each level. On the first levels, the music will be more happy and innocent, but every time that he faces a boss the style of the music will be more aggressive and furious. Also, while the player advances through the levels the music will change to one more dark or celestial depending on the current level.
 
 ## Effects
 
