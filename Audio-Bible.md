@@ -11,7 +11,7 @@ Because this is a non-profit videogame all the rights are reserved to the main a
 ## Music
 **Style**: As said before the style of the music is fantasy and medieval. We will use a different song on every screen that the player is. For example, in the main menu, overworld, shop and dungeons the style of the music will change.
 
-**Implementation**: The music will be always playing during the gameplay, in the background of all the effects from the enemies, menus or player.
+**Implementation**: The music will be always playing during the gameplay, in the background of all the effects from the enemies, menus or player. When a song ends, because the song is very seamless at the beginning and ending, it will be looped giving the sensation that the song never ends.
 
 **Transition**: Every time that the player changes the screen or advances on the battle, it will fade to the new one in a smooth way.
 
