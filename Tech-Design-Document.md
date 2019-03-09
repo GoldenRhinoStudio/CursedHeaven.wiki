@@ -188,6 +188,7 @@ We will use the GitFlow strategy. GitFlow relies on two permanent branches: `mas
 * Hotfix branches are also meant to prepare for a release in production when a critical bug in production must be dealt quickly. With that, the team can continue working on new features as usual at the same time someone is preparing the fix for the problem. Hotfix branches should be created from `master` since it reflects the last "good" state of the game. When the bug is fixed, the `release` branch should be merged to `master`. Besides, it must also be merged to `develop` since the feature releases will require those corrections too.
 
 ![GitFlow](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/branches.png?raw=true)
+
 *Example of a project using GitFlow.*
 
 # Builds and files
