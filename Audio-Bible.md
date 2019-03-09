@@ -14,6 +14,7 @@ Because this is a non-profit videogame all the rights are reserved to the main a
 
 **Goal**: The goal of the music is to make the player be aware of the danger by the music that will be played on each level. On the first levels, the music will be more happy and innocent, but every time that he faces a boss the style of the music will be more aggressive and furious. Also, while the player advances through the levels the music will change to one more dark or celestial depending on the current level.
 
+
 ### Music Resources
 All the music used for this game can be checked by using [this link](https://github.com/GoldenRhinoStudio/CursedHeaven/tree/master/CursedHeaven/Game/audio/music)
 
@@ -22,7 +23,19 @@ All the music used for this game can be checked by using [this link](https://git
 All the effects used for this game can be checked by using [this link](https://github.com/GoldenRhinoStudio/CursedHeaven/tree/master/CursedHeaven/Game/audio/fx)
 
 ## Implementation
-COM SIMPLEMENTARIA EN ORDRE AL CODI(COM EL DE EXEMPLE DE 3R)
+The order of sound volume mixing will be as follows, from lower to higher volume.
+
+Background Music: Background music, soundtracks, and themes. This will be the audio base of the game always playing behind the other sound effects.
+
+Passive character sounds: Mostly the walking sound of the characters and environmental effects.
+
+Active Character sounds: Character animation sounds, the different attacks, and abilities that the player will determine.
+
+Character: Character voices and sound effects in a higher volume than the rest as it is the main focus of the player.
+
+Character dialogue: The sound the characters will do while talking with the speech bubbles.
+
+UI effect: The sound that the UI will make while managing it.
 
 ## Audio Formats
 The audio will be separated into two different formats: 
