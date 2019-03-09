@@ -25,6 +25,7 @@ All the music used for this game can be checked by using [this link](https://git
 All the effects used for this game can be checked by using [this link](https://github.com/GoldenRhinoStudio/CursedHeaven/tree/master/CursedHeaven/Game/audio/fx)
 
 ## Implementation
+COM SIMPLEMENTARIA EN ORDRE AL CODI(COM EL DE EXEMPLE DE 3R)
 
 ## Audio Formats
 The audio will be separated into two different formats: 
