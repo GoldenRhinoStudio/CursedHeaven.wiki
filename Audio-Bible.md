@@ -1,6 +1,3 @@
-Description of the music/audio style. Which music and effects are we going to use
-and where (menus, hud, gameplay, how music loops, transitions). Links to all resource files.
-
 # Description
 All the music and effect that we use in the game will be from Final Fantasy Tactics Advanced.
 The style of the music is fantasy and medieval style which is closely linked with the aesthetics of the game.
