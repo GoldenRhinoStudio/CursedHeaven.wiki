@@ -17,6 +17,11 @@ Because this is a non-profit videogame all the rights are reserved to the main a
 
 **Goal**: The goal of the music is to make the player be aware of the danger by the music that will be played on each level. On the first levels, the music will be more happy and innocent, but every time that he faces a boss the style of the music will be more aggressive and furious. Also, while the player advances through the levels the music will change to one more dark or celestial depending on the current level.
 
+### Music Resources
+All the music used for this game can be checked by using [this link](https://github.com/GoldenRhinoStudio/CursedHeaven/tree/master/CursedHeaven/Game/audio/music)
+
 ## Effects
+### Effects Resources
+All the effects used for this game can be checked by using [this link](https://github.com/GoldenRhinoStudio/CursedHeaven/tree/master/CursedHeaven/Game/audio/fx)
 
 <div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/UI-Document" alt="< Previous")> < Previous</a> | <a href="#content-of-the-section" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Art-Bible" alt="Next >")> Next ></a> </div>
