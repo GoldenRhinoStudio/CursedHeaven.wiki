@@ -27,6 +27,9 @@ All the effects used for this game can be checked by using [this link](https://g
 ## Implementation
 
 ## Audio Formats
-The audio will be separated into two different formats. For the effects, we will use .wav format by its high quality of sound and low compression. Otherwise, for music files we will use .ogg format for its high-quality sound and compression, allowing us to have audio files of good quality without occupying too much size.
+The audio will be separated into two different formats: 
+**Effects**: we will use .wav format by its high quality of sound and low compression. 
+
+**Music**: files we will use .ogg format for its high-quality sound and compression, allowing us to have audio files of good quality without occupying too much size.
 
 <div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/UI-Document" alt="< Previous")> < Previous</a> | <a href="#content-of-the-section" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Art-Bible" alt="Next >")> Next ></a> </div>
