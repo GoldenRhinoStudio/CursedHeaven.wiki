@@ -24,4 +24,8 @@ All the music used for this game can be checked by using [this link](https://git
 ### Effects Resources
 All the effects used for this game can be checked by using [this link](https://github.com/GoldenRhinoStudio/CursedHeaven/tree/master/CursedHeaven/Game/audio/fx)
 
+## Implementation
+
+## Audio Formats
+
 <div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/UI-Document" alt="< Previous")> < Previous</a> | <a href="#content-of-the-section" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Art-Bible" alt="Next >")> Next ></a> </div>
