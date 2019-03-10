@@ -1,10 +1,10 @@
 Welcome to our wiki!
 
-Here you will find all the information related to Cursed Heaven. Take a look, we hope you enjoy our game idea!
+This is our Concept Discovery wiki. Here you will find all the information related to our game, Cursed Heaven; and to our team, Golden Rhino Studio.
 
 # Content of the section
 * [The Game](#cursed-heaven)
-* [The Team](#golden-rhino-studios)
+* [The Team](#golden-rhino-studio)
 * [Index](#index)
 * [License](#license)
 
