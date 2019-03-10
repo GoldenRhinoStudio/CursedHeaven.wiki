@@ -1,3 +1,5 @@
+This section is a living document about the design of our videogame. Here, you can find our game plot, mechanics explained, maps, enemies, items... Everything we include from now on will be added here.
+
 *IMPORTANT: The art used in all the examples of displays is not the one we will use in the game*
 # Content of the section
 * [Overview](#overview)
