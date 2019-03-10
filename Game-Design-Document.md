@@ -492,11 +492,11 @@ This Seller will be located in the shop and will sell the player items to upgrad
 </tbody>
 </table>
 
-#### **INSERT BOSS NAME HERE**
+#### Malboro
 <table>
 <tbody>
 <tr>
-<td rowspan="2" align="center"><img src="https://i.pinimg.com/736x/ed/2f/9b/ed2f9b6e66b9efefa84d1ee423c718f0.jpg" width="40" /></td>
+<td rowspan="2" align="center"><img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Bosses/MalboroC.png" width="40" /></td>
 <th>Damage</th>
 <th>Resistance</th>
 <th>HP</th>
