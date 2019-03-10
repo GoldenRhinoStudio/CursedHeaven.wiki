@@ -12,6 +12,7 @@ This section is a living document, the main guide to the art that we plan to use
         * [Tank](#Tank)
         * [Old man](#Old-man)
 * [Scenarios](#Scenarios)
+    * [Scale](#Scale)
     * [Tile Maps](#Tile-Maps)
         * [Level 1](#level-1)
         * [Level 2](#level-2)
