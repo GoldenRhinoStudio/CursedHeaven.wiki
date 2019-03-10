@@ -19,6 +19,14 @@ Because this is a non-profit videogame all the rights are reserved to the main a
 All the music used for this game can be checked by using [this link](https://github.com/GoldenRhinoStudio/CursedHeaven/tree/master/CursedHeaven/Game/audio/music)
 
 ## Effects
+**Attacks**: The characters and monsters will do a sound effect while attacking, for example, sword slashing or monster roaring. 
+
+**Moving**: The characters and monsters will do a sound effect while moving around, for example, footsteps.
+
+**Dialog**: The characters will do a sound effect while the speech bubble is writing itself.
+
+**UI**: The UI of the game will do a sound effect while changing the button.
+
 ### Effects Resources
 All the effects used for this game can be checked by using [this link](https://github.com/GoldenRhinoStudio/CursedHeaven/tree/master/CursedHeaven/Game/audio/fx)
 
