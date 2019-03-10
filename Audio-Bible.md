@@ -25,7 +25,7 @@ All the music used for this game can be checked by using [this link](https://git
 
 **Dialog**: The characters will do a sound effect while the speech bubble is writing itself.
 
-**UI**: The UI of the game will do a sound effect while changing the button.
+**UI**: The UI of the game will do a sound effect while the menu shows up, changing the button,etc.
 
 ### Effects Resources
 All the effects used for this game can be checked by using [this link](https://github.com/GoldenRhinoStudio/CursedHeaven/tree/master/CursedHeaven/Game/audio/fx)
