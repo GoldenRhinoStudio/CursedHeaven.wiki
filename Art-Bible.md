@@ -34,7 +34,7 @@ Other references for the creation of this game will be **Transistor** and **The 
 ![Mood Board](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/MoodBoard.png)
 *Mood Board*
 # Game Style Concept
-Our characters and maps are those of the Final Fantasy series.
+In this section, we show concepts, examples sprites and color palettes of the different characters and maps of the game, many of them very reminiscent of the **Final Fantasy series**
 ## Characters & Color Palettes
 ### Black Mage
 
