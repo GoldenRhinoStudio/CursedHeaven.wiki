@@ -28,7 +28,8 @@ This section is a living document, the main guide to the art that we plan to use
     * [Art tools](#Art-tools)
 
 # References
-Our main references to the art of the game will be Final Fantasy Tactics, Transistor and the Binding of Isaac. This games represent what we want to achieve visually with our game, in this mood board we show the main ideas.
+The main reference for our game will be **Final Fantasy Tactics Advance** but with the spirit of making a new game, we will make a lot of adjustments to the game art style. Mainly we will use 8 different directions instead of 4 and the particle effects will be completely different.
+Other references for the creation of this game will be **Transistor** and **The Binding of Isaac**. These games represent what we want to achieve visually with our game, in this mood board we show the main ideas.
 
 ![Mood Board](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/MoodBoard.png)
 *Mood Board*
