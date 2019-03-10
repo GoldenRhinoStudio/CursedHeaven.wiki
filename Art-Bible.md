@@ -1,4 +1,5 @@
-This document is the main guide to the art that we plan to use while making the game. This document may be subject to changes in the production of the game.
+This section is a living document, the main guide to the art that we plan to use while making the game. This document presents the ideas for the art direction of our project. 
+*This document may be subject to changes in the production of the game.*
 
 # Art Bible Index
 * [References](#References)
