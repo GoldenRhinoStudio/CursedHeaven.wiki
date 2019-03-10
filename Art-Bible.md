@@ -306,5 +306,4 @@ Software that will be used in this project
 ## File Format
 Every final image for the videogame should be exported as a png with a transparent background.
 #
-* [Art Bible Index](#Art-Bible-Index)
-<div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Audio-Bible" alt="< Previous")> < Previous</a> | <a href="#content-of-the-section" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Tech-Design-Document" alt="Next >")> Next ></a> </div>
+<div align="center"><a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Audio-Bible" alt="< Previous")> < Previous</a> | <a href="#Art-Bible-Index" alt="Top")> Top</a> | <a href="https://github.com/GoldenRhinoStudio/CursedHeaven/wiki/Tech-Design-Document" alt="Next >")> Next ></a> </div>
