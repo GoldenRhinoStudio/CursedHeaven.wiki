@@ -34,7 +34,7 @@ Other references for the creation of this game will be **Transistor** and **The 
 ![Mood Board](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Concepts/MoodBoard.png)
 *Mood Board*
 # Game Style Concept
-In this section, we show concepts, examples sprites and color palettes of the different characters and maps of the game, many of them very reminiscent of the **Final Fantasy series**
+In this section, we show concepts, examples sprites and color palettes of the different characters and the different scenarios of the game, many of them very reminiscent of the **Final Fantasy series**
 ## Characters & Color Palettes
 ### Black Mage
 
@@ -219,12 +219,14 @@ We will use mostly saturated colors for the characters and less saturated ones f
 The character will have a height of 38 pixels and a width of 22 pixels average, special characters will be bigger depending on necessity
 
 ![Character](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/ChDet.png)
+
 *Base character sprite with size reference*
 
 ### Map detail
 The tiles will have a height of 26 pixels and a width of 46 pixels average.
 
 ![Tile](https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/TilDet.png)
+
 *Base tile sprite with size reference*
 
 # UI graphics
