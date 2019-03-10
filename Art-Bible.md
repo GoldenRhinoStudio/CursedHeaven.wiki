@@ -35,7 +35,9 @@ Other references for the creation of this game will be **Transistor** and **The 
 *Mood Board*
 # Game Style Concept
 In this section, we show concepts, examples sprites and color palettes of the different characters and the different scenarios of the game, many of them very reminiscent of the **Final Fantasy series**
+
 ## Characters & Color Palettes
+Information about the main characters of the game, the colors that they are associated with and a final sprite for referential purposes.
 ### Black Mage
 
 <table>
@@ -130,6 +132,7 @@ A misterious old man that follows you on your quest misteriously</strong>
 </table>
 
 ## Scenarios
+Information about the different maps and proportions of the scenarios.
 ### Scale
 A character in a 4x4 grid of tiles for size comparison
 
