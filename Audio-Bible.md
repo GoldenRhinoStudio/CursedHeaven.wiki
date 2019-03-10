@@ -1,3 +1,5 @@
+In this section, we are going to explain how are we going to use all the music and the effects from the original game Final Fantasy Tactics Advance to our game. Also, explain the implementation of each effect with the gameplay and how we are going to treat the music on each stage.
+
 # Description
 All the music and effect that we use in the game will be from Final Fantasy Tactics Advanced.
 The style of the music is fantasy and medieval style which is closely linked with the aesthetics of the game.
