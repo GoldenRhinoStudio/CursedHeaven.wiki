@@ -535,7 +535,7 @@ This Seller will be located in the shop and will sell the player items to upgrad
 </table>
 
 ## Items
-There will be 7 different items to buy and collect that upgrade the character stats. They will have rarity tiers that make them more powerful.
+There will be 7 different items to buy and collect that upgrade the character stats. The player can buy each item 3 times, and each of them is more powerful yet more expensive.
 
 #### Boots of Utility
 <table>
