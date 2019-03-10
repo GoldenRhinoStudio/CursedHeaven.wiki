@@ -135,6 +135,8 @@ A character in a 4x4 grid of tiles for size comparison
 
 <img src="https://github.com/GoldenRhinoStudio/CursedHeaven/blob/master/Images/Art%20Bible/Sprites/Other/Size.png" alt="Size" width="416" height="236">
 
+*Character size comparison with the ground*
+
 ### Tile Maps
 
 #### Level 1 
@@ -150,6 +152,8 @@ A character in a 4x4 grid of tiles for size comparison
 
 </table>
 
+*Level 1 tileset example and color palette*
+
 #### Level 2 
 
 <table>
@@ -162,6 +166,8 @@ A character in a 4x4 grid of tiles for size comparison
   </tr>
 
 </table>
+
+*Level 2 tileset example and color palette*
 
 #### Level 3 
 
@@ -176,6 +182,8 @@ A character in a 4x4 grid of tiles for size comparison
 
 </table>
 
+*Level 3 tileset example and color palette*
+
 #### Boss level 
 
 <table>
@@ -188,6 +196,8 @@ A character in a 4x4 grid of tiles for size comparison
   </tr>
 
 </table>
+
+*Boss level tileset example and color palette*
 
 ## Camera
 The camera will be positioned isometrically and it will be fixed in every room. When you change of room the camera will play a little camera animation.
